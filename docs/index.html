@@ -170,22 +170,61 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+
+<style id="dash-css">
+body{overflow-x:hidden}
+.app{display:grid;grid-template-columns:272px 1fr;min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);padding:22px 14px 28px;display:flex;flex-direction:column;gap:4px;z-index:30}
+.side .brand{font:700 18px var(--display);padding:4px 12px 2px}
+.side .sub{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:0 12px 14px}
+.side .grp{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:16px 12px 6px}
+.side a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;padding:9px 12px;border-radius:10px;border:1px solid transparent}
+.side a i{font-style:normal;width:22px;text-align:center;opacity:.8}
+.side a:hover{background:var(--accent-soft);color:var(--accent)}
+.side a.on{background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,transparent);font-weight:600}
+.side .foot{margin-top:auto;padding:18px 12px 0;font-size:12px;color:var(--muted);line-height:1.5}
+.content{min-width:0}
+.topbar{display:none}
+.view{display:none}
+.view.on{display:block;animation:vin .18s ease-out}
+@keyframes vin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.content section{padding:44px 0 56px}
+.content section:last-of-type{padding-bottom:56px}
+.content .hero .wrap{padding-top:56px;padding-bottom:48px}
+.content .sec-head{margin-bottom:32px}
+.content .wrap{max-width:1120px}
+.vpager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+.vpager button{font:500 15px var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 16px;cursor:pointer}
+.vpager button:hover{border-color:var(--accent);color:var(--accent)}
+.vpager .sp{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:8px}
+.cards a{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.cards a:hover{border-color:var(--accent)}
+.cards a b{display:block;font:600 16px var(--display);margin-bottom:4px}
+.cards a span{color:var(--muted);font-size:14px}
+@media(max-width:900px){
+ .app{display:block}
+ .topbar{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:40;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 16px}
+ .topbar button{font:600 15px var(--body);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}
+ .topbar b{font:700 16px var(--display)}
+ .side{position:fixed;left:0;top:0;bottom:0;width:276px;transform:translateX(-100%);transition:transform .2s;box-shadow:0 0 40px rgba(0,0,0,.25)}
+ body.menu .side{transform:none}
+ body.menu::after{content:"";position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:25}
+}
+</style>
 </head>
 <body>
-<nav class="nav" aria-label="Sections"><div class="wrap">
-  <span class="brand">Vendor intelligence</span>
-  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#directory">Every company</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#build">The build</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
-</div></nav>
 
-<header class="hero"><div class="wrap">
+
+<div class="app"><aside class="side" id="side"><div class="brand">Vendor intelligence</div><div class="sub">Supplier master report</div><a href="#overview" data-v="overview"><i>⌂</i>Overview</a><div class="grp">Research</div><a href="#companies" data-v="companies"><i>◧</i>Companies</a><a href="#fundamentals" data-v="fundamentals"><i>∑</i>Fundamentals</a><a href="#directory" data-v="directory"><i>☰</i>Every company</a><a href="#explorer" data-v="explorer"><i>⌕</i>All records</a><div class="grp">The data</div><a href="#file" data-v="file"><i>▤</i>The file</a><a href="#health" data-v="health"><i>♥</i>Data health</a><a href="#method" data-v="method"><i>⚙</i>Method</a><div class="grp">What to build</div><a href="#build" data-v="build"><i>▶</i>The build</a><a href="#projects" data-v="projects"><i>★</i>Projects compared</a><a href="#plan" data-v="plan"><i>✓</i>Plan</a><div class="foot">Public data only: no emails, phones or supplier numbers. Figures are estimates; see Method.</div></aside><div class="content"><div class="topbar"><button id="menubtn" aria-label="Menu">☰ Menu</button><b id="tb-title">Overview</b></div><header class="hero view" id="overview"><div class="wrap">
   <div class="eyebrow">Supplier master export · Prepared 16 Dec 2026</div>
   <h1>3,423 vendor records, read closely</h1>
   <p class="lede">Who is in the supplier file, what the larger names do, how they are owned, how clean the contact data is, and which project is worth building first.</p>
   <div class="tiles" id="tiles"></div>
-</div></header>
+</div><div class="wrap" style="padding-top:0;padding-bottom:56px"><div class="cards"><a href="#companies"><b>◧ Companies</b><span>Who the larger suppliers are, how they are owned and sized</span></a><a href="#fundamentals"><b>∑ Fundamentals</b><span>Ownership, size and sector statistics for profiled companies</span></a><a href="#directory"><b>☰ Every company</b><span>All 2,194 companies with status and fit score</span></a><a href="#explorer"><b>⌕ All records</b><span>Search all 3,423 records</span></a><a href="#file"><b>▤ The file</b><span>What is in the export, column by column</span></a><a href="#health"><b>♥ Data health</b><span>How clean the contact data is</span></a><a href="#method"><b>⚙ Method</b><span>How this was built and its limits</span></a><a href="#build"><b>▶ The build</b><span>Workflows and a clickable prototype</span></a><a href="#projects"><b>★ Projects compared</b><span>Project options compared</span></a><a href="#plan"><b>✓ Plan</b><span>The 8-phase plan with tick boxes</span></a></div></div></header>
 
 <main>
-<section id="file"><div class="wrap">
+<section id="file" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">01 · The file</div><h2>What the file is</h2>
   <p>One tab, 3,423 rows, 9 columns. The field names match an ERP supplier master, so these are businesses and people that get paid. The email column is where remittance advice goes. Column meanings are my reading, not documentation.</p></div>
   <div class="grid g2" style="align-items:start">
@@ -209,9 +248,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
       <p>The file is called an email log, but <b>sendMail has no value on any row</b>. Nothing in it records whether remittance advice was sent, bounced or answered.</p>
     </div>
   </div>
-</div></section>
+<div class="vpager"><button data-go="explorer">← All records</button><span class="sp"></span><button data-go="health">Data health →</button></div></div></section>
 
-<section id="health"><div class="wrap">
+<section id="health" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">02 · Data health</div><h2>Can suppliers be reached?</h2>
   <p>Every email is sorted into one of five kinds. A shared role mailbox such as accounts@ is the most reliable place to send remittance advice, because it survives staff changes.</p></div>
   <div class="card">
@@ -234,9 +273,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
       <p class="small" style="margin-bottom:22px">Mobile and 1300 numbers carry no area, so about 29% cannot be placed.</p>
       <div class="bars" id="reg"></div></div>
   </div>
-</div></section>
+<div class="vpager"><button data-go="file">← The file</button><span class="sp"></span><button data-go="method">Method →</button></div></div></section>
 
-<section id="companies"><div class="wrap">
+<section id="companies" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">03 · Companies</div><h2><span id="ncos"></span> companies, researched</h2>
   <p>Each profile says what the company does, how big and how owned it is, how it operates, its likely role as a supplier, and what it means for the file. Open a card for the full profile and sources. Two tiers: large or national names, and small and mid-size companies, which are the likelier future clients. Small-company profiles also say how the business works and where software could help (my inference). The repository holds a ranked backlog so the team can add more.</p></div>
   <div class="tools">
@@ -245,9 +284,10 @@ footer ul{padding-left:20px;display:grid;gap:6px}
   <div class="chips" id="tierchips" style="margin-bottom:12px"></div>
   <div class="chips" id="cochips" style="margin-bottom:32px"></div>
   <div class="grid g3" id="cogrid"></div>
-</div></section>
+  <div class="pager"><span class="small num" id="ccount"></span><span><button class="btn" id="cprev">Previous</button> <button class="btn" id="cnext">Next</button></span></div>
+<div class="vpager"><button data-go="overview">← Overview</button><span class="sp"></span><button data-go="fundamentals">Fundamentals →</button></div></div></section>
 
-<section id="fundamentals"><div class="wrap">
+<section id="fundamentals" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">04 · Fundamentals</div><h2>Ownership, size and scale</h2>
   <p>A descriptive look at the profiled companies. Public figures are third-party estimates in many cases and exist for only some companies, so each chart says how many it rests on. This is business analysis, not investment advice.</p></div>
   <div class="grid g2">
@@ -256,13 +296,15 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Largest by employees</h3><p class="small" style="margin-bottom:22px" id="empnote"></p><div class="bars" id="emp"></div></div>
     <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Largest by revenue (A$ million)</h3><p class="small" style="margin-bottom:22px" id="revnote"></p><div class="bars" id="rev"></div></div>
   </div>
-  <h3 style="font-size:24px;margin:48px 0 16px">Profiled companies at a glance</h3>
+  <h3 style="font-size:24px;margin:40px 0 16px">Profiled companies at a glance</h3>
+  <div class="tools"><input class="search" id="fq" type="search" placeholder="Search company, sector or parent" aria-label="Search table"></div>
   <div class="tablewrap"><table>
     <thead><tr><th>Company</th><th>Sector</th><th>Ownership</th><th>Parent</th><th>Employees</th><th>Revenue A$m</th></tr></thead>
     <tbody id="fundrows"></tbody></table></div>
-</div></section>
+  <div class="pager"><span class="small num" id="fcount"></span><span><button class="btn" id="fprev">Previous</button> <button class="btn" id="fnext">Next</button></span></div>
+<div class="vpager"><button data-go="companies">← Companies</button><span class="sp"></span><button data-go="directory">Every company →</button></div></div></section>
 
-<section id="directory"><div class="wrap">
+<section id="directory" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">05 · Every company</div><h2><span id="ndir"></span> companies, ranked</h2>
   <p>Every company-like entity in the file, grouped from the records and ranked by a fit score. The score adds group size, type code 0, a business mail domain, a business mailbox and a sector clue. <span id="dstats"></span> Companies searched with nothing found stay in the list, marked as such. Every other company is classified from the file alone, so treat the sector as a keyword guess. The mail domain is a hint for finding the company website.</p></div>
   <div class="tools">
@@ -274,9 +316,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <thead><tr><th>Rank</th><th>Company</th><th>Status</th><th>Fit</th><th>Rows</th><th>Sector (guess)</th><th>Domain</th></tr></thead>
     <tbody id="drows"><tr><td colspan="7" class="small">Loading companies…</td></tr></tbody></table></div>
   <div class="pager"><span class="small num" id="dcount"></span><span><button class="btn" id="dprev">Previous</button> <button class="btn" id="dnext">Next</button></span></div>
-</div></section>
+<div class="vpager"><button data-go="fundamentals">← Fundamentals</button><span class="sp"></span><button data-go="explorer">All records →</button></div></div></section>
 
-<section id="explorer"><div class="wrap">
+<section id="explorer" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">06 · All records</div><h2>Search every record</h2>
   <p>Row number, name and contact quality for all 3,423 rows. Names of individuals and employees are withheld, and no email address, phone number or supplier number is shown. Business mailboxes show only their domain.</p></div>
   <div class="tools">
@@ -289,9 +331,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <thead><tr><th>Row</th><th>Name</th><th>Type</th><th>Kind</th><th>Contact</th><th>Domain</th></tr></thead>
     <tbody id="rows"><tr><td colspan="6" class="small">Loading records…</td></tr></tbody></table></div>
   <div class="pager"><span class="small num" id="count"></span><span><button class="btn" id="prev">Previous</button> <button class="btn" id="next">Next</button></span></div>
-</div></section>
+<div class="vpager"><button data-go="directory">← Every company</button><span class="sp"></span><button data-go="file">The file →</button></div></div></section>
 
-<section id="method"><div class="wrap">
+<section id="method" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">07 · Process</div><h2>How each company brief is made</h2>
   <p>Give a name and the same six steps run. Every profile follows them, so two companies can be compared side by side. The research folder in the repository holds one file per company in this format.</p></div>
   <div class="steps">
@@ -302,7 +344,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <div class="card"><h3>Role and meaning for the file</h3><p class="small">Their likely role as a supplier, then their rows: contact quality, shared mailboxes, duplicates, stale domains.</p></div>
     <div class="card"><h3>Sources and confidence</h3><p class="small">Every profile lists its links and a confidence note, so anything can be checked before it is relied on.</p></div>
   </div>
-</div></section>
+<div class="vpager"><button data-go="health">← Data health</button><span class="sp"></span><button data-go="build">The build →</button></div></div></section>
 
 <style>
 .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:8px 0}
@@ -341,7 +383,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 .protoTiles span{font-size:13px;color:var(--muted)}
 @media(max-width:720px){.lane{grid-template-columns:1fr}.kan{grid-template-columns:repeat(2,1fr)}.gantt{grid-template-columns:100px repeat(5,1fr)}}
 </style>
-<section id="build"><div class="wrap">
+<section id="build" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">08 · The build, visualised</div><h2>What I recommend, shown step by step</h2>
   <p>You said you could not picture the build. This section shows it three ways: the evidence behind the recommendation, the workflow, and a working prototype you can click on the public data. There are two tracks. Track A is the first thing to build, using the file you already have. Track B is what you could offer small and mid-size companies once Track A proves you can deliver.</p></div>
 
@@ -436,9 +478,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <div class="st"><b>IF YES</b><h4>Show a client</h4><p>Take the finished tool to one small company as proof.</p></div>
     <div class="st out"><b>THEN</b><h4>Track B with them</h4><p>Build the tracker around their real jobs.</p></div>
   </div>
-</div></section>
+<div class="vpager"><button data-go="method">← Method</button><span class="sp"></span><button data-go="projects">Projects compared →</button></div></div></section>
 
-<section id="projects"><div class="wrap">
+<section id="projects" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">09 · Projects compared</div><h2>Three ideas, one recommendation</h2>
   <p>Ranked using the workflow: one project at a time, real data on hand, a real person with the problem, and an MVP finished in blocks outside 8 to 5. Scores are my judgement, not measurements.</p></div>
 
@@ -505,9 +547,9 @@ footer ul{padding-left:20px;display:grid;gap:6px}
       </ul>
       <p class="small" style="margin-top:14px">Checking what exists: Excel Power Query and online email-verification services do parts of this. I did not research them, so confirm in Phase 1 step 4.</p></div>
   </div>
-</div></section>
+<div class="vpager"><button data-go="build">← The build</button><span class="sp"></span><button data-go="plan">Plan →</button></div></div></section>
 
-<section id="plan"><div class="wrap">
+<section id="plan" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">10 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
   <p>Follows the workflow in order. Tick items as you go; ticks are saved in this browser only. Estimated effort is about 26 to 34 hours, which is roughly 4 to 5 weeks of 1 to 2 hour evening blocks.</p>
   <div><span class="small num" id="pcount"></span><div class="progress"><i id="pbar"></i></div></div></div>
@@ -519,7 +561,7 @@ Stuck on:
 Next task (1 to 3 hours):
 Parking lot additions:</p>
   </div>
-</div></section>
+<div class="vpager"><button data-go="projects">← Projects compared</button><span class="sp"></span></div></div></section>
 </main>
 
 <footer><div class="wrap">
@@ -531,7 +573,7 @@ Parking lot additions:</p>
     <li>Record classes come from ID prefixes. The sector and region charts are keyword and area-code estimates. Type-code meanings are my reading.</li>
     <li>82 companies are profiled. Companies searched with nothing found are listed as such. The remaining records are listed but not yet searched. The software-opportunity notes on small-company profiles are my inference.</li>
   </ul>
-</div></footer>
+</div></footer></div></div>
 
 <div class="scrim" id="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt" id="modal"><button class="x" id="mx" aria-label="Close">×</button><div id="mbody"></div></div></div>
 
@@ -586,29 +628,41 @@ bars('#reg',Object.entries(S.phone_region).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[
 const bucket=o=>{o=o.toLowerCase(); if(o.startsWith('listed'))return 'Listed company'; if(o.includes('listed australian'))return 'Subsidiary of a listed Australian group'; if(o.startsWith('subsidiary')||o.startsWith('affiliate'))return 'Foreign-owned subsidiary or affiliate'; if(o.startsWith('franchise'))return 'Franchise network'; if(o.startsWith('private'))return 'Private (family or Australian)'; if(o.includes('owned'))return 'Government-owned'; return 'Unclear or regional group';};
 const cnt=(a,f)=>{const m={};a.forEach(x=>{const k=f(x);m[k]=(m[k]||0)+1;});return Object.entries(m).sort((a,b)=>b[1]-a[1]);};
 $('#ownnote').textContent = `Ownership of all ${PR.length} profiled companies (${PR.filter(p=>p.tier==='small-mid').length} small and mid-size, mostly private). ${PR.filter(p=>p.listed==='Y').length} are themselves listed.`;
+const GRP=[['Trucks, vehicles and parts',/truck|vehicle|automotive|auto |auto$|fleet|trailer|bus\b|tyre|tire|battery|alternator|driveline|exhaust|brake|caterpillar|dealer|parts distribution|towing|wheel|forklift|crane/i],['Engines, power and generators',/engine|diesel|generator|power|turbo|compressor|pump|hydraulic|fuel|marine|gas|energy|emission|adblue|filtration|filter/i],['Fire, safety and security',/fire|safety|security|ppe|alarm/i],['Transport, freight and logistics',/freight|logistic|transport|haul|courier|delivery|shipping|forward|cartage|express/i],['Engineering, manufacturing and metals',/engineer|manufactur|fabricat|steel|metal|machin|weld|tool|bearing|seal|hose|fastener|industrial|valve|plastic|rubber|pipe|rigging|lift/i],['Electrical, electronics and IT',/electric|electron|software|it |it$|telecom|network|cable|lighting|data|technology|instrument/i],['Services and advisory',/account|advis|consult|insur|legal|recruit|employ|training|staff|hr\b|clean|hire|rental|real estate|bank|finance|leasing|audit|apprentice|medical|ambulance|association|government|utility|water|council/i],['Construction, mining and civil',/construct|civil|mining|earthmov|bitumen|asphalt|contractor|building|infrastructure|rail/i]];
+function grp(p){ const t=p.sector||''; for(const [n,re] of GRP){ if(re.test(t)) return n; } return 'Other and mixed'; }
+PR.forEach(p=>{p.grp=grp(p)});
 bars('#own',cnt(PR,p=>bucket(p.ownership)));
-bars('#secmix',cnt(PR,p=>p.sector));
+bars('#secmix',cnt(PR,p=>p.grp));
 const eList=PR.filter(p=>p.employees!==null&&p.employees!=='').sort((a,b)=>b.employees-a.employees);
 $('#empnote').textContent=`Top 10 of ${eList.length} companies with a public headcount. Years and sources differ.`;
 bars('#emp',eList.slice(0,10).map(p=>[p.name,p.employees]));
 const rList=PR.filter(p=>p.rev).sort((a,b)=>b.rev-a.rev);
 $('#revnote').textContent=`Top 8 of ${rList.length} companies with a figure. Mostly IBISWorld estimates; Telstra is company-reported.`;
 bars('#rev',rList.slice(0,8).map(p=>[p.name,p.rev,fmt(Math.round(p.rev))]));
-const fr=$('#fundrows');
-[...PR].sort((a,b)=>a.name.localeCompare(b.name)).forEach(p=>fr.append(el('tr',{},[el('td',{text:p.name}),el('td',{text:p.sector}),el('td',{text:bucket(p.ownership)}),el('td',{text:p.parent||'–'}),el('td',{class:'num',text:p.employees?fmt(p.employees):'–'}),el('td',{class:'num',text:p.rev?fmt(Math.round(p.rev*10)/10):'–'})])));
+const fr=$('#fundrows'); const FALL=[...PR].sort((a,b)=>a.name.localeCompare(b.name)); let fpage=0; const FPS=20;
+function drawFund(){ const q=$('#fq').value.toLowerCase().trim(); const f=FALL.filter(p=>!q||(p.name+' '+p.sector+' '+(p.parent||'')).toLowerCase().includes(q)); const max=Math.max(0,Math.ceil(f.length/FPS)-1); if(fpage>max)fpage=max; fr.replaceChildren();
+ f.slice(fpage*FPS,fpage*FPS+FPS).forEach(p=>fr.append(el('tr',{},[el('td',{text:p.name}),el('td',{text:p.sector}),el('td',{text:bucket(p.ownership)}),el('td',{text:p.parent||'–'}),el('td',{class:'num',text:p.employees?fmt(p.employees):'–'}),el('td',{class:'num',text:p.rev?fmt(Math.round(p.rev*10)/10):'–'})])));
+ $('#fcount').textContent=`${fmt(f.length)} companies · page ${fpage+1} of ${max+1}`; $('#fprev').disabled=fpage===0; $('#fnext').disabled=fpage>=max; }
+$('#fq').addEventListener('input',()=>{fpage=0;drawFund();}); $('#fprev').onclick=()=>{fpage--;drawFund();}; $('#fnext').onclick=()=>{fpage++;drawFund();}; drawFund();
 
 /* companies */
-const sectors = ['All', ...[...new Set(PR.map(p=>p.sector))].sort()];
-let sector = 'All', tier = 'all';
+const sectors = ['All', ...GRP.map(g=>g[0]), 'Other and mixed'];
+let sector = 'All', tier = 'all', cpage = 0, ckey = ''; const CPS = 24;
 [['all','All companies'],['small-mid','Small and mid-size'],['large','Large and national']].forEach(([k,l])=>{ const b=el('button',{class:'chip','aria-pressed':String(k===tier),text:l,'data-tier':k}); b.onclick=()=>{tier=k;document.querySelectorAll('#tierchips .chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.tier===k)));drawCos();}; $('#tierchips').append(b); });
 sectors.forEach(s=>{ const b = el('button',{class:'chip','aria-pressed':String(s===sector),text:s}); b.onclick=()=>{sector=s;document.querySelectorAll('#cochips .chip').forEach(c=>c.setAttribute('aria-pressed',String(c.textContent===s)));drawCos();}; $('#cochips').append(b); });
 function drawCos(){
   const q = $('#cosearch').value.toLowerCase().trim();
   const g = $('#cogrid'); g.replaceChildren();
-  PR.forEach((p,i)=>{
-    if (sector!=='All' && p.sector!==sector) return;
+  const key = sector+'|'+tier+'|'+q; if (key!==ckey){ ckey=key; cpage=0; }
+  const idx = []; PR.forEach((p,i)=>{
+    if (sector!=='All' && p.grp!==sector) return;
     if (tier!=='all' && p.tier!==tier) return;
     if (q && !(p.name+' '+p.sector+' '+p.sheet+' '+p.hq+' '+(p.parent||'')).toLowerCase().includes(q)) return;
+    idx.push(i);
+  });
+  const cmax = Math.max(0, Math.ceil(idx.length/CPS)-1); if (cpage>cmax) cpage=cmax;
+  $('#ccount').textContent = `${fmt(idx.length)} companies · page ${cpage+1} of ${cmax+1}`; $('#cprev').disabled = cpage===0; $('#cnext').disabled = cpage>=cmax;
+  idx.slice(cpage*CPS, cpage*CPS+CPS).forEach(i=>{ const p = PR[i];
     const c = el('button',{class:'card co',type:'button'},[
       el('span',{class:'pill',text:p.sector}),
       el('h3',{text:p.name}),
@@ -621,7 +675,7 @@ function drawCos(){
   });
   if(!g.children.length) g.append(el('p',{class:'small',text:'No company matches. Try a shorter search.'}));
 }
-$('#cosearch').addEventListener('input',drawCos); drawCos();
+$('#cosearch').addEventListener('input',drawCos); $('#cprev').onclick=()=>{cpage--;drawCos();}; $('#cnext').onclick=()=>{cpage++;drawCos();}; drawCos();
 
 /* modal */
 let lastFocus=null;
@@ -774,6 +828,42 @@ PHASES.forEach(([n,t,meta,items])=>{
 });
 function prog(){ const d=Object.values(saved).filter(Boolean).length; $('#pcount').textContent=`${d} of ${total} steps done`; $('#pbar').style.width=(d/total*100)+'%'; }
 prog();
+</script>
+
+<script id="dash-js">
+(function(){
+ var ids=['overview','companies','fundamentals','directory','explorer','file','health','method','build','projects','plan'];
+ var order=['overview','companies','fundamentals','directory','explorer','file','health','method','build','projects','plan'];
+ var names={overview:'Overview',companies:'Companies',fundamentals:'Fundamentals',directory:'Every company',explorer:'All records',file:'The file',health:'Data health',method:'Method',build:'The build',projects:'Projects compared',plan:'Plan'};
+ function show(id,push){
+  if(ids.indexOf(id)<0) id='overview';
+  ids.forEach(function(v){var e=document.getElementById(v); if(e) e.classList.toggle('on',v===id);});
+  document.querySelectorAll('.side a').forEach(function(a){a.classList.toggle('on',a.dataset.v===id)});
+  var t=document.getElementById('tb-title'); if(t) t.textContent=names[id];
+  document.title=names[id]+' · Vendor master intelligence';
+  document.body.classList.remove('menu');
+  if(push!==false && location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+  window.scrollTo(0,0);
+  window.dispatchEvent(new Event('resize'));
+ }
+ window.showView=show;
+ document.addEventListener('click',function(ev){
+  var a=ev.target.closest('a[href^="#"]'); if(!a) return;
+  var id=a.getAttribute('href').slice(1);
+  if(ids.indexOf(id)>=0){ev.preventDefault();show(id);}
+ });
+ var mb=document.getElementById('menubtn'); if(mb) mb.onclick=function(){document.body.classList.toggle('menu')};
+ document.addEventListener('click',function(ev){ if(document.body.classList.contains('menu') && !ev.target.closest('#side') && !ev.target.closest('#menubtn')) document.body.classList.remove('menu')});
+ document.querySelectorAll('.vpager button').forEach(function(b){b.onclick=function(){show(b.dataset.go)}});
+ window.addEventListener('hashchange',function(){show(location.hash.slice(1),false)});
+ document.addEventListener('keydown',function(ev){
+  if(/INPUT|TEXTAREA|SELECT/.test((ev.target.tagName||''))) return;
+  var cur=ids.filter(function(v){return document.getElementById(v).classList.contains('on')})[0]||'overview', i=order.indexOf(cur);
+  if(ev.key==='ArrowRight'&&i<order.length-1) show(order[i+1]);
+  if(ev.key==='ArrowLeft'&&i>0) show(order[i-1]);
+ });
+ show(location.hash.slice(1)||'overview',false);
+})();
 </script>
 </body>
 </html>
