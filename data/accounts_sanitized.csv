@@ -688,7 +688,7 @@ row_ref,name,type_code,kind,id_class,contact_kind,mailbox_domain,sector_guess,en
 688,[withheld],2,other,regular,none,,,
 689,[withheld],2,other,regular,person,,,
 690,[withheld],2,other,regular,person,,,
-691,[host company],0,company,regular,none,,,E1275
+691,CUMMINS SOUTH PACIFIC PTY LTD,0,company,regular,none,,,E1275
 692,[withheld],2,other,regular,role,,,
 693,MVC Engineering,2,company,regular,consumer,,Engineering & fabrication,E1410
 694,Alpha Printing Co Pty Ltd,2,company,regular,role,alphaprinting.com.au,,E0216

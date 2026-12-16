@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 56 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 70 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,10 +81,11 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **56**, covering **98** source rows (4.1% of company rows).
-- Entities profiled: 66 of 2,194 (3.0%).
+- Profiled companies: **70**, covering **121** source rows (5.1% of company rows).
+- Entities profiled: 80 of 2,194 (3.6%).
+- By tier: 56 large or national names, 14 small and mid-size companies (the tier that matters most for new clients).
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 31, Good 18, Low 7.
+- Confidence of the profiles: Medium 40, Good 19, Low 11.
 
 ## 6. Fundamentals of the profiled set
 
@@ -92,34 +93,63 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Foreign-owned subsidiary or affiliate | 34 | 60.7% |
-| Listed company | 6 | 10.7% |
-| Unclear or regional group | 4 | 7.1% |
-| Franchise network | 4 | 7.1% |
-| Subsidiary of a listed Australian group | 3 | 5.4% |
-| Private (family or Australian) | 3 | 5.4% |
-| Government-owned | 2 | 3.6% |
+| Foreign-owned subsidiary or affiliate | 34 | 48.6% |
+| Private (family or Australian) | 15 | 21.4% |
+| Listed company | 6 | 8.6% |
+| Subsidiary of a listed Australian group | 5 | 7.1% |
+| Unclear or regional group | 4 | 5.7% |
+| Franchise network | 4 | 5.7% |
+| Government-owned | 2 | 2.9% |
 
-- Listed on a stock exchange: 6 of 56.
+- Listed on a stock exchange: 6 of 70.
 - Employees known for 23 companies: median 1,900, mean 4,921, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
 | Sector (profiled) | Companies |
 |---|---:|
-| Services & facilities | 9 |
-| Transport & trucks | 9 |
+| Transport & trucks | 16 |
+| Services & facilities | 10 |
+| Mining & resources | 7 |
 | Power & electrical | 6 |
 | Energy & utilities | 6 |
-| Mining & resources | 6 |
-| Industrial supply | 5 |
+| Industrial supply | 6 |
 | Filtration & components | 4 |
+| Equipment hire & rental | 4 |
+| Parts & distribution | 4 |
 | Franchise networks | 4 |
 | Industrial & engineering | 3 |
-| Equipment hire & rental | 3 |
-| Parts & distribution | 1 |
 
-## 7. Reading the numbers
+## 7. Small and mid-size companies
 
+These are the companies most likely to become clients of a small software team. For each, the profile lists how the business works and where software could help. The opportunity notes are inferences from public descriptions, not statements by the companies.
+
+| Company | Size | Sector | HQ | Confidence |
+|---|---|---|---|---|
+| [Bicknells Transport](../research/bicknells-transport.md) | Small | Transport & trucks | Goulburn Valley VIC | Low |
+| [CBC Australia (Consolidated Bearing Co)](../research/cbc-australia-consolidated-bearing-co.md) | Mid-size | Industrial supply | Australia-wide | Medium |
+| [CMV Truck & Bus](../research/cmv-truck-bus.md) | Mid-size | Transport & trucks | Victoria (Derrimut and seven other sites) | Medium |
+| [Followmont Transport](../research/followmont-transport.md) | Large | Transport & trucks | Brisbane QLD | Good |
+| [Golding Contractors](../research/golding-contractors.md) | Mid to large | Mining & resources | Queensland | Medium |
+| [Hallam Truck Centre](../research/hallam-truck-centre.md) | Mid-size | Transport & trucks | Hallam VIC | Medium |
+| [HoseCo Australia](../research/hoseco-australia.md) | Small to mid-size | Parts & distribution | Midvale WA | Low to medium |
+| [Hydrosteer](../research/hydrosteer.md) | Small to mid-size | Parts & distribution | Bayswater and Laverton North VIC | Medium |
+| [Inland Truck Centres](../research/inland-truck-centres.md) | Mid-size | Transport & trucks | Dubbo NSW (head office) | Low to medium |
+| [JJ's Waste & Recycling](../research/jj-s-waste-recycling.md) | Mid-size | Services & facilities | Brisbane QLD and Victoria | Medium |
+| [MTQ Engine Systems](../research/mtq-engine-systems.md) | Mid-size | Parts & distribution | Australia-wide (head office Victoria) | Medium |
+| [Membrey's Transport & Crane Hire](../research/membrey-s-transport-crane-hire.md) | Small to mid-size | Equipment hire & rental | Dandenong South VIC | Medium |
+| [Network Transport Services](../research/network-transport-services.md) | Small to mid-size | Transport & trucks | Clayton VIC | Low |
+| [Ross Transport (R & A Ross)](../research/ross-transport-r-a-ross.md) | Mid-size | Transport & trucks | Port Kembla NSW | Medium |
+
+Recurring themes in the opportunity notes (count of mentions):
+
+| Theme | Mentions |
+|---|---:|
+| Tracking (parts, jobs, deliveries) | 7 |
+| Quoting and ordering | 3 |
+| Duplicate or merged vendor records | 3 |
+| Compliance and maintenance records | 3 |
+| Scheduling and job status | 3 |
+| Remittance contact per group | 2 |
 - Contact kinds come from rules on the email text. No address was tested or contacted.
 - Record classes come from ID prefixes. `OF` as one-off is an inference.
 - Fundamentals combine company pages, IBISWorld and similar profiles. Figures from different years should not be added together without care.

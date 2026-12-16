@@ -15,6 +15,7 @@ def parse(path):
     meta = {}
     for line in m.group(1).split('\n'):
         k, _, v = line.partition(':'); meta[k.strip()] = v.strip()
+    meta['size_band'] = meta.get('size_band', '')
     meta['rows'] = [int(x) for x in re.findall(r'\d+', meta.get('rows', ''))]
     meta['body'] = m.group(2)
     return meta
@@ -40,11 +41,11 @@ def main():
     profiles = [parse(p) for p in sorted((ROOT / 'research').glob('*.md'))]
     ents = list(csv.DictReader(open(ROOT / 'data/entities.csv', encoding='utf-8')))
     prof_rows = {r for p in profiles for r in p['rows']}
-    cols = ['slug', 'name', 'sector', 'hq', 'ownership', 'ownership_bucket', 'parent', 'listed', 'employees', 'revenue_aud_m', 'metric_note', 'confidence', 'source_rows']
+    cols = ['slug', 'name', 'tier', 'size_band', 'sector', 'hq', 'ownership', 'ownership_bucket', 'parent', 'listed', 'employees', 'revenue_aud_m', 'metric_note', 'confidence', 'source_rows']
     with open(ROOT / 'data/profiled_companies.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(cols)
         for p in profiles:
-            w.writerow([p['slug'], p['name'], p['sector'], p['hq'], p['ownership'], bucket(p['ownership']), p['parent'], p['listed'], p['employees'], p['revenue_aud_m'], p['metric_note'], p['confidence'], ' '.join(map(str, p['rows']))])
+            w.writerow([p['slug'], p['name'], p.get('tier') or 'large', p.get('size_band', ''), p['sector'], p['hq'], p['ownership'], bucket(p['ownership']), p['parent'], p['listed'], p['employees'], p['revenue_aud_m'], p['metric_note'], p['confidence'], ' '.join(map(str, p['rows']))])
     # backlog
     back = []
     for e in ents:
@@ -62,8 +63,9 @@ def main():
     reg = S['by_idclass_contact']['regular']; one = S['by_idclass_contact']['one_off']
     ext_none = reg.get('none', 0) + one.get('none', 0); ext_cons = reg.get('consumer', 0) + one.get('consumer', 0)
     ext_role = reg.get('role', 0) + one.get('role', 0); ext_person = reg.get('person', 0) + one.get('person', 0)
-    emps = [num(p['employees']) for p in profiles if num(p['employees'])]
-    revs = [num(p['revenue_aud_m']) for p in profiles if num(p['revenue_aud_m'])]
+    big = [p for p in profiles if (p.get('tier') or 'large') == 'large']
+    emps = [num(p['employees']) for p in big if num(p['employees'])]
+    revs = [num(p['revenue_aud_m']) for p in big if num(p['revenue_aud_m'])]
     own = C.Counter(bucket(p['ownership']) for p in profiles)
     sec = C.Counter(p['sector'] for p in profiles)
     conf = C.Counter(p['confidence'].split()[0].strip(':,(') for p in profiles)
@@ -110,6 +112,8 @@ def main():
     A('\n## 5. Research coverage\n')
     A(f'- Profiled companies: **{len(profiled := profiles)}**, covering **{prof_comp_rows}** source rows ({pct(prof_comp_rows, comp_rows)} of company rows).')
     A(f'- Entities profiled: {sum(1 for e in ents if e["profiled"] == "yes")} of {len(ents):,} ({pct(sum(1 for e in ents if e["profiled"] == "yes"), len(ents))}).')
+    tiers = C.Counter((p.get('tier') or 'large') for p in profiles)
+    A(f'- By tier: {tiers.get("large", 0)} large or national names, {tiers.get("small-mid", 0)} small and mid-size companies (the tier that matters most for new clients).')
     A('- The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.')
     A('- Confidence of the profiles: ' + ', '.join(f'{k} {v}' for k, v in conf.most_common()) + '.\n')
     A('## 6. Fundamentals of the profiled set\n')
@@ -121,7 +125,26 @@ def main():
     if revs: A(f'- Revenue (A$ million) known for {len(revs)} companies: median {st.median(revs):,.0f}, largest {max(revs):,.0f}, smallest {min(revs):,.1f}.')
     A('\n| Sector (profiled) | Companies |\n|---|---:|')
     for k, v in sec.most_common(): A(f'| {k} | {v} |')
-    A('\n## 7. Reading the numbers\n')
+    sm = [p for p in profiles if p.get('tier') == 'small-mid']
+    if sm:
+        A('\n## 7. Small and mid-size companies\n')
+        A('These are the companies most likely to become clients of a small software team. For each, the profile lists how the business works and where software could help. The opportunity notes are inferences from public descriptions, not statements by the companies.\n')
+        A('| Company | Size | Sector | HQ | Confidence |\n|---|---|---|---|---|')
+        for p in sorted(sm, key=lambda p: p['name']):
+            A(f"| [{p['name']}](../research/{p['slug']}.md) | {p.get('size_band', '')} | {p['sector']} | {p['hq']} | {p['confidence'].split(':')[0]} |")
+        opp = C.Counter()
+        for p in sm:
+            m = re.search(r'## Where software could help[^\n]*\n\n(.*?)\n\nSource-file', p['body'], re.S)
+            if m:
+                for line in m.group(1).split('\n'):
+                    t = line.lstrip('- ').lower()
+                    for key, label in [('schedul', 'Scheduling and job status'), ('track', 'Tracking (parts, jobs, deliveries)'), ('compliance', 'Compliance and maintenance records'), ('duplicate', 'Duplicate or merged vendor records'), ('quote', 'Quoting and ordering'), ('remittance', 'Remittance contact per group')]:
+                        if key in t: opp[label] += 1
+        if opp:
+            A('\nRecurring themes in the opportunity notes (count of mentions):\n')
+            A('| Theme | Mentions |\n|---|---:|')
+            for k, v in opp.most_common(): A(f'| {k} | {v} |')
+
     A('- Contact kinds come from rules on the email text. No address was tested or contacted.')
     A('- Record classes come from ID prefixes. `OF` as one-off is an inference.')
     A('- Fundamentals combine company pages, IBISWorld and similar profiles. Figures from different years should not be added together without care.')

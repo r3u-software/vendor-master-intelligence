@@ -11,7 +11,7 @@ and what do the larger companies do and how are they owned.
 
 | Path | What it holds |
 |---|---|
-| `research/*.md` | One profile per researched company (56 so far): what they do, size, ownership, how they operate, sources, confidence |
+| `research/*.md` | One profile per researched company (70 so far: 56 large or national names and 14 small and mid-size companies): what they do, size, ownership, how they operate, sources, confidence |
 | `data/accounts_sanitized.csv` | All 3,423 rows by row number, kind and contact quality. No emails, phones or supplier numbers |
 | `data/entities.csv` | Company-like rows grouped into about 2,200 entities |
 | `data/profiled_companies.csv` | Fundamentals of the researched companies |
@@ -22,7 +22,8 @@ and what do the larger companies do and how are they owned.
 
 ## Coverage, honestly
 
-- 56 companies are researched. They cover 98 source rows, about 4% of company rows.
+- 70 companies are researched: 56 large or national names and 14 small and mid-size companies. Small-company profiles add how the business works and where software could help (my inference, not a company statement).
+- Next: more small and mid-size companies from `data/research_backlog.csv`.
 - The other entities are mostly small local suppliers. They are classified from the file only (kind, contact quality, sector keywords).
 - Company figures come from public pages and third-party estimates (IBISWorld and similar), and may be dated. Each profile has its sources and a confidence note.
 - Mapping a row to a company is inferred from name and email domain.
