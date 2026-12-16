@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 201 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 211 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,12 +81,12 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **201**, covering **289** source rows (12.2% of company rows).
-- Entities profiled: 213 of 2,194 (9.7%).
-- By tier: 95 large or national names, 106 small and mid-size companies (the tier that matters most for new clients).
+- Profiled companies: **211**, covering **301** source rows (12.7% of company rows).
+- Entities profiled: 223 of 2,194 (10.2%).
+- By tier: 98 large or national names, 113 small and mid-size companies (the tier that matters most for new clients).
 - Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 108, Good 53, Low 40.
+- Confidence of the profiles: Medium 115, Good 53, Low 43.
 
 ## 6. Fundamentals of the profiled set
 
@@ -94,15 +94,15 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Private (family or Australian) | 98 | 48.8% |
-| Foreign-owned subsidiary or affiliate | 65 | 32.3% |
-| Unclear or regional group | 20 | 10.0% |
-| Listed company | 6 | 3.0% |
-| Subsidiary of a listed Australian group | 5 | 2.5% |
-| Franchise network | 4 | 2.0% |
-| Government-owned | 3 | 1.5% |
+| Private (family or Australian) | 103 | 48.8% |
+| Foreign-owned subsidiary or affiliate | 66 | 31.3% |
+| Unclear or regional group | 24 | 11.4% |
+| Listed company | 6 | 2.8% |
+| Subsidiary of a listed Australian group | 5 | 2.4% |
+| Franchise network | 4 | 1.9% |
+| Government-owned | 3 | 1.4% |
 
-- Listed on a stock exchange: 6 of 201.
+- Listed on a stock exchange: 6 of 211.
 - Employees known for 25 companies: median 2,000, mean 5,500, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
@@ -125,8 +125,10 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Engineering & fabrication | 2 |
 | Electrical contracting | 2 |
 | Truck and bus dealership | 2 |
+| Industrial and commercial doors | 1 |
 | Truck, bus and trailer brake systems supply | 1 |
 | Battery importing and distribution | 1 |
+| Mobile lighting towers and power equipment | 1 |
 | Pest control | 1 |
 | Electrical engineering, mining and industrial electrification | 1 |
 | Auto electrical | 1 |
@@ -149,15 +151,18 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Electrical wholesale | 1 |
 | Workers compensation insurance (NSW coal industry) | 1 |
 | Generator and power control systems | 1 |
+| Electrical, HVAC and plumbing contractor | 1 |
 | Industrial cooling and heat exchange | 1 |
 | Truck dealership and service | 1 |
 | Fuel and lubricants distribution | 1 |
 | Crane hire and heavy lifting | 1 |
+| Belts, hoses and drive components distribution | 1 |
 | IT hardware and services | 1 |
 | Turbochargers and diesel fuel injection parts | 1 |
 | Storage and materials-handling systems | 1 |
 | Diesel engines, parts and service | 1 |
 | Automotive aftermarket driveline parts and services | 1 |
+| Drivetrain, engine and transmission supply and service | 1 |
 | Pump manufacturing | 1 |
 | Electrical, fire and biomedical compliance testing | 1 |
 | LPG supply | 1 |
@@ -191,9 +196,13 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Recruitment and workforce solutions | 1 |
 | Elevators, escalators & building access | 1 |
 | Professional services (audit, tax, advisory, consulting) | 1 |
+| Civil and building construction | 1 |
 | Industrial coatings and paint manufacturing | 1 |
+| Vehicle leasing and fleet management | 1 |
 | Optical retail | 1 |
+| Truck parts and repairs | 1 |
 | Engineered exhausts and thermal covers for heavy equipment | 1 |
+| Mining equipment machining and rock drill rebuilds | 1 |
 | Staffing and recruitment | 1 |
 | Plumbing and gas fitting | 1 |
 | Alternator sales and support | 1 |
@@ -205,6 +214,7 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Heavy vehicle accident repairs | 1 |
 | Heavy-duty exhaust manufacture and supply | 1 |
 | Truck dealership (Western Star) | 1 |
+| Cleaning products and paint supplies | 1 |
 | Transport and logistics | 1 |
 | Road freight and distribution | 1 |
 | Courier and taxi truck services | 1 |
@@ -241,10 +251,12 @@ These are the companies most likely to become clients of a small software team. 
 | Company | Size | Sector | HQ | Confidence |
 |---|---|---|---|---|
 | [ABC Heavy Engineering (Australian Bearings Corporation Pty Ltd)](../research/australian-bearings-corporation-pty-e0123.md) | Small to mid-size | Heavy engineering and component repair | Mackay, Queensland | Low |
+| [Able Door Services](../research/able-door-services-nsw-pty-ltd-e0125.md) | Small | Industrial and commercial doors | Wetherill Park NSW | Medium |
 | [Adtrans Truck Centre](../research/adtrans-truck-centre-e0156.md) | Mid-size | Truck dealership | Victoria and NSW | Medium |
 | [Air Brake Corporation of Australia Pty Ltd](../research/air-brake-corporation-e0180.md) | Small to mid-size | Truck, bus and trailer brake systems supply | Hornsby, NSW | Low |
 | [Air Radiators](../research/air-radiators.md) | Mid-size | Industrial & engineering | Lara VIC | Medium |
 | [All Metal Solutions](../research/all-metal-solutions-pty-ltd-e0206.md) | Small | Engineering & fabrication | Mackay (Paget), QLD | Medium |
+| [Allight Pty Ltd](../research/allight-pty-ltd-e0203.md) | Mid | Mobile lighting towers and power equipment | Landsdale (Perth) WA | Medium |
 | [Allstate Pest Control Pty Ltd](../research/allstate-pest-control-pty-ltd-e0207.md) | Small to mid-size | Pest control | Adelaide, SA | Good |
 | [Arkon Auto Electrical & Instruments Pty Ltd](../research/arkon-auto-electrical-e0255.md) | Small | Auto electrical | Wodonga VIC | Medium |
 | [Australian Trucking Association](../research/australian-trucking-association-act-e2045.md) | Small to mid-size | Industry association (trucking) | Forrest, ACT | Good |
@@ -264,6 +276,7 @@ These are the companies most likely to become clients of a small software team. 
 | [Central West Diesel](../research/central-west-diesel-pty-ltd-e0438.md) | Small | Diesel repair & parts | Forbes, NSW | Low |
 | [Coal Mines Insurance Pty Ltd (CMI), subsidiary of Coal Services Pty Limited](../research/coal-mines-insurance-pty-ltd-e0469.md) | Mid-size | Workers compensation insurance (NSW coal industry) | New South Wales | Good |
 | [ComAp Pty Ltd](../research/comap-pty-ltd-e0476.md) | Small to mid-size | Generator and power control systems | Adelaide SA per one source (other sources say Perth WA or Yarraville VIC) | Medium |
+| [Comlek Group Pty Ltd](../research/comlek-group-pty-ltd-e0044.md) | Mid | Electrical, HVAC and plumbing contractor | Mackay Harbour QLD | Medium |
 | [Crib Point Engineering Pty Ltd](../research/crib-point-engineering-pty-ltd-e0508.md) | Small | Engineering & fabrication | Crib Point, Victoria | Low |
 | [Crokers Fuel & Oils Pty Ltd](../research/crokers-fuel-oils-pty-ltd-e0518.md) | Small to mid-size | Fuel and lubricants distribution | Paget (Mackay), QLD | Medium |
 | [Crokers Truck Centre](../research/croker-truck-centre-e0519.md) | Small to mid-size | Truck dealership and service | Mackay, QLD | Medium |
@@ -303,11 +316,14 @@ These are the companies most likely to become clients of a small software team. 
 | [Jenkin Bros Engineers (Australia) Pty Ltd](../research/jenkin-bros-engineers-aust-p-l-ce-e0945.md) | Mid-size | Engineering and fabrication | Melbourne outer east, VIC | Medium |
 | [Jenkin Bros Engineers (Australia) Pty Ltd, trading as Jenera](../research/jenkin-bros-engineers-aust-p-l-e0944.md) | Small to mid-size | Metal fabrication and engineering | Bayswater, Victoria (Melbourne) | Good |
 | [John Papas Trailers](../research/john-papas-trailers-aust-pty-ltd-e1654.md) | Small to mid-size | Trailer manufacturing and sales | Welshpool, WA | Medium |
+| [KSG Civil and Construction Pty Ltd](../research/ksg-civil-and-construction-pty-ltd-e0066.md) | Small | Civil and building construction | Mackay QLD | Low |
 | [Lacnam Paints Australia](../research/lacnam-paints-australia-e1021.md) | Small | Industrial coatings and paint manufacturing | Girraween NSW | Low |
 | [Laser Electrical Swan Hill (formerly Elliott's Electrical)](../research/elliott-s-electrical-e1026.md) | Small to mid-size | Electrical contracting | Swan Hill, Vic | Medium |
 | [MRAEL Limited](../research/mrael-limited-e1162.md) | Mid-size | Apprenticeship employment & training | Mackay, QLD | Medium |
 | [MTQ Engine Systems](../research/mtq-engine-systems.md) | Mid-size | Parts & distribution | Australia-wide (head office Victoria) | Medium |
+| [Mackay Truck Parts & Repairs](../research/mackay-truck-parts-service-e1064.md) | Small | Truck parts and repairs | Paget (Mackay) QLD | Medium |
 | [Mammoth Equipment & Exhausts (MEI Group)](../research/mammoth-equipment-exhausts-e0068.md) | Mid-size | Engineered exhausts and thermal covers for heavy equipment | Canning Vale, Perth, WA | Medium |
+| [Mangelsdorf Engineering Pty Ltd](../research/mangelsdorf-engineering-pty-ltd-e1085.md) | Small | Mining equipment machining and rock drill rebuilds | Perth and Kalgoorlie WA | Low |
 | [McCarthy Plumbing Group (formerly David McCarthy Plumbing)](../research/mccarthy-plumbing-group-e0070.md) | Small | Plumbing and gas fitting | Laverton North, Victoria | Medium |
 | [Mecc Alte Alternators Pty Ltd](../research/mecc-alte-alternators-pty-ltd-e1114.md) | Small to mid-size | Alternator sales and support | Dry Creek, SA | Medium |
 | [Membrey's Transport & Crane Hire](../research/membrey-s-transport-crane-hire.md) | Small to mid-size | Equipment hire & rental | Dandenong South VIC | Medium |
@@ -316,6 +332,7 @@ These are the companies most likely to become clients of a small software team. 
 | [Mini-Tankers Australia Pty Ltd (Refuelling Solutions group)](../research/mini-tankers-australia-pty-ltd-e1763.md) | Mid-size | Mobile fuel and lubricant delivery | Australia-wide | Medium |
 | [Monaro Freight](../research/monaro-freight-e1887.md) | Small | Freight and haulage | Cooma NSW | Low |
 | [Multi-wing Australia](../research/multi-wing-australia-e1173.md) | Small | Axial fans (industrial cooling/ventilation) | Tullamarine VIC | Low |
+| [NQ Cleaning & Paints](../research/nq-cleaning-paints-e1610.md) | Small | Cleaning products and paint supplies | Mackay QLD | Low |
 | [National Truck Repairs Newcastle Pty Ltd](../research/national-truck-repairs-newcastle-p-l-e1615.md) | Small | Heavy vehicle accident repairs | Beresfield (Newcastle), NSW | Low |
 | [Nelson Exhaust (QLD) Pty Ltd](../research/nelson-exhaust-qld-pty-ltd-e1582.md) | Small | Heavy-duty exhaust manufacture and supply | Rocklea, QLD | Medium |
 | [Network Transport Services](../research/network-transport-services.md) | Small to mid-size | Transport & trucks | Clayton VIC | Low |
@@ -351,10 +368,10 @@ Recurring themes in the opportunity notes (count of mentions):
 
 | Theme | Mentions |
 |---|---:|
-| Tracking (parts, jobs, deliveries) | 51 |
-| Scheduling and job status | 32 |
-| Compliance and maintenance records | 11 |
-| Quoting and ordering | 10 |
+| Tracking (parts, jobs, deliveries) | 57 |
+| Scheduling and job status | 35 |
+| Compliance and maintenance records | 13 |
+| Quoting and ordering | 12 |
 | Duplicate or merged vendor records | 3 |
 | Remittance contact per group | 2 |
 - Contact kinds come from rules on the email text. No address was tested or contacted.
