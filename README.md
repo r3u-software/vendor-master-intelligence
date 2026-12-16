@@ -24,7 +24,7 @@ and what do the larger companies do and how are they owned.
 
 ## Coverage, honestly
 
-- About 274 companies have profiles in `research/`, plus 90 companies searched with nothing reliable found (`data/research_not_found.csv`). About 1,830 are not yet searched. Research runs in batches of 30 to 50 by rank, limited by the web search budget; see `data/entities_ranked.csv` for each company's status.
+- About 411 companies are researched (399 profile files in `research/`), plus 168 companies searched with nothing reliable found (`data/research_not_found.csv`). About 1,615 are not yet searched. Research runs in batches of 30 to 50 by rank, limited by the web search budget; see `data/entities_ranked.csv` for each company's status.
 - Every other company is listed in `data/entities_ranked.csv` and on the dashboard, classified from the file only (not web-researched).
 - Next: more small and mid-size companies from `data/research_backlog.csv`.
 - The other entities are mostly small local suppliers. They are classified from the file only (kind, contact quality, sector keywords).
