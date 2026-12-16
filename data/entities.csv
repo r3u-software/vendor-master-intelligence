@@ -3,34 +3,34 @@ E0001,Pirtek - Wacol Pty Ltd,23,499 512 642 817 876 1179 1421 1694 1708 1760 183
 E0002,AUSTRALIA POST 4737,9,480 481 482 483 485 486 487 492 494,,0,0,0,9,0,"Government, health & community",yes
 E0003,Cleanaway - Adelaide,8,79 81 117 186 477 771 1277 1881,cleanaway.com.au,5,3,0,0,"0,2","Property, facilities & services",yes
 E0004,SNAP - ON TOOLS,8,37 1309 1813 2196 2774 3058 3288 3309,snapon.com,1,7,0,0,"0,2","Parts, hydraulics & supplies",yes
-E0005,AI GROUP LIMITED,4,2810 3079 3195 3398,aigroup.com.au,2,2,0,0,2,,no
+E0005,AI GROUP LIMITED,4,2810 3079 3195 3398,aigroup.com.au,2,2,0,0,2,,yes
 E0006,SWANE'S TRUCK CENTRE,4,206 417 452 3312,inlandtruckcentres.com.au,4,0,0,0,"0,2",Transport & logistics,yes
 E0007,JANI - KING MELBOURNE,4,85 567 2313 2891,janiking.com.au,4,0,0,0,"0,2","Property, facilities & services",yes
 E0008,Toyota Material Handling - Wetherill,4,832 877 921 992,tmha.com.au,4,0,0,0,2,,yes
 E0009,TOTAL TOOLS FERNTREE GULLY,4,414 1918 1984 2838,totaltools.com.au,2,2,0,0,"0,2","Parts, hydraulics & supplies",yes
 E0010,Volvo Commercial Vehicles-Townsville,4,559 577 632 903,volvo.com,4,0,0,0,"0,2",Transport & logistics,yes
-E0011,WESTERN ENVIRONMENTAL (VIC) PTY LTD,4,3081 3266 3286 3327,westenv.com.au,2,2,0,0,2,,no
+E0011,WESTERN ENVIRONMENTAL (VIC) PTY LTD,4,3081 3266 3286 3327,westenv.com.au,2,2,0,0,2,,yes
 E0012,AUSTRALIA POST 6122226,3,484 1031 2105,auspost.com.au,0,3,0,0,"0,2","Government, health & community",yes
 E0013,Seton Australia Pty Ltd,3,703 2088 2103,bradycorp.com,3,0,0,0,2,,no
-E0014,MILDURA TRUCK CENTRE,3,90 326 1225,milduratruck.com.au,3,0,0,0,"0,2",Transport & logistics,no
+E0014,MILDURA TRUCK CENTRE,3,90 326 1225,milduratruck.com.au,3,0,0,0,"0,2",Transport & logistics,yes
 E0015,Snap on Tools (Smithfield),3,840 964 1207,,0,0,3,0,2,"Parts, hydraulics & supplies",yes
 E0016,P & D DIESEL SERVICE,3,78 126 1071,netconnect.com.au,0,3,0,0,"0,2","Parts, hydraulics & supplies",no
 E0017,RENASCENT WESTERN AUSTRALIA PTY LTD,3,2837 2846 3048,renascent.com.au,2,1,0,0,2,,no
 E0018,TOLL NORTH PTY LTD,3,152 942 1625,tollgroup.com,0,3,0,0,"0,2",Transport & logistics,yes
 E0019,Wesfarmers Limited - Blackwoods Syd,3,15 686 711,wisau.com.au,3,0,0,0,"0,2",Agriculture & rural,yes
 E0020,Able Line Marking Pty Ltd,2,1146 2601,ablelinemarking.com.au,2,0,0,0,2,,no
-E0021,Air Radiators Pty Ltd,2,51 926,airrads.com.au,2,0,0,0,"0,2","Parts, hydraulics & supplies",no
+E0021,Air Radiators Pty Ltd,2,51 926,airrads.com.au,2,0,0,0,"0,2","Parts, hydraulics & supplies",yes
 E0022,Air Systems Maintenance P.L,2,1150 1895,airsys.com.au,0,2,0,0,2,Engineering & fabrication,no
 E0023,Allweld Services Pty Ltd,2,834 3007,allweldservices.com.au,2,0,0,0,2,Engineering & fabrication,no
 E0024,Alsco,2,138 1073,alsco.com.au,0,2,0,0,"0,2",,yes
 E0025,Australian Laboratory Services Pty L,2,1049 1426,alsglobal.com,2,0,0,0,2,,no
-E0026,BOMBARDIER TRANSPORTATION AUSTRALIA,2,488 3296,alstomgroup.com,1,1,0,0,"0,2",Transport & logistics,no
+E0026,BOMBARDIER TRANSPORTATION AUSTRALIA,2,488 3296,alstomgroup.com,1,1,0,0,"0,2",Transport & logistics,yes
 E0027,Ampcontrol (QLD) Pty Ltd,2,1075 3342,ampcontrolgroup.com,1,1,0,0,2,,no
 E0028,Aon Risk Services,2,649 3297,aon.com,1,1,0,0,2,,no
-E0029,Air Radiators - Industrial P/L,2,17 1409,arindustrial.com.au,2,0,0,0,"0,2","Parts, hydraulics & supplies",no
+E0029,Air Radiators - Industrial P/L,2,17 1409,arindustrial.com.au,2,0,0,0,"0,2","Parts, hydraulics & supplies",yes
 E0030,ATB MORTON (NSW) PTY LTD,2,1799 1906,atbmorton.com.au,1,1,0,0,2,,no
 E0031,EPIROC AUSTRALIA PTY LTD,2,55 1557,atlascopco.com,2,0,0,0,"0,2",,yes
-E0032,BAC Sytems Pty Ltd,2,88 1231,bacsystems.com.au,2,0,0,0,"0,2",,no
+E0032,BAC Sytems Pty Ltd,2,88 1231,bacsystems.com.au,2,0,0,0,"0,2",,yes
 E0033,G BISHOPS TRANSPORT SERVICES,2,1880 3294,bishopstransport.com.au,2,0,0,0,2,Transport & logistics,no
 E0034,B M WEBB HOLDINGS PTY LTD,2,187 2894,bmwebb.com,1,1,0,0,"0,2",,no
 E0035,CAPITAL TRANSPORT,2,580 1538,capitaltransport.com.au,0,2,0,0,2,Transport & logistics,no
@@ -38,7 +38,7 @@ E0036,CAVILL POWER PRODUCTS,2,75 1847,cavpower.com,2,0,0,0,"0,2",Electrical & po
 E0037,Chartercom Security Pty Ltd,2,1126 3316,ccsecurity.com.au,1,1,0,0,2,"Property, facilities & services",no
 E0038,C.H. Robinson Worldwide (AU) P/L AUD,2,905 1035,chrobinson.com,2,0,0,0,2,,no
 E0039,CIRCULAR SOLUTIONS PTY LTD.,2,3289 3290,circularsolutions.com.au,0,2,0,0,2,,no
-E0040,CJD EQUIPMENT PTY LTD,2,93 1358,cjd.com.au,2,0,0,0,"0,2",Transport & logistics,no
+E0040,CJD EQUIPMENT PTY LTD,2,93 1358,cjd.com.au,2,0,0,0,"0,2",Transport & logistics,yes
 E0041,CMTP PTY LTD,2,1324 1687,cmtp.com.au,0,2,0,0,2,,no
 E0042,CMV TRUCK & BUS PTY LTD,2,252 418,cmv.com.au,1,1,0,0,0,Transport & logistics,yes
 E0043,CBRE (c) Pty Ltd,2,2406 3210,colliers.com,0,2,0,0,2,,no
@@ -70,7 +70,7 @@ E0068,MAMMOTH EQUIPMENT & EXHAUSTS,2,1280 2553,mammothequip.com.au,2,0,0,0,2,"Pa
 E0069,Whitsunday Diesel & Marine,2,969 2200,matilda.net.au,0,2,0,0,2,"Parts, hydraulics & supplies",no
 E0070,MCCARTHY PLUMBING GROUP,2,2576 3321,mccarthyplumbinggroup.com.au,1,1,0,0,2,"Property, facilities & services",no
 E0071,MENDHAM MACHINERY P/L,2,589 1020,mendham.com.au,2,0,0,0,2,Engineering & fabrication,no
-E0072,MM ELECTRICAL MERCHANDISING,2,24 48,mmem.com.au,2,0,0,0,0,Electrical & power,no
+E0072,MM ELECTRICAL MERCHANDISING,2,24 48,mmem.com.au,2,0,0,0,0,Electrical & power,yes
 E0073,MTQ ENGINE SYSTEMS,2,107 3222,mtqes.com.au,1,1,0,0,"0,2",,yes
 E0074,HEAVY HAULAGE TOWING,2,1531 1926,,0,0,2,0,2,Transport & logistics,no
 E0075,The Trustee for BSP Diesel,2,2307 3167,,0,0,2,0,2,"Parts, hydraulics & supplies",no
@@ -82,7 +82,7 @@ E0080,Origin Energy (Electricity),2,997 1809,originenergy.com.au,2,0,0,0,2,Elect
 E0081,PACCAR AUSTRALIA - BAYSWATER,2,197 1428,paccar.com,1,1,0,0,"0,2",,yes
 E0082,Petro Industrial (BNE) Pty Ltd,2,1139 1154,petroindustrial.com.au,2,0,0,0,2,,no
 E0083,PRIME FACILITIES MANAGEMENT PTY LTD,2,1295 2937,primegroup.net.au,1,1,0,0,2,"Property, facilities & services",no
-E0084,PROGRAMMED MAINTENANCE SERVICES LTD,2,457 3089,programmed.com.au,0,2,0,0,"0,2",,no
+E0084,PROGRAMMED MAINTENANCE SERVICES LTD,2,457 3089,programmed.com.au,0,2,0,0,"0,2",,yes
 E0085,PROJECT MANAGEMENT AND DESIGN PTY LT,2,1676 2920,promand.com,1,1,0,0,2,,no
 E0086,PR POWER,2,1849 2459,prpower.com,1,1,0,0,2,Electrical & power,no
 E0087,BWC ENTERPRISES PTY LTD,2,1424 3159,qq.com,0,2,0,0,2,,no
@@ -95,16 +95,16 @@ E0093,Seeley Auto Electrical Pty Ltd,2,780 2702,seeleyautoelectrical.com.au,2,0,
 E0094,SG FLEET AUSTRALIA PTY LIMITED,2,3293 3318,sgfleet.com,2,0,0,0,2,,no
 E0095,SICADA FIRE & SAFETY PTY LTD T/A FIR,2,727 2104,sicada.com.au,2,0,0,0,2,"Government, health & community",no
 E0096,Industrial Plant Training Group,2,2122 3103,starttraining.com.au,1,1,0,0,2,,no
-E0097,ST JOHN AMBULANCE SERVICE INC W A,2,441 1224,stjohnwa.com.au,2,0,0,0,"0,2","Government, health & community",no
+E0097,ST JOHN AMBULANCE SERVICE INC W A,2,441 1224,stjohnwa.com.au,2,0,0,0,"0,2","Government, health & community",yes
 E0098,Telstra Corporation,2,99 3251,team.telstra.com,1,1,0,0,"0,2",,yes
 E0099,Temp Log Australia,2,924 3357,templog.com.au,2,0,0,0,2,,no
 E0100,Teterin Engineering Co. Pty Limited,2,1954 3374,teterin.com.au,1,1,0,0,2,Engineering & fabrication,no
 E0101,IMPRESSIVE LANDSCAPES PTY LTD T/A TR,2,2174 2388,tpr.com.au,2,0,0,0,2,"Property, facilities & services",no
 E0102,VERDEX EQUIPMENT PTY LTD,2,3169 3190,verdex.com.au,2,0,0,0,2,,no
 E0103,Barata Pty Ltd,2,600 662,victoriatrucking.com.au,0,2,0,0,2,Transport & logistics,no
-E0104,Voith Turbo Pty Ltd,2,149 2762,voith.com,1,1,0,0,"0,2",,no
+E0104,Voith Turbo Pty Ltd,2,149 2762,voith.com,1,1,0,0,"0,2",,yes
 E0105,Wilson Security & Locksmith Services,2,841 1398,wilsonsecurity.com.au,2,0,0,0,2,"Property, facilities & services",no
-E0106,ZF Services Australia Pty Ltd (AUD),2,146 906,zf.com,2,0,0,0,"0,2",,no
+E0106,ZF Services Australia Pty Ltd (AUD),2,146 906,zf.com,2,0,0,0,"0,2",,yes
 E0107,PROFESSIONAL ELEVATOR SOLUTIONS PTY,1,2295,1300elevators.com.au,0,1,0,0,2,,no
 E0108,KUGA AUSTRALIA PTY LTD,1,2978,13kuga.com.au,0,1,0,0,2,,no
 E0109,FIRST CHOICE CLEANING SERVICES,1,1472,1stchoicecleaning.com.au,0,1,0,0,2,"Property, facilities & services",no
@@ -2145,7 +2145,7 @@ E2143,WESTCARE INDUSTRIES,1,1759,westcare.com.au,0,1,0,0,2,,no
 E2144,West Coast Forklifts Pty Ltd,1,698,westcoastforklifts.com.au,1,0,0,0,2,,no
 E2145,Westco Truck Sales (Qld),1,131,westcotrucksales.com.au,0,1,0,0,0,Transport & logistics,no
 E2146,West Crane Services Pty Ltd,1,2101,westcranes.com.au,1,0,0,0,2,Construction & civil,no
-E2147,WESTERN ENVIRONMENTAL (QLD) PTY LTD,1,3192,westernenv.com.au,0,1,0,0,2,,no
+E2147,WESTERN ENVIRONMENTAL (QLD) PTY LTD,1,3192,westernenv.com.au,0,1,0,0,2,,yes
 E2148,WESTERN PLAINS MOTORS PTY LTD,1,3422,westernplainsmotors.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E2149,S.M.A Motors Pty Ltd T/as City Hino,1,1563,westerntoyota.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E2150,WEST GROUP DOORS,1,2150,westgroupdoors.com.au,1,0,0,0,2,,no

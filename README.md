@@ -11,11 +11,12 @@ and what do the larger companies do and how are they owned.
 
 | Path | What it holds |
 |---|---|
-| `research/*.md` | One profile per researched company (70 so far: 56 large or national names and 14 small and mid-size companies): what they do, size, ownership, how they operate, sources, confidence |
+| `research/*.md` | One profile per researched company (82 so far): what they do, size, ownership, how they operate, sources, confidence |
 | `data/accounts_sanitized.csv` | All 3,423 rows by row number, kind and contact quality. No emails, phones or supplier numbers |
 | `data/entities_ranked.csv` | Every company-like entity (2,194) ranked by fit score, marked researched or classified only |
 | `data/entities.csv` | Company-like rows grouped into about 2,200 entities |
 | `data/profiled_companies.csv` | Fundamentals of the researched companies |
+| `data/research_not_found.csv` | Companies searched where nothing reliable turned up. They stay in the directory with that status |
 | `data/research_backlog.csv` | The next 200 entities to research, ranked. Claim one in the `claimed_by` column |
 | `analysis/` | `REPORT.md` and `stats.json` |
 | `scripts/` | `analyze.py` and `build_report.py` |
@@ -23,7 +24,7 @@ and what do the larger companies do and how are they owned.
 
 ## Coverage, honestly
 
-- 70 companies are researched: 56 large or national names and 14 small and mid-size companies. Small-company profiles add how the business works and where software could help (my inference, not a company statement).
+- 82 companies are profiled, plus 5 searched with nothing reliable found (`data/research_not_found.csv`). The rest are not yet searched. Small-company profiles add how the business works and where software could help (my inference, not a company statement).
 - Every other company is listed in `data/entities_ranked.csv` and on the dashboard, classified from the file only (not web-researched).
 - Next: more small and mid-size companies from `data/research_backlog.csv`.
 - The other entities are mostly small local suppliers. They are classified from the file only (kind, contact quality, sector keywords).

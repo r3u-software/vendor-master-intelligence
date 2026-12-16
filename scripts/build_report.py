@@ -47,9 +47,11 @@ def main():
         for p in profiles:
             w.writerow([p['slug'], p['name'], p.get('tier') or 'large', p.get('size_band', ''), p['sector'], p['hq'], p['ownership'], bucket(p['ownership']), p['parent'], p['listed'], p['employees'], p['revenue_aud_m'], p['metric_note'], p['confidence'], ' '.join(map(str, p['rows']))])
     # backlog
+    nf_path = ROOT / 'data/research_not_found.csv'
+    nf = {r['name'].strip().upper(): r['outcome'] for r in csv.DictReader(open(nf_path, encoding='utf-8'))} if nf_path.exists() else {}
     back = []
     for e in ents:
-        if e['profiled'] == 'yes': continue
+        if e['profiled'] == 'yes' or e['name'].strip().upper() in nf: continue
         n = int(e['accounts']); types = e['types'].split(',')
         score = n * 3 + (5 if '0' in types else 0) + (3 if e['mailbox_domain'] else 0) + (2 if e['sector_guess'] else 0)
         back.append((score, e))
@@ -63,12 +65,12 @@ def main():
     for e in ents:
         n = int(e['accounts']); types = e['types'].split(',')
         score = n * 3 + (5 if '0' in types else 0) + (3 if e['mailbox_domain'] else 0) + (2 if e['sector_guess'] else 0) + (2 if int(e['role']) else 0)
-        ranked.append((e['profiled'] != 'yes', -score, e['name'], score, e))
-    ranked.sort(key=lambda x: x[:3])
+        ranked.append((e['profiled'] != 'yes', e['name'].strip().upper() not in nf, -score, e['name'], score, e))
+    ranked.sort(key=lambda x: x[:4])
     with open(ROOT / 'data/entities_ranked.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f); w.writerow(['rank', 'entity_id', 'name', 'status', 'fit_score', 'accounts', 'mailbox_domain', 'sector_guess', 'type_codes', 'source_rows'])
-        for i, (_, _, _, sc, e) in enumerate(ranked, start=1):
-            w.writerow([i, e['entity_id'], e['name'], 'researched' if e['profiled'] == 'yes' else 'classified only', sc, e['accounts'], e['mailbox_domain'], e['sector_guess'], e['types'], e['rows']])
+        for i, (_, _, _, _, sc, e) in enumerate(ranked, start=1):
+            w.writerow([i, e['entity_id'], e['name'], 'researched' if e['profiled'] == 'yes' else ('searched, nothing found' if e['name'].strip().upper() in nf else 'not yet searched'), sc, e['accounts'], e['mailbox_domain'], e['sector_guess'], e['types'], e['rows']])
     N = S['total']; kind = S['kind']; ck = S['contact_kind']; idc = S['id_class']
     ext = idc['regular'] + idc['one_off']
     reg = S['by_idclass_contact']['regular']; one = S['by_idclass_contact']['one_off']
@@ -125,7 +127,7 @@ def main():
     A(f'- Entities profiled: {sum(1 for e in ents if e["profiled"] == "yes")} of {len(ents):,} ({pct(sum(1 for e in ents if e["profiled"] == "yes"), len(ents))}).')
     tiers = C.Counter((p.get('tier') or 'large') for p in profiles)
     A(f'- By tier: {tiers.get("large", 0)} large or national names, {tiers.get("small-mid", 0)} small and mid-size companies (the tier that matters most for new clients).')
-    A(f'- Every other entity is listed with a fit score in `data/entities_ranked.csv` ({len(ents):,} rows). They are classified from the file only, not web-researched.')
+    A(f'- Every other entity is listed with a fit score in `data/entities_ranked.csv` ({len(ents):,} rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.')
     A('- The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.')
     A('- Confidence of the profiles: ' + ', '.join(f'{k} {v}' for k, v in conf.most_common()) + '.\n')
     A('## 6. Fundamentals of the profiled set\n')

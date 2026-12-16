@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 70 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 82 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,12 +81,12 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **70**, covering **121** source rows (5.1% of company rows).
-- Entities profiled: 80 of 2,194 (3.6%).
-- By tier: 56 large or national names, 14 small and mid-size companies (the tier that matters most for new clients).
-- Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). They are classified from the file only, not web-researched.
+- Profiled companies: **82**, covering **153** source rows (6.5% of company rows).
+- Entities profiled: 94 of 2,194 (4.3%).
+- By tier: 64 large or national names, 18 small and mid-size companies (the tier that matters most for new clients).
+- Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 40, Good 19, Low 11.
+- Confidence of the profiles: Medium 48, Good 21, Low 13.
 
 ## 6. Fundamentals of the profiled set
 
@@ -94,31 +94,32 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Foreign-owned subsidiary or affiliate | 34 | 48.6% |
-| Private (family or Australian) | 15 | 21.4% |
-| Listed company | 6 | 8.6% |
-| Subsidiary of a listed Australian group | 5 | 7.1% |
-| Unclear or regional group | 4 | 5.7% |
-| Franchise network | 4 | 5.7% |
-| Government-owned | 2 | 2.9% |
+| Foreign-owned subsidiary or affiliate | 38 | 46.3% |
+| Private (family or Australian) | 20 | 24.4% |
+| Unclear or regional group | 7 | 8.5% |
+| Listed company | 6 | 7.3% |
+| Subsidiary of a listed Australian group | 5 | 6.1% |
+| Franchise network | 4 | 4.9% |
+| Government-owned | 2 | 2.4% |
 
-- Listed on a stock exchange: 6 of 70.
-- Employees known for 23 companies: median 1,900, mean 4,921, largest 34,683, smallest 600.
+- Listed on a stock exchange: 6 of 82.
+- Employees known for 25 companies: median 2,000, mean 5,500, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
 | Sector (profiled) | Companies |
 |---|---:|
-| Transport & trucks | 16 |
-| Services & facilities | 10 |
+| Transport & trucks | 18 |
+| Services & facilities | 12 |
+| Power & electrical | 7 |
 | Mining & resources | 7 |
-| Power & electrical | 6 |
 | Energy & utilities | 6 |
+| Industrial & engineering | 6 |
 | Industrial supply | 6 |
+| Equipment hire & rental | 5 |
+| Parts & distribution | 5 |
 | Filtration & components | 4 |
-| Equipment hire & rental | 4 |
-| Parts & distribution | 4 |
 | Franchise networks | 4 |
-| Industrial & engineering | 3 |
+| Government & community | 2 |
 
 ## 7. Small and mid-size companies
 
@@ -126,6 +127,8 @@ These are the companies most likely to become clients of a small software team. 
 
 | Company | Size | Sector | HQ | Confidence |
 |---|---|---|---|---|
+| [Air Radiators](../research/air-radiators.md) | Mid-size | Industrial & engineering | Lara VIC | Medium |
+| [BAC Systems](../research/bac-systems.md) | Small to mid-size | Industrial & engineering | Glendenning NSW | Medium |
 | [Bicknells Transport](../research/bicknells-transport.md) | Small | Transport & trucks | Goulburn Valley VIC | Low |
 | [CBC Australia (Consolidated Bearing Co)](../research/cbc-australia-consolidated-bearing-co.md) | Mid-size | Industrial supply | Australia-wide | Medium |
 | [CMV Truck & Bus](../research/cmv-truck-bus.md) | Mid-size | Transport & trucks | Victoria (Derrimut and seven other sites) | Medium |
@@ -138,15 +141,17 @@ These are the companies most likely to become clients of a small software team. 
 | [JJ's Waste & Recycling](../research/jj-s-waste-recycling.md) | Mid-size | Services & facilities | Brisbane QLD and Victoria | Medium |
 | [MTQ Engine Systems](../research/mtq-engine-systems.md) | Mid-size | Parts & distribution | Australia-wide (head office Victoria) | Medium |
 | [Membrey's Transport & Crane Hire](../research/membrey-s-transport-crane-hire.md) | Small to mid-size | Equipment hire & rental | Dandenong South VIC | Medium |
+| [Mildura Truck Centre](../research/mildura-truck-centre.md) | Small to mid-size | Transport & trucks | Mildura VIC | Low to medium |
 | [Network Transport Services](../research/network-transport-services.md) | Small to mid-size | Transport & trucks | Clayton VIC | Low |
 | [Ross Transport (R & A Ross)](../research/ross-transport-r-a-ross.md) | Mid-size | Transport & trucks | Port Kembla NSW | Medium |
+| [Western Environmental](../research/western-environmental.md) | Small to mid-size | Services & facilities | Victoria | Low |
 
 Recurring themes in the opportunity notes (count of mentions):
 
 | Theme | Mentions |
 |---|---:|
-| Tracking (parts, jobs, deliveries) | 7 |
-| Quoting and ordering | 3 |
+| Tracking (parts, jobs, deliveries) | 12 |
+| Quoting and ordering | 5 |
 | Duplicate or merged vendor records | 3 |
 | Compliance and maintenance records | 3 |
 | Scheduling and job status | 3 |
