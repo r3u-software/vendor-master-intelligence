@@ -174,7 +174,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap">
   <span class="brand">Vendor intelligence</span>
-  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
+  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#directory">Every company</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -262,8 +262,22 @@ footer ul{padding-left:20px;display:grid;gap:6px}
     <tbody id="fundrows"></tbody></table></div>
 </div></section>
 
+<section id="directory"><div class="wrap">
+  <div class="sec-head"><div class="k">05 · Every company</div><h2><span id="ndir"></span> companies, ranked</h2>
+  <p>Every company-like entity in the file, grouped from the records and ranked by a fit score. The score adds group size, type code 0, a business mail domain, a business mailbox and a sector clue. Only 70 are web-researched. The rest are classified from the file alone, so treat the sector as a keyword guess. The mail domain is a hint for finding the company website.</p></div>
+  <div class="tools">
+    <input class="search" id="dq" type="search" placeholder="Search company, domain or sector" aria-label="Search companies">
+    <select class="search" id="dstat" aria-label="Status"><option value="">All</option><option value="researched">Researched</option><option value="classified only">Classified only</option></select>
+    <select class="search" id="dsec" aria-label="Sector guess"><option value="">All sectors</option></select>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Rank</th><th>Company</th><th>Status</th><th>Fit</th><th>Rows</th><th>Sector (guess)</th><th>Domain</th></tr></thead>
+    <tbody id="drows"><tr><td colspan="7" class="small">Loading companies…</td></tr></tbody></table></div>
+  <div class="pager"><span class="small num" id="dcount"></span><span><button class="btn" id="dprev">Previous</button> <button class="btn" id="dnext">Next</button></span></div>
+</div></section>
+
 <section id="explorer"><div class="wrap">
-  <div class="sec-head"><div class="k">05 · All records</div><h2>Search every record</h2>
+  <div class="sec-head"><div class="k">06 · All records</div><h2>Search every record</h2>
   <p>Row number, name and contact quality for all 3,423 rows. Names of individuals and employees are withheld, and no email address, phone number or supplier number is shown. Business mailboxes show only their domain.</p></div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search name, row number or domain" aria-label="Search records">
@@ -278,7 +292,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 </div></section>
 
 <section id="method"><div class="wrap">
-  <div class="sec-head"><div class="k">06 · Process</div><h2>How each company brief is made</h2>
+  <div class="sec-head"><div class="k">07 · Process</div><h2>How each company brief is made</h2>
   <p>Give a name and the same six steps run. Every profile follows them, so two companies can be compared side by side. The research folder in the repository holds one file per company in this format.</p></div>
   <div class="steps">
     <div class="card"><h3>Find the entity</h3><p class="small">Match the file name to the legal entity, using the email domain and phone as clues. Flag a match that is only inferred.</p></div>
@@ -291,7 +305,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 </div></section>
 
 <section id="projects"><div class="wrap">
-  <div class="sec-head"><div class="k">07 · Projects to propose</div><h2>Three ideas, one recommendation</h2>
+  <div class="sec-head"><div class="k">08 · Projects to propose</div><h2>Three ideas, one recommendation</h2>
   <p>Ranked using the workflow: one project at a time, real data on hand, a real person with the problem, and an MVP finished in blocks outside 8 to 5. Scores are my judgement, not measurements.</p></div>
 
   <div class="grid g2" style="align-items:start">
@@ -360,7 +374,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 </div></section>
 
 <section id="plan"><div class="wrap">
-  <div class="sec-head"><div class="k">08 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
+  <div class="sec-head"><div class="k">09 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
   <p>Follows the workflow in order. Tick items as you go; ticks are saved in this browser only. Estimated effort is about 26 to 34 hours, which is roughly 4 to 5 weeks of 1 to 2 hour evening blocks.</p>
   <div><span class="small num" id="pcount"></span><div class="progress"><i id="pbar"></i></div></div></div>
   <div class="card" id="phases"></div>
@@ -524,6 +538,21 @@ function drawRows(){
 ['q','fek','fkind','ftype'].forEach(id=>$('#'+id).addEventListener('input',()=>{page=0;drawRows();}));
 $('#prev').onclick=()=>{page--;drawRows();}; $('#next').onclick=()=>{page++;drawRows();};
 fetch('accounts.json').then(r=>r.json()).then(a=>{ACC=a;drawRows();}).catch(()=>{ $('#rows').replaceChildren(el('tr',{},el('td',{colspan:'6',class:'small',text:'The record list could not load. Reload the page to try again.'}))); });
+
+
+/* directory: [rank, name, status, score, accounts, domain, sector, entityId] */
+let DIR=[], dpage=0; const DPS=40;
+const dsec=$('#dsec'); Object.keys(S.sector_guess).sort().forEach(k=>dsec.append(el('option',{value:k,text:k})));
+function dfilt(){ const q=$('#dq').value.toLowerCase().trim(), st=$('#dstat').value, sc=$('#dsec').value;
+  return DIR.filter(r=>(!q||(r[1]+' '+r[5]+' '+r[6]).toLowerCase().includes(q))&&(!st||r[2]===st)&&(!sc||r[6]===sc)); }
+function drawDir(){ const f=dfilt(), max=Math.max(0,Math.ceil(f.length/DPS)-1); if(dpage>max) dpage=max;
+  const tb=$('#drows'); tb.replaceChildren();
+  f.slice(dpage*DPS,dpage*DPS+DPS).forEach(r=>tb.append(el('tr',{},[el('td',{class:'mono',text:r[0]}),el('td',{text:r[1]}),el('td',{},el('span',{class:'pill '+(r[2]==='researched'?'good':''),text:r[2]==='researched'?'Researched':'Classified only'})),el('td',{class:'num',text:r[3]}),el('td',{class:'num',text:r[4]}),el('td',{text:r[6]||'–'}),el('td',{class:'mono',text:r[5]||'–'})])));
+  if(!f.length) tb.append(el('tr',{},el('td',{colspan:'7',class:'small',text:'No companies match.'})));
+  $('#dcount').textContent=`${fmt(f.length)} companies · page ${dpage+1} of ${max+1}`; $('#dprev').disabled=dpage===0; $('#dnext').disabled=dpage>=max; }
+['dq','dstat','dsec'].forEach(id=>$('#'+id).addEventListener('input',()=>{dpage=0;drawDir();}));
+$('#dprev').onclick=()=>{dpage--;drawDir();}; $('#dnext').onclick=()=>{dpage++;drawDir();};
+fetch('entities.json').then(r=>r.json()).then(a=>{DIR=a;$('#ndir').textContent=fmt(a.length);drawDir();}).catch(()=>{$('#drows').replaceChildren(el('tr',{},el('td',{colspan:'7',class:'small',text:'The company list could not load. Reload the page to try again.'})));});
 
 /* plan */
 const PHASES = [

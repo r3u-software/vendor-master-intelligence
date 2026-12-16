@@ -84,6 +84,7 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 - Profiled companies: **70**, covering **121** source rows (5.1% of company rows).
 - Entities profiled: 80 of 2,194 (3.6%).
 - By tier: 56 large or national names, 14 small and mid-size companies (the tier that matters most for new clients).
+- Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). They are classified from the file only, not web-researched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
 - Confidence of the profiles: Medium 40, Good 19, Low 11.
 
