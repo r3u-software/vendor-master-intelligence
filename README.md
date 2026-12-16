@@ -1,0 +1,50 @@
+# Vendor master intelligence
+
+Analysis and company research for an ERP supplier master export (3,423 records, Australia).
+It answers three questions: who is in the file, how reachable are they for remittance advice,
+and what do the larger companies do and how are they owned.
+
+**Dashboard:** open `docs/index.html` (or enable GitHub Pages on the `docs/` folder).
+**Report:** [analysis/REPORT.md](analysis/REPORT.md)
+
+## What is here
+
+| Path | What it holds |
+|---|---|
+| `research/*.md` | One profile per researched company (56 so far): what they do, size, ownership, how they operate, sources, confidence |
+| `data/accounts_sanitized.csv` | All 3,423 rows by row number, kind and contact quality. No emails, phones or supplier numbers |
+| `data/entities.csv` | Company-like rows grouped into about 2,200 entities |
+| `data/profiled_companies.csv` | Fundamentals of the researched companies |
+| `data/research_backlog.csv` | The next 200 entities to research, ranked. Claim one in the `claimed_by` column |
+| `analysis/` | `REPORT.md` and `stats.json` |
+| `scripts/` | `analyze.py` and `build_report.py` |
+| `docs/` | The static dashboard |
+
+## Coverage, honestly
+
+- 56 companies are researched. They cover 98 source rows, about 4% of company rows.
+- The other entities are mostly small local suppliers. They are classified from the file only (kind, contact quality, sector keywords).
+- Company figures come from public pages and third-party estimates (IBISWorld and similar), and may be dated. Each profile has its sources and a confidence note.
+- Mapping a row to a company is inferred from name and email domain.
+
+## Privacy
+
+The raw spreadsheet is **not** in this repository and must never be committed (`.gitignore` blocks `*.xlsx`).
+Published data has no email addresses, phone numbers or supplier numbers. Employee-expense payees and individuals are withheld by name.
+Only business mail domains are shown.
+
+## Run it
+
+```
+pip install -r requirements.txt
+python scripts/analyze.py path/to/export.xlsx   # needs the private raw file
+python scripts/build_report.py                  # needs only this repo
+```
+
+After editing or adding a file in `research/`, run `build_report.py` to refresh the CSVs and report.
+
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: pick a row from the backlog, copy a profile in `research/`, fill it in with sources, open a pull request.
+
+Research is business analysis, not investment advice.

@@ -1,0 +1,6 @@
+*.xlsx
+*.xls
+*.csv.bak
+__pycache__/
+.env
+raw/

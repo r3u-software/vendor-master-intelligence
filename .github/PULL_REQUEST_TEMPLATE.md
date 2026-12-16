@@ -1,0 +1,3 @@
+- [ ] Every claim has a source link
+- [ ] No emails, phones, supplier numbers or personal names
+- [ ] Ran `python scripts/build_report.py`

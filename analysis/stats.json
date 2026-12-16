@@ -1,0 +1,188 @@
+{
+ "total": 3423,
+ "id_class": {
+  "regular": 2862,
+  "cost_centre": 69,
+  "employee": 305,
+  "one_off": 187
+ },
+ "kind": {
+  "company": 2362,
+  "other": 687,
+  "cost_centre": 69,
+  "employee": 305
+ },
+ "contact_kind": {
+  "role": 1501,
+  "person": 950,
+  "none": 303,
+  "consumer": 420,
+  "internal": 249
+ },
+ "type_code": {
+  "0": 585,
+  "1": 1,
+  "2": 2837
+ },
+ "by_type_contact": {
+  "0": {
+   "role": 238,
+   "person": 105,
+   "none": 198,
+   "consumer": 43,
+   "internal": 1
+  },
+  "2": {
+   "consumer": 377,
+   "role": 1262,
+   "person": 845,
+   "none": 105,
+   "internal": 248
+  }
+ },
+ "by_idclass_contact": {
+  "regular": {
+   "role": 1431,
+   "person": 883,
+   "none": 213,
+   "consumer": 332,
+   "internal": 3
+  },
+  "cost_centre": {
+   "none": 69
+  },
+  "employee": {
+   "none": 12,
+   "internal": 246,
+   "consumer": 42,
+   "person": 5
+  },
+  "one_off": {
+   "role": 70,
+   "none": 9,
+   "person": 62,
+   "consumer": 46
+  }
+ },
+ "mailbox_domains_unique": 2256,
+ "shared_mailboxes": 44,
+ "shared_mailbox_accounts": 96,
+ "shared_by_domain": [
+  [
+   "pirtek.com.au",
+   6
+  ],
+  [
+   "cleanaway.com.au",
+   5
+  ],
+  [
+   "volvo.com",
+   4
+  ],
+  [
+   "wisau.com.au",
+   3
+  ],
+  [
+   "milduratruck.com.au",
+   3
+  ],
+  [
+   "tmha.com.au",
+   3
+  ],
+  [
+   "arindustrial.com.au",
+   2
+  ],
+  [
+   "atlascopco.com",
+   2
+  ],
+  [
+   "netconnect.com.au",
+   2
+  ],
+  [
+   "cjd.com.au",
+   2
+  ]
+ ],
+ "top_domains": [
+  [
+   "pirtek.com.au",
+   23
+  ],
+  [
+   "snapon.com",
+   8
+  ],
+  [
+   "cleanaway.com.au",
+   8
+  ],
+  [
+   "janiking.com.au",
+   4
+  ],
+  [
+   "inlandtruckcentres.com.au",
+   4
+  ],
+  [
+   "totaltools.com.au",
+   4
+  ],
+  [
+   "volvo.com",
+   4
+  ],
+  [
+   "tmha.com.au",
+   4
+  ],
+  [
+   "aigroup.com.au",
+   4
+  ],
+  [
+   "westenv.com.au",
+   4
+  ],
+  [
+   "wisau.com.au",
+   3
+  ],
+  [
+   "netconnect.com.au",
+   3
+  ]
+ ],
+ "name_at_limit": 434,
+ "dup_names": 25,
+ "dup_name_rows": 53,
+ "no_phone": 93,
+ "phone_region": {
+  "unknown": 991,
+  "QLD": 528,
+  "NSW/ACT": 615,
+  "VIC/TAS": 641,
+  "SA/WA/NT": 648
+ },
+ "sector_guess": {
+  "Parts, hydraulics & supplies": 179,
+  "Construction & civil": 83,
+  "Engineering & fabrication": 144,
+  "Agriculture & rural": 10,
+  "Electrical & power": 171,
+  "Transport & logistics": 227,
+  "Government, health & community": 54,
+  "Property, facilities & services": 140,
+  "Mining & resources": 26
+ },
+ "company_no_sector": 1328,
+ "entities": 2194,
+ "entities_multi": 106,
+ "send_mail_filled": 0
+}

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vendor master intelligence</title>
+<meta name="claude:search" content="A research report on a supplier master export of 3,423 records: company profiles, ownership and size, contact data health, and project proposals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a calm report on a wide grid. Cobalt marks what to act on, amber marks risk, teal marks healthy. */
+:root{
+  --bg:#F3F5F9; --surface:#FFFFFF; --ink:#0C1A2E; --muted:#56667F; --line:#DCE2EC;
+  --accent:#2C52E8; --accent-soft:#E6ECFF; --on-accent:#FFFFFF;
+  --warn:#B86E00; --warn-soft:#FFF1D6; --good:#0B8F6E; --good-soft:#DDF5EC; --bad:#C93C42; --bad-soft:#FDE6E7;
+  --hero:#0B1730; --hero-ink:#EAF0FF; --hero-muted:#9FB0D0;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+  --r:16px; --shadow:0 1px 2px rgba(12,26,46,.04),0 8px 30px rgba(12,26,46,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A1220; --surface:#111C2F; --ink:#E7EDF8; --muted:#97A7C0; --line:#22314B;
+  --accent:#7B98FF; --accent-soft:#18274D; --on-accent:#0A1220;
+  --warn:#F0B14A; --warn-soft:#352A12; --good:#3CCBA3; --good-soft:#0F2E28; --bad:#FF7B80; --bad-soft:#3A1A1D;
+  --hero:#070E1D; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 30px rgba(0,0,0,.25); color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0A1220; --surface:#111C2F; --ink:#E7EDF8; --muted:#97A7C0; --line:#22314B;
+  --accent:#7B98FF; --accent-soft:#18274D; --on-accent:#0A1220;
+  --warn:#F0B14A; --warn-soft:#352A12; --good:#3CCBA3; --good-soft:#0F2E28; --bad:#FF7B80; --bad-soft:#3A1A1D;
+  --hero:#070E1D; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 30px rgba(0,0,0,.25); color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--accent)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:.86em}
+.num{font-variant-numeric:tabular-nums}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px;height:64px;overflow-x:auto;scrollbar-width:none}
+.nav .brand{font:700 17px var(--display);margin-right:auto;white-space:nowrap;padding-right:16px}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px}
+.nav a:hover{background:var(--accent-soft);color:var(--accent)}
+
+/* hero */
+.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(159,176,208,.18) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;padding-top:88px;padding-bottom:72px}
+.eyebrow{font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--hero-muted)}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:15ch;margin:18px 0 22px;font-weight:700}
+.hero .lede{max-width:62ch;font-size:19px;color:var(--hero-muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:56px}
+.tile{border:1px solid rgba(159,176,208,.25);border-radius:var(--r);padding:22px 24px;background:rgba(255,255,255,.04)}
+.tile b{display:block;font:700 40px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.tile span{display:block;margin-top:8px;color:var(--hero-muted);font-size:14px}
+
+/* sections */
+section{padding:96px 0 0}
+section:last-of-type{padding-bottom:96px}
+.sec-head{display:grid;gap:14px;max-width:70ch;margin-bottom:48px}
+.sec-head .k{font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.sec-head h2{font-size:clamp(28px,4vw,42px)}
+.sec-head p{color:var(--muted);font-size:17px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:24px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.small{font-size:14px;color:var(--muted)}
+.pill{display:inline-block;font:500 12px var(--mono);padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.good{background:var(--good-soft);color:var(--good)} .pill.bad{background:var(--bad-soft);color:var(--bad)}
+
+/* table */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:color-mix(in srgb,var(--bg) 60%,var(--surface))}
+tr:last-child td{border-bottom:0}
+
+/* data health */
+.stack{display:flex;height:44px;border-radius:12px;overflow:hidden;gap:3px;margin:8px 0 22px}
+.stack i{display:block;min-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px 28px}
+.legend div{display:flex;gap:10px;align-items:center;font-size:15px}
+.legend em{width:12px;height:12px;border-radius:4px;display:block}
+.find{display:grid;gap:10px}
+.find b{font:700 44px/1 var(--display);font-variant-numeric:tabular-nums}
+.find h3{font-size:19px}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr 54px;gap:14px;align-items:center;font-size:14px}
+.bar .t{height:12px;background:var(--accent-soft);border-radius:999px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+
+/* company cards */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px}
+.search{flex:1 1 280px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--surface);padding:8px 16px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.co{display:flex;flex-direction:column;gap:14px;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s}
+.co:hover{transform:translateY(-3px);border-color:var(--accent)}
+.co h3{font-size:22px}
+.co p{color:var(--muted);font-size:15px}
+.co .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.co .more{font-size:14px;font-weight:600;color:var(--accent)}
+
+/* modal */
+.scrim{position:fixed;inset:0;background:rgba(5,10,20,.62);z-index:50;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:32px 16px}
+.scrim.on{display:flex}
+.modal{background:var(--surface);border-radius:20px;max-width:820px;width:100%;padding:40px;box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative}
+.modal h2{font-size:34px;margin:10px 0 6px}
+.modal h4{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:30px 0 12px}
+.modal ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.modal .x{position:absolute;top:18px;right:18px;border:1px solid var(--line);background:var(--bg);border-radius:999px;width:40px;height:40px;cursor:pointer;font-size:20px}
+.callout{background:var(--accent-soft);border-radius:12px;padding:16px 20px;margin-top:6px}
+.srcs{display:flex;flex-wrap:wrap;gap:10px}
+.srcs a{font-size:14px}
+
+/* queue */
+.queue{display:flex;flex-wrap:wrap;gap:10px}
+.queue span{border:1px dashed var(--muted);border-radius:12px;padding:10px 16px;font-size:14px}
+.queue small{color:var(--muted);margin-left:6px;font-family:var(--mono)}
+
+/* explorer */
+.pager{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--surface);padding:9px 18px;border-radius:999px;cursor:pointer;font-weight:500}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+select.search{flex:0 1 auto;padding:12px 16px;border-radius:12px}
+.link{background:none;border:0;color:var(--accent);cursor:pointer;font-weight:600;padding:0;text-decoration:underline}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;counter-reset:s}
+.steps .card{counter-increment:s;position:relative;padding-top:56px}
+.steps .card::before{content:counter(s,decimal-leading-zero);position:absolute;top:22px;left:28px;font:500 13px var(--mono);color:var(--accent)}
+.steps h3{font-size:20px;margin-bottom:8px}
+
+/* projects */
+.proj{display:grid;gap:18px}
+.proj h3{font-size:26px}
+.rank{font:500 12px var(--mono);letter-spacing:.06em}
+.reco{border:2px solid var(--accent)}
+.kv{display:grid;gap:6px}
+.kv b{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.score td:not(:first-child){text-align:center;font-variant-numeric:tabular-nums}
+.phase{display:grid;grid-template-columns:96px 1fr;gap:28px;padding:36px 0;border-top:1px solid var(--line)}
+.phase:first-child{border-top:0}
+.phase .ph{font:700 44px/1 var(--display);color:var(--accent)}
+.phase .ph small{display:block;font:500 12px var(--mono);color:var(--muted);margin-top:8px;letter-spacing:.04em}
+.phase h3{font-size:24px;margin-bottom:6px}
+.phase ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.phase li label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.phase input{margin-top:6px;width:18px;height:18px;accent-color:var(--accent);flex:none}
+.phase li.done span{text-decoration:line-through;color:var(--muted)}
+.progress{height:10px;border-radius:999px;background:var(--accent-soft);overflow:hidden;margin:10px 0 0}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.parking li{margin-bottom:8px}
+footer{border-top:1px solid var(--line);padding:48px 0 72px;color:var(--muted);font-size:14px}
+footer ul{padding-left:20px;display:grid;gap:6px}
+@media(max-width:640px){
+  section{padding-top:72px}.hero .wrap{padding-top:56px}.modal{padding:28px 20px}.phase{grid-template-columns:1fr;gap:12px}
+  .bar{grid-template-columns:1fr 54px}.bar .t{grid-column:1/-1;order:3}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+  <span class="brand">Vendor intelligence</span>
+  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Supplier master export · Prepared 16 Dec 2026</div>
+  <h1>3,423 vendor records, read closely</h1>
+  <p class="lede">Who is in the supplier file, what the larger names do, how they are owned, how clean the contact data is, and which project is worth building first.</p>
+  <div class="tiles" id="tiles"></div>
+</div></header>
+
+<main>
+<section id="file"><div class="wrap">
+  <div class="sec-head"><div class="k">01 · The file</div><h2>What the file is</h2>
+  <p>One tab, 3,423 rows, 9 columns. The field names match an ERP supplier master, so these are businesses and people that get paid. The email column is where remittance advice goes. Column meanings are my reading, not documentation.</p></div>
+  <div class="grid g2" style="align-items:start">
+    <div class="tablewrap"><table>
+      <thead><tr><th>Column</th><th>What it holds</th><th>Fill</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">IDSUNO</td><td>Empty on every row</td><td><span class="pill bad">0%</span></td></tr>
+        <tr><td class="mono">IDSUNO.1</td><td>Supplier number. Prefixes EMP, OF and Z mark special rows</td><td><span class="pill good">100%</span></td></tr>
+        <tr><td class="mono">IDSUTY</td><td>Supplier type: 0 (585), 2 (2,837), 1 (one row)</td><td><span class="pill good">100%</span></td></tr>
+        <tr><td class="mono">IDSUNM</td><td>Supplier name, cut at 36 characters</td><td><span class="pill good">100%</span></td></tr>
+        <tr><td class="mono">IDSTAT</td><td>Status. Always 20</td><td><span class="pill">constant</span></td></tr>
+        <tr><td class="mono">IDCSCD</td><td>Country. Always AU</td><td><span class="pill">constant</span></td></tr>
+        <tr><td class="mono">IDPHNO</td><td>Phone</td><td><span class="pill warn">97%</span></td></tr>
+        <tr><td class="mono">CBEMAL</td><td>Email for remittance advice</td><td><span class="pill warn">91%</span></td></tr>
+        <tr><td class="mono">sendMail</td><td>Blank (a single space) on every row</td><td><span class="pill bad">0%</span></td></tr>
+      </tbody></table></div>
+    <div class="card" style="display:grid;gap:18px">
+      <h3 style="font-size:24px">Four kinds of row</h3>
+      <div class="bars" id="idclass"></div>
+      <p class="small">EMP rows are employee expense payees. Z rows are internal cost-centre codes such as service departments. OF rows look like one-off suppliers (my inference). The rest are numbered suppliers.</p>
+      <p>The file is called an email log, but <b>sendMail has no value on any row</b>. Nothing in it records whether remittance advice was sent, bounced or answered.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="health"><div class="wrap">
+  <div class="sec-head"><div class="k">02 · Data health</div><h2>Can suppliers be reached?</h2>
+  <p>Every email is sorted into one of five kinds. A shared role mailbox such as accounts@ is the most reliable place to send remittance advice, because it survives staff changes.</p></div>
+  <div class="card">
+    <h3 style="font-size:22px">Contact quality, all 3,423 rows</h3>
+    <div class="stack" id="stack" role="img" aria-label="Stacked bar of contact quality"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="grid g3" style="margin-top:24px" id="finds"></div>
+  <div class="grid g2" style="margin-top:24px">
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Type 0 is the worst covered</h3>
+      <p class="small" style="margin-bottom:22px">Share of each supplier type with no email on file.</p>
+      <div class="bars" id="typebars"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Mailboxes shared by several rows</h3>
+      <p class="small" style="margin-bottom:22px" id="sharednote"></p>
+      <div class="bars" id="shared"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">What the suppliers do (estimate)</h3>
+      <p class="small" style="margin-bottom:22px" id="indnote"></p>
+      <div class="bars" id="ind"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Where they are (from phone area code)</h3>
+      <p class="small" style="margin-bottom:22px">Mobile and 1300 numbers carry no area, so about 29% cannot be placed.</p>
+      <div class="bars" id="reg"></div></div>
+  </div>
+</div></section>
+
+<section id="companies"><div class="wrap">
+  <div class="sec-head"><div class="k">03 · Companies</div><h2><span id="ncos"></span> companies, researched</h2>
+  <p>Each profile says what the company does, how big and how owned it is, how it operates, its likely role as a supplier, and what it means for the file. Open a card for the full profile and sources. The other records are mostly small local suppliers with little public information; the repository holds a ranked backlog so the team can add more.</p></div>
+  <div class="tools">
+    <input class="search" id="cosearch" type="search" placeholder="Search company, sector or parent group" aria-label="Search companies">
+  </div>
+  <div class="chips" id="cochips" style="margin-bottom:32px"></div>
+  <div class="grid g3" id="cogrid"></div>
+</div></section>
+
+<section id="fundamentals"><div class="wrap">
+  <div class="sec-head"><div class="k">04 · Fundamentals</div><h2>Ownership, size and scale</h2>
+  <p>A descriptive look at the profiled companies. Public figures are third-party estimates in many cases and exist for only some companies, so each chart says how many it rests on. This is business analysis, not investment advice.</p></div>
+  <div class="grid g2">
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Who owns them</h3><p class="small" style="margin-bottom:22px" id="ownnote"></p><div class="bars" id="own"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Sector mix</h3><p class="small" style="margin-bottom:22px">Profiled companies by sector.</p><div class="bars" id="secmix"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Largest by employees</h3><p class="small" style="margin-bottom:22px" id="empnote"></p><div class="bars" id="emp"></div></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:6px">Largest by revenue (A$ million)</h3><p class="small" style="margin-bottom:22px" id="revnote"></p><div class="bars" id="rev"></div></div>
+  </div>
+  <h3 style="font-size:24px;margin:48px 0 16px">Profiled companies at a glance</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Company</th><th>Sector</th><th>Ownership</th><th>Parent</th><th>Employees</th><th>Revenue A$m</th></tr></thead>
+    <tbody id="fundrows"></tbody></table></div>
+</div></section>
+
+<section id="explorer"><div class="wrap">
+  <div class="sec-head"><div class="k">05 · All records</div><h2>Search every record</h2>
+  <p>Row number, name and contact quality for all 3,423 rows. Names of individuals and employees are withheld, and no email address, phone number or supplier number is shown. Business mailboxes show only their domain.</p></div>
+  <div class="tools">
+    <input class="search" id="q" type="search" placeholder="Search name, row number or domain" aria-label="Search records">
+    <select class="search" id="fek" aria-label="Contact quality"><option value="">All contact kinds</option><option value="none">No email</option><option value="role">Role mailbox</option><option value="person">Named person</option><option value="consumer">Consumer mail</option><option value="internal">Host-company address</option></select>
+    <select class="search" id="fkind" aria-label="Record kind"><option value="">All record kinds</option><option value="company">Company</option><option value="other">Individual or unclear</option><option value="employee">Employee payee</option><option value="cost_centre">Internal cost centre</option></select>
+    <select class="search" id="ftype" aria-label="Type code"><option value="">Both types</option><option value="0">Type 0</option><option value="2">Type 2</option></select>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Row</th><th>Name</th><th>Type</th><th>Kind</th><th>Contact</th><th>Domain</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="6" class="small">Loading records…</td></tr></tbody></table></div>
+  <div class="pager"><span class="small num" id="count"></span><span><button class="btn" id="prev">Previous</button> <button class="btn" id="next">Next</button></span></div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <div class="sec-head"><div class="k">06 · Process</div><h2>How each company brief is made</h2>
+  <p>Give a name and the same six steps run. Every profile follows them, so two companies can be compared side by side. The research folder in the repository holds one file per company in this format.</p></div>
+  <div class="steps">
+    <div class="card"><h3>Find the entity</h3><p class="small">Match the file name to the legal entity, using the email domain and phone as clues. Flag a match that is only inferred.</p></div>
+    <div class="card"><h3>What they do</h3><p class="small">Products, customers, markets, ownership and history from the company's own pages and a second source.</p></div>
+    <div class="card"><h3>How big</h3><p class="small">Employees, revenue, sites and branches. Third-party estimates are labelled, and disagreements are shown.</p></div>
+    <div class="card"><h3>How they operate</h3><p class="small">The process: how they make, deliver, franchise or invoice. Where nothing public exists I say so.</p></div>
+    <div class="card"><h3>Role and meaning for the file</h3><p class="small">Their likely role as a supplier, then their rows: contact quality, shared mailboxes, duplicates, stale domains.</p></div>
+    <div class="card"><h3>Sources and confidence</h3><p class="small">Every profile lists its links and a confidence note, so anything can be checked before it is relied on.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sec-head"><div class="k">07 · Projects to propose</div><h2>Three ideas, one recommendation</h2>
+  <p>Ranked using the workflow: one project at a time, real data on hand, a real person with the problem, and an MVP finished in blocks outside 8 to 5. Scores are my judgement, not measurements.</p></div>
+
+  <div class="grid g2" style="align-items:start">
+    <article class="card proj reco">
+      <span class="pill">Recommended · build this first</span>
+      <h3>Vendor Contact Health Check</h3>
+      <p>Drop in the supplier export. Get back every row marked ready, fix or missing, plus a one-page summary and a cleaned Excel file.</p>
+      <div class="kv"><b>Phase 1 sentence</b><p>This helps accounts-payable staff send remittance advice to the right inbox so suppliers stop chasing payments and payment details stop going to stray personal addresses.</p></div>
+      <div class="kv"><b>Proof in the file</b><p id="proof"></p></div>
+      <div class="kv"><b>MVP</b><p>Upload the xlsx, apply 6 rules, show a filterable results table, export Excel with a Status column.</p></div>
+      <div class="kv"><b>Not now</b><p>Sending email, reading bounces, writing back to the ERP, logins, charts, a database.</p></div>
+      <div class="kv"><b>Definition of done</b><p>A user can drop in the supplier export and download an Excel where every row has a status and reason, in under a minute.</p></div>
+    </article>
+
+    <div class="grid" style="gap:24px">
+      <article class="card proj">
+        <span class="pill warn">Second</span>
+        <h3>Remittance Send Log</h3>
+        <p>Records which suppliers were sent remittance advice, when, and what happened, then lists who still needs a follow-up.</p>
+        <div class="kv"><b>Phase 1 sentence</b><p>This helps accounts-payable staff see who has and has not been sent advice so none are missed or sent twice.</p></div>
+        <div class="kv"><b>Why second</b><p>The empty sendMail column shows the need. It needs the health check's clean list first, and reading real mailbox results is harder.</p></div>
+      </article>
+      <article class="card proj">
+        <span class="pill good">Third</span>
+        <h3>Supplier Brief Generator</h3>
+        <p>Type a company name, get a one-page brief like the profiles on this page: what they do, how big, how owned, how they operate, sources.</p>
+        <div class="kv"><b>Phase 1 sentence</b><p>This helps buyers and AP staff preparing a supplier call or review get a sourced summary in minutes instead of an hour.</p></div>
+        <div class="kv"><b>Why third</b><p>Useful, but it depends on live search and an AI key, and accuracy needs a human check. Prove the data work first.</p></div>
+      </article>
+    </div>
+  </div>
+
+  <h3 style="font-size:26px;margin:64px 0 18px">How the three compare</h3>
+  <div class="tablewrap"><table class="score">
+    <thead><tr><th>Criterion (1 to 5, higher is better)</th><th>Health Check</th><th>Send Log</th><th>Brief Generator</th></tr></thead>
+    <tbody>
+      <tr><td>Real data already on hand</td><td>5</td><td>3</td><td>2</td></tr>
+      <tr><td>Time to a working MVP</td><td>5</td><td>3</td><td>3</td></tr>
+      <tr><td>A real person likely has this pain</td><td>4</td><td>4</td><td>3</td></tr>
+      <tr><td>Uses tools you already know</td><td>4</td><td>3</td><td>2</td></tr>
+      <tr><td>Low risk of wrong output</td><td>4</td><td>3</td><td>2</td></tr>
+      <tr><td><b>Total</b></td><td><b>22</b></td><td><b>16</b></td><td><b>12</b></td></tr>
+    </tbody></table></div>
+
+  <div class="grid g2" style="margin-top:48px;align-items:start">
+    <div class="card"><h3 style="font-size:22px;margin-bottom:14px">Parking lot (Rule 0)</h3>
+      <ul class="parking" style="padding-left:20px;margin:0">
+        <li>Merge duplicate supplier records (25 company names appear more than once)</li>
+        <li>One remittance contact per group: Pirtek (23 rows), Australia Post (9), Cleanaway (8), Snap-on (8)</li>
+        <li>Separate employee payees (305) and cost-centre codes (69) from external suppliers</li>
+        <li>Fix names cut at 36 characters</li>
+        <li>Rank suppliers by spend (needs spend data, not in this file)</li>
+        <li>Public-news watch on large suppliers</li>
+      </ul>
+      <p class="small" style="margin-top:14px">None of these start until the Health Check reaches Phase 7.</p></div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:14px">Phase 1 questions to ask 3 to 5 people</h3>
+      <ul style="padding-left:20px;margin:0;display:grid;gap:8px">
+        <li>How do you decide which address gets a supplier's remittance advice today?</li>
+        <li>What happens when advice bounces or no address exists?</li>
+        <li>How long does cleaning the list take, and how often?</li>
+        <li>Which tool do you use now: Excel, an ERP report, something else?</li>
+        <li>Would you use a tool that checks the list in one minute? Would your team pay for it, and how much?</li>
+      </ul>
+      <p class="small" style="margin-top:14px">Checking what exists: Excel Power Query and online email-verification services do parts of this. I did not research them, so confirm in Phase 1 step 4.</p></div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+  <div class="sec-head"><div class="k">08 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
+  <p>Follows the workflow in order. Tick items as you go; ticks are saved in this browser only. Estimated effort is about 26 to 34 hours, which is roughly 4 to 5 weeks of 1 to 2 hour evening blocks.</p>
+  <div><span class="small num" id="pcount"></span><div class="progress"><i id="pbar"></i></div></div></div>
+  <div class="card" id="phases"></div>
+  <div class="card" style="margin-top:24px">
+    <h3 style="font-size:22px;margin-bottom:10px">Friday note template</h3>
+    <p class="mono" style="white-space:pre-wrap">Done this week:
+Stuck on:
+Next task (1 to 3 hours):
+Parking lot additions:</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h3 style="font-size:20px;color:var(--ink);margin-bottom:12px">Method and limits</h3>
+  <ul>
+    <li>Company facts come from web searches on 16 Dec 2026. Figures marked IBISWorld, Seek or similar are third-party estimates and may be dated.</li>
+    <li>Mapping a record to a company is inferred from the name and email domain. Check anything marked inferred before acting on it.</li>
+    <li>Contact kinds are rules, not verification. No address was tested or contacted. A role mailbox means the part before the @ looks like accounts, credit, remittance or similar.</li>
+    <li>Record classes come from ID prefixes. The sector and region charts are keyword and area-code estimates. Type-code meanings are my reading.</li>
+    <li>Only the larger or better-known companies are profiled. The remaining records are listed but not researched.</li>
+  </ul>
+</div></footer>
+
+<div class="scrim" id="scrim"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt" id="modal"><button class="x" id="mx" aria-label="Close">×</button><div id="mbody"></div></div></div>
+
+<script>
+const D = {"stats": {"total": 3423, "id_class": {"regular": 2862, "cost_centre": 69, "employee": 305, "one_off": 187}, "kind": {"company": 2362, "other": 687, "cost_centre": 69, "employee": 305}, "contact_kind": {"role": 1501, "person": 950, "none": 303, "consumer": 420, "internal": 249}, "type_code": {"0": 585, "1": 1, "2": 2837}, "by_type_contact": {"0": {"role": 238, "person": 105, "none": 198, "consumer": 43, "internal": 1}, "2": {"consumer": 377, "role": 1262, "person": 845, "none": 105, "internal": 248}}, "by_idclass_contact": {"regular": {"role": 1431, "person": 883, "none": 213, "consumer": 332, "internal": 3}, "cost_centre": {"none": 69}, "employee": {"none": 12, "internal": 246, "consumer": 42, "person": 5}, "one_off": {"role": 70, "none": 9, "person": 62, "consumer": 46}}, "mailbox_domains_unique": 2256, "shared_mailboxes": 44, "shared_mailbox_accounts": 96, "shared_by_domain": [["pirtek.com.au", 6], ["cleanaway.com.au", 5], ["volvo.com", 4], ["wisau.com.au", 3], ["milduratruck.com.au", 3], ["tmha.com.au", 3], ["arindustrial.com.au", 2], ["atlascopco.com", 2], ["netconnect.com.au", 2], ["cjd.com.au", 2]], "top_domains": [["pirtek.com.au", 23], ["snapon.com", 8], ["cleanaway.com.au", 8], ["janiking.com.au", 4], ["inlandtruckcentres.com.au", 4], ["totaltools.com.au", 4], ["volvo.com", 4], ["tmha.com.au", 4], ["aigroup.com.au", 4], ["westenv.com.au", 4], ["wisau.com.au", 3], ["netconnect.com.au", 3]], "name_at_limit": 434, "dup_names": 25, "dup_name_rows": 53, "no_phone": 93, "phone_region": {"unknown": 991, "QLD": 528, "NSW/ACT": 615, "VIC/TAS": 641, "SA/WA/NT": 648}, "sector_guess": {"Parts, hydraulics & supplies": 179, "Construction & civil": 83, "Engineering & fabrication": 144, "Agriculture & rural": 10, "Electrical & power": 171, "Transport & logistics": 227, "Government, health & community": 54, "Property, facilities & services": 140, "Mining & resources": 26}, "company_no_sector": 1328, "entities": 2194, "entities_multi": 106, "send_mail_filled": 0}, "profiles": [{"name": "Atmus Filtration Technologies", "slug": "atmus-filtration-technologies", "sheet": "ATMUS FILTRATION INTERNATIONAL CORPO", "sector": "Filtration & components", "hq": "Nashville, USA", "about": "Filtration company that began inside Cummins in 1958 and became independent through a May 2023 IPO (NYSE: ATMU). Makes filters, coolants and chemicals for on-highway trucks and for off-highway farm, construction, mining and power-generation equipment.", "scale": ["14 wholly owned and 10 joint-venture manufacturing sites", "Main brand Fleetguard; Koch Filter brand serves HVAC, data centres and power generation", "Fleetguard sold in 140+ countries including Australia"], "process": ["Designs and manufactures its own filtration products and chemicals", "Sells finished products under its brands into vehicle and equipment markets", "No Australian plant or subsidiary was described in the sources"], "role": "Likely vendor of filtration products.", "angle": "Former sister company, now a separate supplier. The remittance contact is a regional APAC mailbox, which is the right kind of address for payment advice.", "conf": "Good", "src": [["Atmus - who we are", "https://atmus.com/who-we-are"], ["Atmus - our brands", "https://www.atmus.com/our-brands"]], "rows": [2], "ownership": "Listed", "parent": "Atmus Filtration Technologies Inc (NYSE: ATMU)", "listed": "Y", "employees": null, "rev": null, "note": "Independent from Cummins in 2023"}, {"name": "Robert Bosch (Australia)", "slug": "robert-bosch-australia", "sheet": "Robert Bosch (Australia) Pty Ltd", "sector": "Industrial & engineering", "hq": "Clayton, VIC", "about": "Australian arm of the Bosch group. Operates through six wholly owned subsidiaries across Mobility Solutions, Industry Technology, Consumer Goods and Energy and Building Technology.", "scale": ["779 employees in 2024 (861 in 2023), IBISWorld", "Revenue about A$557.7m in 2024 (A$472.9m in 2023), IBISWorld", "Home Solutions division distributes power tools and appliances"], "process": ["Runs separate operating subsidiaries by division rather than one entity"], "role": "Likely vendor of components or tools.", "angle": "A remittance mailbox is on file, so payments can be matched without chasing a person.", "conf": "Medium: structure differs between sources", "src": [["Bosch in Australia", "https://www.bosch.com.au/our-company/bosch-in-australia/"], ["IBISWorld profile", "https://www.ibisworld.com/australia/company/robert-bosch-australia-proprietary-limited/353/"]], "rows": [8], "ownership": "Subsidiary of foreign group", "parent": "Bosch group", "listed": "N", "employees": 779, "rev": 557.7, "note": "IBISWorld 2024"}, {"name": "Visy (The Packaging Company)", "slug": "visy-the-packaging-company", "sheet": "The Packaging Company", "sector": "Industrial & engineering", "hq": "Melbourne, VIC", "about": "Privately owned Australian family company that recycles and manufactures packaging. The sheet's contact uses a visy.com.au address, so the account is read here as Visy-linked.", "scale": ["About 7,000 employees and 150 operations, mostly Australia and New Zealand", "Recovers over 2 million tonnes of material a year", "Largest network of material recovery facilities in Australia, by its own account"], "process": ["Collects kerbside and commercial recycling", "Sorts it at material recovery facilities", "Remanufactures it into paper, cardboard, glass and plastic packaging (815,000 tonnes of recycled paper)"], "role": "Likely vendor of packaging.", "angle": "Closed-loop operator with heavy fleet and plant use. Credit services mailbox on file.", "conf": "Good (company claims)", "src": [["About Visy", "https://www.visy.com/about/visy"], ["Visy recycling", "https://visy.com.au/recycling"]], "rows": [9], "ownership": "Private family", "parent": "Visy", "listed": "N", "employees": 7000, "rev": null, "note": "Company claim"}, {"name": "Motion Australia", "slug": "motion-australia", "sheet": "MOTION AUSTRALIA PTY LTD (and HARDY SPICER)", "sector": "Industrial supply", "hq": "Australia and Asia-Pacific", "about": "Distributor of bearings, power transmission, sealing, fasteners, driveshafts, belting, fluid power and maintenance products. Hardy Spicer (10215) appears to use the same group's mailbox domain.", "scale": ["Operates across Australia, New Zealand, Indonesia and Singapore", "Calls itself the region's largest distributor in these categories"], "process": ["Stocks and distributes industrial components through a branch network", "Adds engineering services, lifting and safety equipment and tools on top"], "role": "Likely vendor of bearings and drive components.", "angle": "Two accounts, one group. Worth confirming both should keep separate payment contacts.", "conf": "Medium: link to US firm Applied Industrial not confirmed", "src": [["Motion Asia Pacific", "https://www.motionasiapac.com/"]], "rows": [11, 22], "ownership": "Regional group", "parent": "Motion Asia Pacific", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "BOC Gases Australia", "slug": "boc-gases-australia", "sheet": "BOC GASES AUSTRALIA  LTD", "sector": "Energy & utilities", "hq": "Australia (part of Linde plc)", "about": "Australian arm of Linde. Supplies industrial gases, healthcare gases and clean-energy solutions. Traces back to 1886.", "scale": ["Three business areas: Industrial Gases, Healthcare, BOC Clean Energy", "IBISWorld 2025: revenue about A$2.66bn, 1,418 employees", "Welding brand South Pacific Welding (SPW) and LPG unit Elgas sit alongside"], "process": ["Supplies gas, welding equipment and safety products", "Delivery or in-store pickup, with online invoice payment"], "role": "Likely vendor of gases and welding supplies.", "angle": "Payments mailbox on file. Large national supplier, so remittance accuracy matters.", "conf": "Good", "src": [["BOC Australia - about", "https://www.boc.com.au/shop/en/au/about"], ["IBISWorld - BOC Limited", "https://www.ibisworld.com/australia/company/boc-limited/128/"]], "rows": [16], "ownership": "Subsidiary of foreign group", "parent": "Linde plc", "listed": "N", "employees": 1418, "rev": 2659.8, "note": "IBISWorld 2025"}, {"name": "Blackwoods (Wesfarmers Industrial and Safety)", "slug": "blackwoods-wesfarmers-industrial-and-safety", "sheet": "Wesfarmers Limited - Blackwoods Syd (and 2 more)", "sector": "Industrial supply", "hq": "Australia", "about": "Largest unit of Wesfarmers Industrial and Safety. Supplies safety equipment, fasteners, welding and gas, abrasives, lifting and rigging, apparel and footwear. Roots go back to 1881 and Wesfarmers bought it in 2001.", "scale": ["More than 80 Blackwoods locations (older Wesfarmers material cites 225+ outlets across all brands)", "Online ordering and stock checks at blackwoods.com.au"], "process": ["Branch network plus online ordering with stock checks", "Range includes inventory solutions"], "role": "Likely vendor of safety gear and workshop consumables.", "angle": "Three accounts share one remittance mailbox. One shared remittance contact may suit them better.", "conf": "Medium: figures are dated", "src": [["Wesfarmers - Industrial and Safety", "https://www.wesfarmers.com.au/our-businesses/industrials"]], "rows": [15, 686, 711], "ownership": "Subsidiary of listed Australian group", "parent": "Wesfarmers", "listed": "N", "employees": null, "rev": null, "note": "80+ Blackwoods locations"}, {"name": "Century Yuasa Batteries", "slug": "century-yuasa-batteries", "sheet": "CENTURY YUASA BATTERIES", "sector": "Energy & utilities", "hq": "Australia", "about": "Australian battery maker, importer and marketer with roots in a 1928 Sydney factory. Affiliated with GS Yuasa of Japan.", "scale": ["IBISWorld 2025: revenue about A$408m, around 600 employees", "Over 1.2 million batteries a year (Australian Made)", "Brands include Century, Yuasa, Optima, Besco and Midtronics"], "process": ["Makes and imports automotive and industrial batteries", "Sells through automotive, material-handling and motive-power divisions"], "role": "Likely vendor of batteries.", "angle": "Debtors mailbox on file.", "conf": "Good", "src": [["Century Yuasa - about", "https://cyb.com.au/About-Us"], ["Australian Made profile", "https://australianmade.com.au/resources/aussie-made-features/2306-century-yuasa-batteries/"]], "rows": [18], "ownership": "Affiliate of foreign group", "parent": "GS Yuasa", "listed": "N", "employees": 600, "rev": 408.0, "note": "IBISWorld 2025"}, {"name": "Schneider Electric Australia", "slug": "schneider-electric-australia", "sheet": "SCHNEIDER ELECTRIC (AUSTRALIA) PTY L (and 2 more)", "sector": "Power & electrical", "hq": "Macquarie Park, NSW", "about": "Energy management and automation company. Product groups include industrial automation, medium voltage, critical power and cooling, low voltage, building automation and residential.", "scale": ["2024 revenue about A$1.59bn and roughly 2,500 employees, IBISWorld", "Grew locally by acquisition, for example Gerard Industries wiring devices (2003) and Energy Conservation Systems (2011)"], "process": ["Organises its range into product groups from automation to low voltage", "Adds advisory, asset and system services and training"], "role": "Likely vendor of electrical products.", "angle": "Three accounts, three different mailboxes. One of them is a named person, which is a risk if that person leaves.", "conf": "Good", "src": [["Schneider Electric in Australia", "https://www.se.com/au/en/about-us/history"], ["IBISWorld profile", "https://www.ibisworld.com/australia/company/schneider-electric-australia-holdings-pty-limited/11163/"]], "rows": [27, 70, 946], "ownership": "Subsidiary of foreign group", "parent": "Schneider Electric", "listed": "N", "employees": 2500, "rev": 1593.2, "note": "IBISWorld 2024"}, {"name": "Rexel Australia", "slug": "rexel-australia", "sheet": "REXEL ELECTRICAL SUPPLIES PTY LTD", "sector": "Power & electrical", "hq": "Australia", "about": "Local arm of the global electrical distributor. Over 100 years in the Australian electrical trade, first as GEC.", "scale": ["2024 revenue about A$978m and 1,009 employees, IBISWorld", "Brands include Rexel, Ideal Electrical, John R. Turk and Lear & Smith"], "process": ["Wholesale electrical distribution through a national branch network", "Serves industrial, commercial and residential contractors"], "role": "Likely vendor of electrical supplies.", "angle": "Credit mailbox on file, shared by two accounts.", "conf": "Medium: head office address differs by source", "src": [["Rexel Australia - about", "https://rexelha.com.au/about"], ["IBISWorld profile", "https://www.ibisworld.com/australia/company/rexel-holdings-australia-pty-ltd/12029"]], "rows": [26], "ownership": "Subsidiary of foreign group", "parent": "Rexel Group", "listed": "N", "employees": 1009, "rev": 977.8, "note": "IBISWorld 2024"}, {"name": "NHP Electrical Engineering Products", "slug": "nhp-electrical-engineering-products", "sheet": "NHP Electrical Engineering Products", "sector": "Power & electrical", "hq": "Melbourne, VIC", "about": "Australian owned supplier of industrial electrical and automation products. Founded in Melbourne in 1968 by Nigel Peck.", "scale": ["Covers power distribution, industrial control and automation, motor control and drives, medium voltage"], "process": ["Positions itself as the local choice powered by global partners"], "role": "Likely vendor of electrical and control gear.", "angle": "Accounts mailbox on file.", "conf": "Good", "src": [["NHP - about us", "https://nhp.com.au/About-Us"]], "rows": [25], "ownership": "Private Australian", "parent": "NHP", "listed": "N", "employees": null, "rev": null, "note": "Founded 1968"}, {"name": "Valvoline Australia", "slug": "valvoline-australia", "sheet": "VALVOLINE AUSTRALIA PTY LTD", "sector": "Energy & utilities", "hq": "Australia", "about": "Lubricants business covering engine oil, industrial and hydraulic oils, coolant, grease, agricultural lubricants and driveline products.", "scale": ["2024 revenue about A$300m, IBISWorld", "Supplies thousands of direct business customers in automotive, transport, industrial and government"], "process": ["Sells lubricants direct to automotive, transport, industrial and government customers"], "role": "Likely vendor of lubricants.", "angle": "Head-office receivables mailbox on file. Ownership after a reported 2022 sale to Saudi Aramco was not confirmed, so check before relying on it.", "conf": "Medium: ownership unconfirmed", "src": [["IBISWorld profile", "https://www.ibisworld.com/australia/company/valvoline-australia-pty-ltd/7087/"], ["Valvoline global - history", "https://www.valvolineglobal.com/en-au/history--heritage/"]], "rows": [29], "ownership": "Unconfirmed", "parent": "Valvoline / possibly Aramco (unconfirmed)", "listed": "N", "employees": null, "rev": 299.5, "note": "IBISWorld 2024"}, {"name": "Cleanaway Waste Management", "slug": "cleanaway-waste-management", "sheet": "Cleanaway - Adelaide (and 7 more)", "sector": "Services & facilities", "hq": "Melbourne, VIC (ASX: CWY)", "about": "Australia's largest waste management provider. Collection, recycling, liquid and hazardous waste, and landfill, serving councils, businesses and government.", "scale": ["350+ sites nationwide", "About 7,900 employees in 2025 (sources range 7,500 to 10,000)", "Three segments: Solid Waste, Industrial & Waste Services, Liquid Waste & Health Services", "Founded 1979 by Brambles"], "process": ["Collects waste from customers by truck", "Sorts, recycles or treats it at its own sites", "Disposes of the remainder to landfill"], "role": "Likely vendor of waste services.", "angle": "Eight accounts, seven on one accounts-receivable mailbox. Strong case for one consolidated remittance contact.", "conf": "Good", "src": [["Cleanaway - who we are", "https://www.cleanaway.com.au/who-we-are"], ["Yahoo Finance profile", "https://au.finance.yahoo.com/q/pr?s=CWY.AX"]], "rows": [79, 117, 186, 477], "ownership": "Listed", "parent": "Cleanaway Waste Management (ASX: CWY)", "listed": "Y", "employees": 7900, "rev": null, "note": "350+ sites"}, {"name": "Pirtek", "slug": "pirtek", "sheet": "Pirtek - Wacol Pty Ltd (and 18 more)", "sector": "Franchise networks", "hq": "Australia (global franchisor)", "about": "Hydraulic and industrial hose franchise. Mobile service vans and fixed service-and-supply centres. Started in Australia around 1979-80.", "scale": ["330+ centres and 1,500+ mobile units across 23 countries", "Franchise cost listed up to A$150,000 for mobile-only, A$300,000 to A$600,000 for a centre", "19 accounts in your sheet, the largest single group"], "process": ["Each franchisee owns a territory", "Mobile units repair hoses at the customer's site, 24/7", "Central accounts team handles payments for many sites"], "role": "Likely vendor of hoses and hydraulic repairs.", "angle": "Franchise groups invoice differently from one company: some sites use a central accounts mailbox, others a local one. Mixed contact data across 19 accounts is likely.", "conf": "Medium: franchise costs vary by source", "src": [["Pirtek - about", "https://pirtek.com.au/about/about-pirtek"], ["Pirtek franchise", "https://franchise.pirtek.com.au/?p=249"]], "rows": [499, 512, 642, 817], "ownership": "Franchise network", "parent": "Pirtek global", "listed": "N", "employees": null, "rev": null, "note": "330+ centres, 1,500+ mobile units"}, {"name": "Volvo Group Australia", "slug": "volvo-group-australia", "sheet": "VOLVO GROUP AUSTRALIA PTY LTD (and 3 more)", "sector": "Transport & trucks", "hq": "Wacol, QLD", "about": "Local arm of the Volvo Group: Volvo Trucks, Mack, UD Trucks, Volvo Bus, Volvo Penta, Volvo Construction Equipment and Volvo Financial Services.", "scale": ["Builds trucks in Wacol (Brisbane) since 1972", "Bus chassis business in Australia for 50+ years", "2025 order for 30 electric trucks from Linfox"], "process": ["Assembles trucks locally and exports to New Zealand, PNG and the Pacific", "Sells through a dealer and service network"], "role": "Truck OEM. May be a customer as well as a vendor.", "angle": "Four accounts. Most share one national payments mailbox, and one has no email.", "conf": "Good", "src": [["Volvo Group Australia", "https://www.volvogroup.com/en/about-us/organization/our-global-presence/volvo-group-australia.html"]], "rows": [559, 577, 738, 903], "ownership": "Subsidiary of foreign group", "parent": "Volvo Group", "listed": "N", "employees": null, "rev": null, "note": "Trucks built in Wacol since 1972"}, {"name": "Epiroc Australia", "slug": "epiroc-australia", "sheet": "EPIROC AUSTRALIA PTY LTD", "sector": "Mining & resources", "hq": "Perth Airport, WA", "about": "Mining and rock-excavation equipment business spun out of Atlas Copco (separate from December 2017, independent in 2018). Drilling rigs, rock tools, loaders, trucks, ventilation and service agreements.", "scale": ["Australian base at Reid Road, Perth International Airport", "Mailbox domain on file is still atlascopco.com, a leftover from before the split"], "process": ["Sells equipment plus service agreements to mines and infrastructure projects"], "role": "Mining equipment OEM. May be a customer as well as a vendor.", "angle": "The contact still uses the old parent domain. Ask the supplier to confirm it is current.", "conf": "Medium: no current Australian figures found", "src": [["Epiroc - history", "https://www.epiroc.com/en-au/about-us/history"]], "rows": [55], "ownership": "Subsidiary of foreign group", "parent": "Epiroc", "listed": "N", "employees": null, "rev": null, "note": "Spun out of Atlas Copco"}, {"name": "Snap-on Tools", "slug": "snap-on-tools", "sheet": "SNAP - ON TOOLS (and 1 more)", "sector": "Franchise networks", "hq": "Australia (US parent)", "about": "Mobile tool-store franchise. In Australia since 1988. Parent Snap-on Inc was founded in 1920 in Wisconsin.", "scale": ["185+ franchisees across Australia and New Zealand (2024 feature)", "Initial franchise fee listed around A$20,000 to A$28,500"], "process": ["Franchisee drives a van to workshops and sells tools on account", "Franchisor provides training, finance and field support"], "role": "Likely vendor of workshop tools.", "angle": "One account is head-office finance, the other is a single franchisee on a consumer-style address.", "conf": "Medium", "src": [["Snap-on Australia franchise", "https://www.snapon.com/EN/AU/Franchise/Why-Own-It/About-Snap-on"]], "rows": [37, 840], "ownership": "Franchise network", "parent": "Snap-on Inc", "listed": "N", "employees": null, "rev": null, "note": "185+ franchisees AU/NZ"}, {"name": "AkzoNobel", "slug": "akzonobel", "sheet": "AKZO NOBEL PTY LTD", "sector": "Industrial & engineering", "hq": "Australia", "about": "Paints and coatings group. In Australia the Dulux business is run by DuluxGroup, so the relationship between this account and the local Dulux operation needs checking.", "scale": ["Merrifield plant in Melbourne described as Australia and New Zealand's largest paint factory", "Dulux Protective Coatings serves Australia, New Zealand, PNG and Fiji"], "process": ["Manufactures and distributes decorative and protective coatings"], "role": "Likely vendor of paint and coatings.", "angle": "Remittance mailbox on file. Confirm which legal entity pays.", "conf": "Low: ownership unclear", "src": [["Dulux Australia - about", "https://www.dulux.com.au/about-us/"], ["AkzoNobel", "https://akzonobel.com/en/uk"]], "rows": [42], "ownership": "Unclear", "parent": "AkzoNobel / DuluxGroup (unclear)", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Donaldson Australasia", "slug": "donaldson-australasia", "sheet": "DONALDSON AUSTRALASIA PTY LTD", "sector": "Filtration & components", "hq": "Minnesota, USA (Wyong, NSW plant)", "about": "Regional arm of Donaldson Company (founded 1915, Minnesota). Engine and exhaust filtration, dust and fume collection, compressed air, fuel and lube filtration.", "scale": ["Per a sponsored article, about 70% of the quantity and 90% of the value of Donaldson heavy-duty air filters sold in Australasia are made in Australia", "Introduced a PowerCore air housing for the 200 Series Land Cruiser"], "process": ["Manufactures filters at a Wyong facility and sells to mining, farming and transport"], "role": "Filtration maker. Likely parts supplier.", "angle": "Accounts-receivable mailbox on file.", "conf": "Medium: some sources are promotional", "src": [["Donaldson Australasia", "https://www.amgc.org.au/members/donaldsonaustralasiaptyltd/"], ["The Leader - Wyong facility", "https://www.theleader.com.au/story/9245855/donaldson-wyong-facility-secures-vital-filters-for-aussie-farms/"]], "rows": [45], "ownership": "Subsidiary of foreign group", "parent": "Donaldson Company", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "AGL Energy", "slug": "agl-energy", "sheet": "AGL SOUTH AUSTRALIA PTY LTD", "sector": "Energy & utilities", "hq": "Sydney, NSW (ASX: AGL)", "about": "Generates and retails electricity and gas. Largest private electricity generation portfolio in Australia. Formed in Sydney in 1837 as the Australian Gas Light Company.", "scale": ["About 4.6 million energy, telecommunications and Netflix services (August 2025 ASX filing)", "Serves NSW, QLD, VIC, SA and WA"], "process": ["Owns generation and storage, then retails to homes and businesses"], "role": "Vendor of electricity and gas.", "angle": "No email on file for this account.", "conf": "Good", "src": [["AGL - who we are", "https://www.agl.com.au/about-agl/who-we-are"]], "rows": [31], "ownership": "Listed", "parent": "AGL Energy (ASX: AGL)", "listed": "Y", "employees": null, "rev": null, "note": "4.6m customer services"}, {"name": "Iron Mountain Australia", "slug": "iron-mountain-australia", "sheet": "Iron Mountain Australia Group Pty Lt", "sector": "Services & facilities", "hq": "Boston, USA (global)", "about": "Records and information management: off-site storage, scanning, digital mailroom, information governance and secure destruction.", "scale": ["Founded 1951", "Dedicated public-sector offering in Australia", "New ANZ managing director announced recently"], "process": ["Stores client records off site with RFID tracking", "Digitises on request, then destroys under compliance rules"], "role": "Vendor of records storage.", "angle": "Remittance mailbox on file.", "conf": "Medium: no local figures found", "src": [["Iron Mountain Australia", "https://ironmountain.com/en-au"]], "rows": [33], "ownership": "Subsidiary of foreign group", "parent": "Iron Mountain Inc", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "SAI Global", "slug": "sai-global", "sheet": "Sai Global", "sector": "Services & facilities", "hq": "Australia (owned by Intertek)", "about": "Management-system and product certification, including the StandardsMark. SAI Global's assurance business is now owned by Intertek (deal around May 2021).", "scale": ["Certification across many countries", "Local site runs under the Intertek SAI Global name"], "process": ["Audits customers against standards, issues certificates, then runs annual surveillance"], "role": "Vendor of certification and audits.", "angle": "Credit-control mailbox on file. The legal entity may now be Intertek-linked.", "conf": "Medium: entity link unconfirmed", "src": [["Intertek SAI Global Australia", "https://saiassurance.com.au/"]], "rows": [35], "ownership": "Subsidiary of foreign group", "parent": "Intertek", "listed": "N", "employees": null, "rev": null, "note": "Deal around May 2021"}, {"name": "RS Components", "slug": "rs-components", "sheet": "R S COMPONENTS PTY LTD", "sector": "Industrial supply", "hq": "London, UK (RS Group plc)", "about": "Distributor of industrial and electronic products for designers, builders and maintainers of equipment. Started in 1937 as Radiospares. Rebranded to RS in 2023.", "scale": ["500,000+ products from 2,500+ suppliers", "Support in all states, Defence is a notable customer segment"], "process": ["Online and phone ordering with next-day style delivery from regional stock"], "role": "Likely vendor of components and consumables.", "angle": "Accounts mailbox on file.", "conf": "Medium", "src": [["RS Group - about", "https://www.rsgroup.com/about-us/"], ["SA gov overview", "https://sasic.sa.gov.au/?p=10722"]], "rows": [46], "ownership": "Subsidiary of listed foreign group", "parent": "RS Group plc (LSE)", "listed": "N", "employees": null, "rev": null, "note": "500,000+ products"}, {"name": "Ecolab / Nalco Water", "slug": "ecolab-nalco-water", "sheet": "Ecolab Pty Ltd t/a Nalco Australia", "sector": "Services & facilities", "hq": "Cheltenham, VIC", "about": "Water and process treatment arm of Ecolab. Nalco traces to 1928 and merged with Ecolab in 2011.", "scale": ["Over 90 years of industry experience (Ecolab Australia)"], "process": ["Treats water and process systems on customer sites and sells chemicals and monitoring"], "role": "Likely vendor of water treatment and chemicals.", "angle": "Accounts-receivable mailbox on file.", "conf": "Medium", "src": [["Nalco Water - Ecolab Australia", "https://en-au.ecolab.com/about/our-businesses/nalco-water-and-process-services"]], "rows": [49], "ownership": "Subsidiary of foreign group", "parent": "Ecolab", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Twin Disc Pacific", "slug": "twin-disc-pacific", "sheet": "TWIN DISC (PACIFIC) PTY LTD", "sector": "Transport & trucks", "hq": "Eagle Farm, Brisbane", "about": "Australian arm of Twin Disc. Marine transmissions, surface drives, propellers and boat management systems for yachts through fast ferries. Also represents Veth Propulsion.", "scale": ["13 trained technicians", "50 years in the region", "Exhibiting at AgQuip 2026"], "process": ["Supplies and services marine and industrial drivelines through dealers and its own technicians"], "role": "Marine drivelines partner. Likely parts or service vendor.", "angle": "Accounts mailbox on file. Phone number matches the Eagle Farm head office.", "conf": "Good", "src": [["Twin Disc Pacific", "https://twindisc.com.au/company/"]], "rows": [40], "ownership": "Subsidiary of foreign group", "parent": "Twin Disc Inc", "listed": "N", "employees": null, "rev": null, "note": "13 technicians"}, {"name": "Woodward Australia", "slug": "woodward-australia", "sheet": "WOODWARD AUSTRALIA CONTROL SOLUTIONS", "sector": "Power & electrical", "hq": "Colorado, USA", "about": "Designs control systems for aircraft engines, industrial engines and turbines, and power generation. Started with a waterwheel governor in 1869.", "scale": ["42 plants and offices in 13 countries (2021)", "Australian presence not confirmed in the results"], "process": ["Builds control hardware and software and services them through local offices"], "role": "Engine controls maker. Likely parts or service vendor.", "angle": "The contact is a named person's address. Ask for a shared accounts mailbox.", "conf": "Low for Australia", "src": [["Woodward - about", "https://woodward.com/about"]], "rows": [32], "ownership": "Subsidiary of foreign group", "parent": "Woodward Inc", "listed": "N", "employees": null, "rev": null, "note": "AU presence unconfirmed"}, {"name": "Jani-King Australia", "slug": "jani-king-australia", "sheet": "JANI - KING MELBOURNE (and 1 more)", "sector": "Franchise networks", "hq": "Australia (US-founded)", "about": "Commercial cleaning franchise. Founded in the US in 1969. Entity Jani-King (Australia) Pty Ltd incorporated in 1993.", "scale": ["600+ franchise operators in Australia, 350 in New Zealand (IBISWorld)", "Reported start-up costs from A$17,990 to A$306,420 (third-party guide)"], "process": ["Company wins the contract, franchisees do the cleaning", "Franchisor handles billing, training and compliance"], "role": "Vendor of cleaning services.", "angle": "Two regional accounts with their own AR mailboxes.", "conf": "Medium: franchisee counts vary", "src": [["IBISWorld - Jani-King Australia", "https://www.ibisworld.com/au/company/jani-king-australia-pty-ltd/11003"], ["Global Franchise", "https://www.global-franchise.com/?p=14434"]], "rows": [85, 567], "ownership": "Franchise network", "parent": "Jani-King", "listed": "N", "employees": null, "rev": null, "note": "600+ operators AU"}, {"name": "Aggreko Australia", "slug": "aggreko-australia", "sheet": "Aggreko Generator Rentals", "sector": "Power & electrical", "hq": "Braeside, VIC", "about": "Temporary power: generator rental, energy storage and fuel tanks, from single sites to multi-megawatt grids.", "scale": ["24/7/365 emergency response", "Mining division with staff in 10 Australian offices"], "process": ["Delivers and installs rental power, then services and removes it"], "role": "Likely vendor of rental power.", "angle": "AR mailbox on file.", "conf": "Good (company claims)", "src": [["Aggreko Australia", "https://www.aggreko.com/en-au"]], "rows": [102], "ownership": "Subsidiary of foreign group", "parent": "Aggreko", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Total Tools", "slug": "total-tools", "sheet": "TOTAL TOOLS FERNTREE GULLY (and 2 more)", "sector": "Franchise networks", "hq": "Australia", "about": "Trade tool retailer run as a franchise network. Metcash bought 70% in 2020 and merged it with its Independent Hardware Group in June 2025 to form Total Tools and Hardware Group.", "scale": ["118 to 120+ stores and about 2,000 team members"], "process": ["Locally owned stores buy through the group and sell to tradies"], "role": "Likely vendor of tools.", "angle": "Ferntree Gully appears twice (14339 and 23188) on the same mailbox. Possible duplicate.", "conf": "Medium", "src": [["Metcash - Total Tools", "https://careers.metcash.com/TotalTools/"], ["Total Tools on LinkedIn", "https://linkedin.com/company/total-tools"]], "rows": [414, 1918, 1984], "ownership": "Franchise network (Metcash 70%)", "parent": "Metcash", "listed": "N", "employees": 2000, "rev": null, "note": "118 to 120+ stores"}, {"name": "PACCAR Australia", "slug": "paccar-australia", "sheet": "PACCAR AUSTRALIA - BAYSWATER", "sector": "Transport & trucks", "hq": "Bayswater, VIC", "about": "Builds Kenworth trucks in Bayswater (since 1970) and assembles DAF trucks on a dedicated line (since 2018).", "scale": ["Over 1,200 people at Bayswater (2018 report)", "70,000th truck built in the 50th-anniversary year"], "process": ["Local assembly of Kenworth and DAF to customer spec, then sold through dealers"], "role": "Truck OEM that fits third-party engines. May be a customer as well as a vendor.", "angle": "The contact on file is a named person, not a shared mailbox.", "conf": "Low: figures are 2018 to 2020", "src": [["Trucksales - Bayswater expansion", "https://www.trucksales.com.au/editorial/details/paccar-announces-huge-bayswater-expansion-114223/"]], "rows": [197], "ownership": "Subsidiary of foreign group", "parent": "PACCAR Inc", "listed": "N", "employees": 1200, "rev": null, "note": "2018 headcount"}, {"name": "Toyota Material Handling Australia", "slug": "toyota-material-handling-australia", "sheet": "Toyota Material Handling Australia P (and 3 more)", "sector": "Transport & trucks", "hq": "Moorebank, NSW", "about": "Exclusive Australian retailer of new Toyota forklifts for 50+ years. Also Huski skid steers, mini-excavators and scissor lifts.", "scale": ["About 900 staff, 500+ in service and parts", "IBISWorld: revenue about A$629m in 2025", "Rental fleet over 35,000 forklifts (2023)"], "process": ["Sells and rents machines, services them through branches in every state"], "role": "Likely vendor of forklifts and rental.", "angle": "Four state accounts, mostly on one AR credit mailbox.", "conf": "Good", "src": [["TMHA - our company", "https://www.toyotamaterialhandling.com.au/about/"], ["IBISWorld", "https://www.ibisworld.com/australia/company/toyota-material-handling-australia-pty-limited/434630/"]], "rows": [992, 832, 877, 921], "ownership": "Subsidiary of foreign group", "parent": "Toyota group", "listed": "N", "employees": 866, "rev": 628.7, "note": "IBISWorld 2025"}, {"name": "Avis Australia", "slug": "avis-australia", "sheet": "AVIS AUSTRALIA", "sector": "Services & facilities", "hq": "Mascot, NSW (US parent)", "about": "Part of Avis Budget Group. Brands include Avis, Budget, Payless, Zipcar and Apex (30 locations in New Zealand and Australia).", "scale": ["Group HQ in Parsippany, New Jersey"], "process": ["Rents vehicles through airports and branches", "Sells ex-fleet cars through Avis Car Sales"], "role": "Vendor of vehicle rental.", "angle": "Credit mailbox on file.", "conf": "Low for Australia", "src": [["Avis Budget Group", "https://www.avisbudgetgroup.com/about-us/"]], "rows": [54], "ownership": "Subsidiary of foreign group", "parent": "Avis Budget Group", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Amex GBT", "slug": "amex-gbt", "sheet": "Amex American Express", "sector": "Services & facilities", "hq": "New York, USA", "about": "Corporate travel management company (NYSE: GBTG). The contact domain is amextgbt.com, so the account is read as Global Business Travel, not the card business.", "scale": ["2025 revenue US$2.72bn", "One source reports a going-private deal with Long Lake (May 2026): single source, verify"], "process": ["Books and manages business travel and events for corporate clients"], "role": "Vendor of business travel.", "angle": "Billing mailbox on file.", "conf": "Medium", "src": [["IT Brief - going private", "https://itbrief.com.au/story/amex-gbt-to-go-private-in-usd-6-3b-long-lake-deal"], ["Travel Weekly", "https://www.travelweekly.com.au/article/amex-gbt-to-acquire-expedia-groups-corporate-travel-arm/"]], "rows": [30], "ownership": "Listed", "parent": "Amex GBT (NYSE: GBTG)", "listed": "Y", "employees": null, "rev": null, "note": "Group revenue US$2.72bn (2025)"}, {"name": "Horizon Power", "slug": "horizon-power", "sheet": "Horizon Power", "sector": "Energy & utilities", "hq": "Karratha, WA", "about": "State-owned utility serving regional and remote Western Australia. Created in 2006 when Western Power was split up.", "scale": ["About 47,000 customer accounts", "Pilbara, Kimberley, Gascoyne/Mid-West and Goldfields-Esperance"], "process": ["Vertically integrated: generates, transmits, distributes and retails power"], "role": "Vendor of electricity in regional WA.", "angle": "Payments address is on a reply-style domain. Confirm it accepts remittance advice.", "conf": "Good", "src": [["WA Government - Horizon Power", "https://www.wa.gov.au/organisation/horizon-power"]], "rows": [587], "ownership": "State-owned", "parent": "WA Government", "listed": "N", "employees": null, "rev": null, "note": "47,000 customer accounts"}, {"name": "SGS Australia", "slug": "sgs-australia", "sheet": "SGS AUSTRALIA PTY LTD", "sector": "Services & facilities", "hq": "Australia (Swiss parent)", "about": "Inspection, testing and certification: gas appliance certification, TrustMark, electrical safety testing, grain inspection and coal sampling.", "scale": ["50+ offices and laboratories", "1,700+ people in Australia"], "process": ["Tests, inspects and certifies, then runs annual surveillance"], "role": "Vendor of inspection and testing.", "angle": "AR mailbox on file.", "conf": "Good", "src": [["SGS in Australia", "https://www.sgs.com/en-au/our-company/about-sgs/sgs-in-australia"]], "rows": [80], "ownership": "Subsidiary of foreign group", "parent": "SGS SA", "listed": "N", "employees": 1700, "rev": null, "note": "50+ offices"}, {"name": "Alsco", "slug": "alsco", "sheet": "Alsco (and 1 more)", "sector": "Services & facilities", "hq": "Chatswood, NSW", "about": "Linen, uniform and washroom hygiene rental. In Australia since 1963.", "scale": ["About 2,200 employees and 48,000 clients (dated directory figures)"], "process": ["Delivers clean items on a route, collects used ones, launders and redelivers"], "role": "Vendor of uniforms and linen.", "angle": "One account uses a Cairns branch address, the other a central one.", "conf": "Low: figures are dated", "src": [["Foodservice Australia - Alsco", "https://foodserviceaustralia.com.au/companies/alsco"]], "rows": [138, 1073], "ownership": "Subsidiary of foreign group", "parent": "Alsco", "listed": "N", "employees": 2200, "rev": null, "note": "Directory figure"}, {"name": "Essentra Components", "slug": "essentra-components", "sheet": "Essentra Pty Ltd", "sector": "Filtration & components", "hq": "Rydalmere, NSW (UK parent)", "about": "Small plastic and metal components: protective caps and plugs, fasteners, latches, locks, hinges and PCB hardware.", "scale": ["Formed locally in 2015 by buying Kelvindale Plastics (Sydney) and Specialty Plastics (Perth)"], "process": ["Makes and distributes standard parts from stock"], "role": "Likely vendor of small components.", "angle": "AR mailbox on file.", "conf": "Medium", "src": [["Essentra Australia", "https://www.essentracomponents.com/en-au/welcome-to-essentra"]], "rows": [43], "ownership": "Subsidiary of listed foreign group", "parent": "Essentra plc (LSE)", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Kennards Hire", "slug": "kennards-hire", "sheet": "Kennards Hire", "sector": "Equipment hire & rental", "hq": "Australia (family owned)", "about": "Privately owned equipment hire company founded in 1948 in Bathurst, NSW by Walter Kennard. Andy Kennard's family kept the hire business after a 1991 split from the self-storage side.", "scale": ["Own site: 200+ branches and sites and 1,900+ team members; older sources say 146 to 170 sites", "Calls itself the largest family-owned equipment hire company in Australia and New Zealand", "Grows by buying local hire businesses"], "process": ["Local branches run as small businesses under one brand", "Hires equipment by the day or longer, with branches added through acquisitions"], "role": "Likely vendor of hired equipment to workshops and sites.", "angle": "One account, no duplicates found.", "conf": "Medium: branch counts vary by source", "src": [["Kennards - our story", "https://www.kennards.com.au/our-story"], ["Kennards - family business", "https://www.kennards.com.au/blog/message-fron-andy-kennard-we-are-proud-of-being-an-australian-owned-family-business"]], "rows": [67], "ownership": "Private family", "parent": "Kennard family", "listed": "N", "employees": 1900, "rev": null, "note": "200+ branches"}, {"name": "Coates Hire", "slug": "coates-hire", "sheet": "Coates Hire Operations Pty Ltd", "sector": "Equipment hire & rental", "hq": "Australia (Seven Group)", "about": "Australia's largest equipment rental company, wholly owned by Seven Group Holdings since October 2017 (about A$517m for the remaining stake).", "scale": ["130+ branches and about 2,000 employees (figures range 1,800 to 2,200+)", "Fleet covers earthmoving, access and air compression", "Started a power and HVAC business in 2023"], "process": ["Rents equipment through a national branch network", "Adds engineering and industrial services on top of rental"], "role": "Likely vendor of hired plant and power equipment.", "angle": "Sister company of WesTrac under the same listed parent.", "conf": "Good", "src": [["Coates - about us", "https://coates.com.au/about-us"], ["Seven Group - Coates", "https://sevengroup.com.au/our-businesses/coates-hire"]], "rows": [83], "ownership": "Subsidiary of listed Australian group", "parent": "Seven Group Holdings", "listed": "N", "employees": 2000, "rev": null, "note": "130+ branches"}, {"name": "WesTrac", "slug": "westrac", "sheet": "WesTrac Equipment Pty Ltd", "sector": "Mining & resources", "hq": "Western Australia (Seven Group)", "about": "Sole authorised Caterpillar dealer for Western Australia, New South Wales and the ACT. Wholly owned by Seven Group Holdings (ASX-listed).", "scale": ["29 branches and about 4,800 people at 30 June 2023 (modern slavery statement)", "Wikipedia lists about 3,500 staff and FY2018 revenue of A$2.452bn, so the two differ by year", "SGH agreed to sell WesTrac China for A$540m"], "process": ["Sells and services Caterpillar mining trucks, engines and power systems", "Serves BHP, Rio Tinto and other miners"], "role": "Caterpillar dealer. Engine makers compete with Caterpillar, so a vendor record here is likely for parts, service or equipment.", "angle": "Same parent as Coates. Group-level view useful.", "conf": "Medium: figures differ by year", "src": [["WesTrac modern slavery statement", "https://modernslaveryregister.gov.au/statements/4SrpLDO7SmxGaFK/pdf"], ["Seven Group - who we are", "https://sevengroup.com.au/who-we-are/introduction"]], "rows": [179], "ownership": "Subsidiary of listed Australian group", "parent": "Seven Group Holdings", "listed": "N", "employees": 4800, "rev": null, "note": "June 2023"}, {"name": "Hastings Deering", "slug": "hastings-deering", "sheet": "HASTINGS DEERING (AUST) LTD", "sector": "Mining & resources", "hq": "Archerfield, QLD (Sime Darby)", "about": "Caterpillar dealer for Queensland, the Northern Territory, Papua New Guinea, the Solomon Islands and New Caledonia. Owned by Malaysian group Sime Darby since 1992.", "scale": ["23+ branches and 3,000+ employees (Caterpillar page); Sime Darby once cited 4,000+", "Took over the former Bucyrus distribution business in a deal of about US$360m"], "process": ["Sells, rents and services earthmoving and mining equipment, engines and power systems"], "role": "Caterpillar dealer. Likely parts, service or equipment supply.", "angle": "One account.", "conf": "Medium", "src": [["Cat - Hastings Deering", "https://www.cat.com/en_AU/support/dealers-in-region/hastings-deering.html"], ["Wikipedia - Hastings Deering", "https://en.wikipedia.org/wiki/Hastings_Deering"]], "rows": [168], "ownership": "Subsidiary of foreign group", "parent": "Sime Darby", "listed": "N", "employees": 3000, "rev": null, "note": "Caterpillar page"}, {"name": "Komatsu Australia", "slug": "komatsu-australia", "sheet": "KOMATSU AUSTRALIA PTY LTD", "sector": "Mining & resources", "hq": "NSW (Japanese parent)", "about": "Australian subsidiary of Komatsu. Mining, construction and earthmoving equipment, parts, technology and support, including SmartCare and Komtrax Plus monitoring.", "scale": ["Over 50 years in Australia", "Address differs between sources (NSW and Victoria listings)"], "process": ["Sells equipment, rents and sells used, then services it through a parts and support network"], "role": "Equipment OEM. Third-party engines are widely fitted in such equipment, so this record may be for warranty or credits as well as purchases.", "angle": "One account.", "conf": "Low: few hard figures", "src": [["Komatsu Australia", "https://www.komatsu.com.au/company/news-media"], ["Business News - Komatsu Australia", "https://www.businessnews.com.au/Company/Komatsu-Australia"]], "rows": [536], "ownership": "Subsidiary of foreign group", "parent": "Komatsu", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Toll Group", "slug": "toll-group", "sheet": "TOLL NORTH PTY LTD (and 2 more)", "sector": "Transport & trucks", "hq": "Melbourne, VIC (Japan Post)", "about": "Logistics group. Became a division of Japan Post on 28 May 2015 and keeps the Toll brand. Global Express was later sold to Allegro funds.", "scale": ["Deal value reported between A$5.1bn and A$8bn", "Melbourne headquarters"], "process": ["Moves freight by road, rail, air and sea and runs warehouses for contract customers"], "role": "Likely vendor of freight and transport.", "angle": "Three accounts under different names, so group-level view helps.", "conf": "Medium: deal values vary", "src": [["Toll - history", "https://www.tollgroup.com/about/history"], ["FreightWaves - Japan Post to buy Toll", "https://www.freightwaves.com/news/japan-post-to-buy-toll-holdings-for-5-1-billion"]], "rows": [152, 942, 1625], "ownership": "Subsidiary of foreign group", "parent": "Japan Post", "listed": "N", "employees": null, "rev": null, "note": "Since May 2015"}, {"name": "DHL Express Australia", "slug": "dhl-express-australia", "sheet": "DHL Express (Australia) Pty Lt (and DHL Global Forwarding)", "sector": "Transport & trucks", "hq": "Sydney, NSW (DHL group)", "about": "International express courier. In Australia since 1972. Registered as DHL Express (Australia) Pty Limited, incorporated 1973.", "scale": ["IBISWorld: revenue about A$1.0bn (2025), 1,467 employees (2024)", "A$50m Sydney Service Centre, its largest local build", "Carbon-neutral sorting facility in Adelaide (2024)"], "process": ["Picks up, flies and delivers parcels internationally with a single network"], "role": "Likely vendor of parcel and air freight.", "angle": "Two accounts: express and global forwarding.", "conf": "Good", "src": [["DHL Australia - about", "https://dhl.com/discover/en-au/about/about-us"], ["IBISWorld - DHL Express", "https://www.ibisworld.com/australia/company/dhl-express-australia-pty-limited/3103/"]], "rows": [176, 608], "ownership": "Subsidiary of foreign group", "parent": "DHL group", "listed": "N", "employees": 1467, "rev": 1000.0, "note": "IBISWorld"}, {"name": "Telstra", "slug": "telstra", "sheet": "Telstra Corporation (and TELSTRA LIMITED)", "sector": "Services & facilities", "hq": "Melbourne, VIC (ASX: TLS)", "about": "Australia's largest telecommunications company.", "scale": ["FY25 revenue excluding finance income A$23,125m (up 0.9%)", "30,553 employees at 30 June 2025, down 9.5% on the year", "More than 23,000 Australian-based FTE"], "process": ["Sells mobile, fixed and data services to consumers, business and government"], "role": "Vendor of phone and data services.", "angle": "Two accounts on Telstra mailboxes. One address looks like an automated sender (F-number).", "conf": "Good (company-reported)", "src": [["Telstra FY25 results", "https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-i/financial-results-fy25-presentation-materials.pdf"], ["StockAnalysis - employees", "https://stockanalysis.com/quote/fra/5KBA/employees"]], "rows": [99, 3251], "ownership": "Listed", "parent": "Telstra Group (ASX: TLS)", "listed": "Y", "employees": 30553, "rev": 23125.0, "note": "FY25, company reported"}, {"name": "Australia Post", "slug": "australia-post", "sheet": "AUSTRALIA POST (13 accounts)", "sector": "Transport & trucks", "hq": "Melbourne, VIC", "about": "National postal and parcels operator. The sheet holds 13 accounts named only by a number, which look like separate billing accounts.", "scale": ["Group revenue A$9.45bn on its fast-facts page; IBISWorld A$9.13bn for 2024", "Parcels and services A$7.64bn; letters lost A$230.4m", "34,683 employees (IBISWorld 2024), other sources differ widely"], "process": ["Delivers letters and parcels and sells postage and mail services"], "role": "Vendor of postage and parcels.", "angle": "13 accounts and none have an email on file. Strong candidate for a merge or an address fix.", "conf": "Medium: headcount varies a lot", "src": [["Australia Post - fast facts", "https://ptest.npe.auspost.com.au/about-us/news-media/fast-facts-about-australia-post"], ["IBISWorld - Australia Post", "https://www.ibisworld.com/au/company/australian-postal-corporation/41/"]], "rows": [480, 481, 482, 483, 484, 485, 486, 487, 492, 494, 576, 1031, 2105], "ownership": "Government-owned", "parent": "Australian Postal Corporation", "listed": "N", "employees": 34683, "rev": 9129.1, "note": "IBISWorld 2024"}, {"name": "Wurth Australia", "slug": "wurth-australia", "sheet": "Wurth Australia Pty Ltd", "sector": "Industrial supply", "hq": "Dandenong South, VIC", "about": "Australian arm of the family-owned German Wurth Group, a world leader in assembly and fastening materials. Group founded 16 July 1945 in Kunzelsau.", "scale": ["Group: 400+ companies in 86 countries", "One aggregator lists local revenue at A$22.4m. Treat with caution."], "process": ["Supplies fasteners and assembly materials to trades, direct and through trade stores"], "role": "Vendor of fasteners and workshop consumables.", "angle": "One account.", "conf": "Medium", "src": [["German-Australian Chamber - Wurth", "https://australien.ahk.de/en/membership/members-directory/wurth-australia"], ["About the Wurth Group", "https://www.wurth.co.nz/en/wurth_nz/about_us/about_the_wurth_group/about_the_wurth_group.php"]], "rows": [132], "ownership": "Subsidiary of foreign group", "parent": "Wurth Group", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "EnergyAustralia", "slug": "energyaustralia", "sheet": "Energy Australia", "sector": "Energy & utilities", "hq": "Melbourne, VIC (CLP Group)", "about": "Electricity and gas retailer and generator, wholly owned by Hong Kong's CLP Group. CLP entered Australia in 2001. Took the EnergyAustralia name in 2012.", "scale": ["About 2.3 to 2.46 million customer accounts depending on year", "Older fact sheets cite about 2,500 staff", "Mix of coal, gas, wind, solar and batteries"], "process": ["Generates power, then retails electricity and gas to homes and businesses"], "role": "Vendor of electricity and gas for branches.", "angle": "One account.", "conf": "Medium: figures differ by year", "src": [["EnergyAustralia - our history", "https://www.energyaustralia.com.au/about-us/who-we-are/our-history"], ["Tax contribution report FY24", "https://www.energyaustralia.com.au/sites/default/files/2025-11/Tax%20Contribution%20Report%20FY24.pdf"]], "rows": [153], "ownership": "Subsidiary of foreign group", "parent": "CLP Group", "listed": "N", "employees": 2500, "rev": null, "note": "Older fact sheet"}, {"name": "BHP Western Australia Iron Ore", "slug": "bhp-western-australia-iron-ore", "sheet": "BHP BILLITON IRON ORE PTY LTD", "sector": "Mining & resources", "hq": "Pilbara, WA (BHP)", "about": "BHP's integrated iron ore system: 5 open-cut mines, 4 processing hubs, 2 port facilities and over 1,000 km of rail in the Pilbara.", "scale": ["Record 253 Mt in FY2023 on BHP's share, 285 Mt on a 100% basis", "South Flank at 80 Mtpa full rate in FY2024", "Targets 290 Mtpa, studying 330 Mtpa"], "process": ["Mines, crushes, blends and rail-hauls ore to Port Hedland for export"], "role": "Likely a major engine and power customer. The vendor record may exist for refunds or reimbursements.", "angle": "Large mining account. Verify the role before treating it as a supplier.", "conf": "Medium: no FY2025 output found", "src": [["BHP - iron ore", "https://www.bhp.com/our-businesses/our-commodities/iron-ore/"], ["BHP Form 6-K FY2024", "https://www.sec.gov/Archives/edgar/data/811809/000119312524207407/d886704d6k.htm"]], "rows": [458], "ownership": "Listed", "parent": "BHP", "listed": "Y", "employees": null, "rev": null, "note": "253 Mt FY2023"}, {"name": "Repco and NAPA (Genuine Parts Company)", "slug": "repco-and-napa-genuine-parts-company", "sheet": "Repco Limited (and NAPA AUTO PARTS)", "sector": "Parts & distribution", "hq": "Australia (Genuine Parts Company, USA)", "about": "Repco has been part of Genuine Parts Company since 1 July 2013, together with the Exego group (Ashdown-Ingram, McLeod Accessories, Motospecs). The NAPA account in your sheet uses an ashdown-ingram.com.au mailbox, which fits this group.", "scale": ["Repco: almost 400 stores in Australia and New Zealand; GPC cites 550+ stores across its automotive brands", "GPC Asia Pacific is the largest automotive aftermarket parts supplier in the region", "Bought Covs Parts (25 WA stores) in 2016"], "process": ["Sells parts to trade and retail through store networks"], "role": "Vendor of automotive parts and workshop supplies.", "angle": "Two accounts under one parent. The NAPA link is inferred from the mailbox domain.", "conf": "Medium", "src": [["GPC Asia Pacific - about", "https://gpcasiapac.com/about-us/"], ["Repco Australia New Zealand", "https://gpcasiapac.com/our-businesses/automotive-parts-division/repco-australia-new-zealand/"]], "rows": [459, 92], "ownership": "Subsidiary of listed foreign group", "parent": "Genuine Parts Company", "listed": "N", "employees": null, "rev": null, "note": "~400 Repco stores"}, {"name": "Parker Hannifin Australia", "slug": "parker-hannifin-australia", "sheet": "PARKER HANNIFIN (AUST) PTY LTD", "sector": "Filtration & components", "hq": "Castle Hill, NSW (US parent)", "about": "Local arm of the motion and control group. Fluid connectors, hydraulics, pneumatics, automation, filtration, refrigeration and instrumentation.", "scale": ["Calls itself the largest single-source provider of motion, control and hose technologies in Australia and New Zealand (self-description)"], "process": ["Sells through its own sales force and a distribution network"], "role": "Vendor of hydraulic, filtration and hose products.", "angle": "One account.", "conf": "Medium", "src": [["Parker Australia - operating groups", "https://parker.com/au/en/about-parker/parker-operating-groups.html"]], "rows": [381], "ownership": "Subsidiary of foreign group", "parent": "Parker Hannifin", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "ABB Australia", "slug": "abb-australia", "sheet": "ABB AUSTRALIA PTY LIMITED", "sector": "Power & electrical", "hq": "Australia (ABB group)", "about": "Electrification and automation. Four business areas globally. Local operations in Sydney, Brisbane, Perth and Melbourne.", "scale": ["650 employees at 9 sites (ABB Australia site); an older profile says 1,300 at 14 sites", "About 110,000 employees worldwide"], "process": ["Sells electrification products and automation systems, and services them on site"], "role": "Vendor of drives, switchgear or controls.", "angle": "One account.", "conf": "Medium: headcount varies", "src": [["ABB in brief - Australia", "https://new.abb.com/au/about/abb-in-brief"]], "rows": [233], "ownership": "Subsidiary of foreign group", "parent": "ABB", "listed": "N", "employees": 650, "rev": null, "note": "Own site"}, {"name": "Liebherr-Australia", "slug": "liebherr-australia", "sheet": "LIEBHERR-AUSTRALIA PTY LTD", "sector": "Mining & resources", "hq": "Australia (Liebherr group)", "about": "Cranes, earthmoving and mining equipment. Mining is supported by branches in Adelaide, Mount Thorley, Perth, Kalgoorlie, Newman, Mackay, Emerald and Brisbane.", "scale": ["About 1,700 employees, around 1,200 in mining (sources not from one date)", "Mobile cranes up to 1,200 t and crawler cranes up to 3,000 t"], "process": ["Sells equipment with branch-based parts and service"], "role": "Equipment OEM. May be a customer as well as a vendor.", "angle": "One account.", "conf": "Medium", "src": [["Liebherr in Australia", "https://liebherr.com/en/aus/about-liebherr/liebherr-worldwide/australia/liebherr-in-australia.html"]], "rows": [145], "ownership": "Subsidiary of foreign group", "parent": "Liebherr", "listed": "N", "employees": 1700, "rev": null, "note": ""}, {"name": "Iveco Trucks Australia", "slug": "iveco-trucks-australia", "sheet": "Iveco Trucks Australia (Head Office) (and Adelaide Iveco)", "sector": "Transport & trucks", "hq": "Dandenong, VIC (Iveco)", "about": "Truck maker. Ended local manufacturing at Dandenong from mid-2022 and now customises a fully imported range. The plant opened in 1952 under International Harvester and Iveco took over in 1992.", "scale": ["More than 230,000 chassis built at Dandenong before closure"], "process": ["Imports trucks, customises them locally and sells through dealers"], "role": "Truck OEM. May be a customer as well as a vendor.", "angle": "Two accounts: head office and a dealer.", "conf": "Good on closure, low on headcount", "src": [["Trucksales - Iveco to cease local manufacturing", "https://www.trucksales.com.au/editorial/details/iveco-australia-to-cease-local-manufacturing-133091/"]], "rows": [261, 1052], "ownership": "Subsidiary of foreign group", "parent": "Iveco", "listed": "N", "employees": null, "rev": null, "note": "Local build ended 2022"}, {"name": "Penske Power Systems", "slug": "penske-power-systems", "sheet": "Penske Power Systems (and Penske Commercial Vehicles)", "sector": "Transport & trucks", "hq": "Australia (Penske Automotive Group)", "about": "Formerly MTU Detroit Diesel Australia. Penske Automotive Group agreed to buy it from Daimler and MTU in 2014. Distributes MTU, Detroit, Allison Transmission and Mercedes-Benz engines and power systems.", "scale": ["Diesel generators up to 3,300 kVA", "Serves trucking, mining, power generation, construction, rail and agriculture"], "process": ["Distributes engines and power systems and supports them with service"], "role": "Engine distributor. Likely source of parts or services.", "angle": "Address differs between sources (Wacol QLD and Kings Park NSW).", "conf": "Medium", "src": [["Trucksales - Penske to acquire MTU-DDA", "https://www.trucksales.com.au/editorial/details/penske-to-acquire-mtu-dda-46080/"], ["Australian Defence - Penske", "https://www.australiandefence.com.au/guide/penske-australia"]], "rows": [73, 170], "ownership": "Subsidiary of foreign group", "parent": "Penske Automotive Group", "listed": "N", "employees": null, "rev": null, "note": ""}, {"name": "Boom Logistics", "slug": "boom-logistics", "sheet": "Boom Logistics limited", "sector": "Equipment hire & rental", "hq": "Australia", "about": "Lifting and logistics company: wet and dry crane hire, heavy haulage, crawler cranes, travel towers and access equipment for resources, energy, utilities and infrastructure.", "scale": ["14 depots and 750+ people (directory listings, not the company site)", "ISO 9001 and AS/NZS 4801 accreditation"], "process": ["Hires cranes with operators, short or long term"], "role": "Likely vendor of crane hire.", "angle": "One account.", "conf": "Low: directory sources only", "src": [["Whitepages - Boom Logistics", "https://www.whitepages.com.au/boom-logistics-10087113/business-summary"]], "rows": [426], "ownership": "Unconfirmed", "parent": "", "listed": "N", "employees": 750, "rev": null, "note": "Directory source"}, {"name": "Konecranes and Demag", "slug": "konecranes-and-demag", "sheet": "KONECRANES AND DEMAG PTY LTD (and DEMAG CRANES & COMPONENTS)", "sector": "Industrial supply", "hq": "Sydney, NSW (Konecranes, Finland)", "about": "Overhead crane and hoist maintenance, repair, inspection, training and new equipment. Sydney is the ANZ head office. Two accounts for the same group.", "scale": ["IBISWorld: revenue about A$117.6m (2025), incorporated 1985", "24/7 support line"], "process": ["Services and modernises cranes on customer sites"], "role": "Vendor of crane service and inspection.", "angle": "Duplicate-style pair: Demag and Konecranes and Demag.", "conf": "Medium", "src": [["Konecranes Australia", "https://www.konecranes.com/en-au/contact-us/sydneys-leading-provider-of-crane-services"], ["IBISWorld - Konecranes and Demag", "https://www.ibisworld.com/australia/company/konecranes-and-demag-pty-ltd/417774/"]], "rows": [173, 69], "ownership": "Subsidiary of foreign group", "parent": "Konecranes", "listed": "N", "employees": null, "rev": 117.6, "note": "IBISWorld 2025"}]};
+const $ = s => document.querySelector(s);
+const el = (t, p = {}, kids = []) => { const e = document.createElement(t); for (const [k, v] of Object.entries(p)) { if (k === 'class') e.className = v; else if (k === 'text') e.textContent = v; else e.setAttribute(k, v); } (Array.isArray(kids) ? kids : [kids]).forEach(c => e.append(c)); return e; };
+const fmt = n => Number(n).toLocaleString('en-AU');
+const S = D.stats, N = S.total, PR = D.profiles;
+const ck = S.contact_kind, idc = S.id_class;
+const ext = idc.regular + idc.one_off;
+const extN = S.by_idclass_contact.regular.none + S.by_idclass_contact.one_off.none;
+const extC = S.by_idclass_contact.regular.consumer + S.by_idclass_contact.one_off.consumer;
+
+[[fmt(N),'vendor records'],[fmt(S.mailbox_domains_unique),'distinct mail domains'],[String(PR.length),'companies researched'],[fmt(ck.none),'records with no email']].forEach(([a,b])=>{
+  $('#tiles').append(el('div',{class:'tile'},[el('b',{text:a}),el('span',{text:b})]));
+});
+$('#ncos').textContent = PR.length;
+$('#proof').textContent = `${extN} external suppliers have no email. ${extC} use consumer mail. ${S.shared_mailboxes} mailboxes serve ${S.shared_mailbox_accounts} company rows. ${S.name_at_limit} names are cut at 36 characters. sendMail is blank on all ${fmt(N)}.`;
+
+function bars(id, items, max){
+  max = max || Math.max(...items.map(i=>i[1]));
+  items.forEach(([l,v,fv])=>$(id).append(el('div',{class:'bar'},[el('span',{text:l}),el('div',{class:'t'},el('i',{style:`width:${Math.max(1,v/max*100)}%`})),el('span',{class:'v',text:fv||fmt(v)})])));
+}
+bars('#idclass',[['Numbered suppliers',idc.regular],['Employee payees (EMP)',idc.employee],['One-off suppliers (OF)',idc.one_off],['Cost-centre codes (Z)',idc.cost_centre]]);
+
+const EK = [['role','Role mailbox (accounts@, credit@)','#2C52E8'],['person','Named person','#7A8FD8'],['consumer','Consumer mail (Gmail, Bigpond…)','#E0A030'],['internal','Host-company address','#8A6FD1'],['none','No email','#C93C42']];
+EK.forEach(([k,l,c])=>{
+  const n = ck[k];
+  $('#stack').append(el('i',{style:`width:${n/N*100}%;background:${c}`,title:`${l}: ${fmt(n)}`}));
+  $('#legend').append(el('div',{},[el('em',{style:`background:${c}`}),el('span',{text:`${l}: `}),el('b',{class:'num',text:`${fmt(n)} (${(n/N*100).toFixed(1)}%)`})]));
+});
+const emp = S.by_idclass_contact.employee;
+const finds = [
+  [fmt(extN),'external suppliers with no email',`${(extN/ext*100).toFixed(1)}% of ${fmt(ext)} external rows. Remittance advice for these cannot be emailed at all.`,'bad'],
+  [fmt(extC),'external suppliers on consumer mail','Gmail, Hotmail, Bigpond and similar. Fine for a sole trader, and a fraud-control flag when payment details or bank changes go to a personal inbox.','warn'],
+  [fmt(idc.employee),'employee payees',`${emp.internal} use a company address, ${emp.consumer} a personal one and ${emp.none} have none.`,'good'],
+  [fmt(S.shared_mailbox_accounts),'company rows share a mailbox',`${S.shared_mailboxes} mailboxes serve them. Group suppliers such as Pirtek and Cleanaway could share one remittance contact.`,'good'],
+  [fmt(S.name_at_limit),'names hit the 36-character limit','Long names are cut. Matching them to a legal entity needs care.','warn'],
+  ['100%','of sendMail cells are blank','There is no record of any remittance advice being sent from this file.','bad']
+];
+finds.forEach(([n,h,p,t])=>$('#finds').append(el('div',{class:'card find'},[el('b',{text:n}),el('h3',{text:h}),el('p',{class:'small',text:p}),el('div',{},[el('span',{class:'pill '+t,text:t==='bad'?'act first':t==='warn'?'review':'expected or opportunity'})])])));
+const t0=S.by_type_contact['0'], t2=S.by_type_contact['2'], n0=S.type_code['0'], n2=S.type_code['2'];
+bars('#typebars',[[`Type 0 (${fmt(n0)} rows)`,Math.round((t0.none||0)/n0*100),Math.round((t0.none||0)/n0*100)+'%'],[`Type 2 (${fmt(n2)} rows)`,Math.round((t2.none||0)/n2*100),Math.round((t2.none||0)/n2*100)+'%']],100);
+$('#sharednote').textContent = `${S.shared_mailboxes} mailboxes serve ${S.shared_mailbox_accounts} company rows. Shown by company domain.`;
+bars('#shared',S.shared_by_domain.slice(0,8).map(([d,c])=>[d,c,String(c)]));
+$('#indnote').textContent = `Guessed from words in company names. ${fmt(S.company_no_sector)} of ${fmt(S.kind.company)} company rows gave no clue, so treat this as a floor.`;
+bars('#ind',Object.entries(S.sector_guess).sort((a,b)=>b[1]-a[1]));
+bars('#reg',Object.entries(S.phone_region).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k==='unknown'?'Mobile, 1300 or unknown':k,v,fmt(v)]));
+
+/* fundamentals */
+const bucket=o=>{o=o.toLowerCase(); if(o.startsWith('listed'))return 'Listed company'; if(o.includes('listed australian'))return 'Subsidiary of a listed Australian group'; if(o.startsWith('subsidiary')||o.startsWith('affiliate'))return 'Foreign-owned subsidiary or affiliate'; if(o.startsWith('franchise'))return 'Franchise network'; if(o.startsWith('private'))return 'Private (family or Australian)'; if(o.includes('owned'))return 'Government-owned'; return 'Unclear or regional group';};
+const cnt=(a,f)=>{const m={};a.forEach(x=>{const k=f(x);m[k]=(m[k]||0)+1;});return Object.entries(m).sort((a,b)=>b[1]-a[1]);};
+$('#ownnote').textContent = `Ownership of all ${PR.length} profiled companies. ${PR.filter(p=>p.listed==='Y').length} are themselves listed.`;
+bars('#own',cnt(PR,p=>bucket(p.ownership)));
+bars('#secmix',cnt(PR,p=>p.sector));
+const eList=PR.filter(p=>p.employees).sort((a,b)=>b.employees-a.employees);
+$('#empnote').textContent=`Top 10 of ${eList.length} companies with a public headcount. Years and sources differ.`;
+bars('#emp',eList.slice(0,10).map(p=>[p.name,p.employees]));
+const rList=PR.filter(p=>p.rev).sort((a,b)=>b.rev-a.rev);
+$('#revnote').textContent=`Top 8 of ${rList.length} companies with a figure. Mostly IBISWorld estimates; Telstra is company-reported.`;
+bars('#rev',rList.slice(0,8).map(p=>[p.name,p.rev,fmt(Math.round(p.rev))]));
+const fr=$('#fundrows');
+[...PR].sort((a,b)=>a.name.localeCompare(b.name)).forEach(p=>fr.append(el('tr',{},[el('td',{text:p.name}),el('td',{text:p.sector}),el('td',{text:bucket(p.ownership)}),el('td',{text:p.parent||'–'}),el('td',{class:'num',text:p.employees?fmt(p.employees):'–'}),el('td',{class:'num',text:p.rev?fmt(Math.round(p.rev*10)/10):'–'})])));
+
+/* companies */
+const sectors = ['All', ...[...new Set(PR.map(p=>p.sector))].sort()];
+let sector = 'All';
+sectors.forEach(s=>{ const b = el('button',{class:'chip','aria-pressed':String(s===sector),text:s}); b.onclick=()=>{sector=s;document.querySelectorAll('#cochips .chip').forEach(c=>c.setAttribute('aria-pressed',String(c.textContent===s)));drawCos();}; $('#cochips').append(b); });
+function drawCos(){
+  const q = $('#cosearch').value.toLowerCase().trim();
+  const g = $('#cogrid'); g.replaceChildren();
+  PR.forEach((p,i)=>{
+    if (sector!=='All' && p.sector!==sector) return;
+    if (q && !(p.name+' '+p.sector+' '+p.sheet+' '+p.hq+' '+(p.parent||'')).toLowerCase().includes(q)) return;
+    const c = el('button',{class:'card co',type:'button'},[
+      el('span',{class:'pill',text:p.sector}),
+      el('h3',{text:p.name}),
+      el('p',{text:p.about.split('. ')[0].replace(/\.$/,'')+'.'}),
+      el('div',{class:'meta'},[el('span',{class:'pill',text:p.hq}),el('span',{class:'pill good',text:p.rows.length+(p.rows.length>1?' rows':' row')})]),
+      el('span',{class:'more',text:'Open profile →'})
+    ]);
+    c.onclick=()=>openProfile(i);
+    g.append(c);
+  });
+  if(!g.children.length) g.append(el('p',{class:'small',text:'No company matches. Try a shorter search.'}));
+}
+$('#cosearch').addEventListener('input',drawCos); drawCos();
+
+/* modal */
+let lastFocus=null;
+function section(h,items){ return [el('h4',{text:h}), el('ul',{},items.map(t=>el('li',{text:t})))]; }
+function openProfile(i){
+  const p = PR[i]; lastFocus=document.activeElement;
+  const facts=[p.ownership,p.parent?('Parent: '+p.parent):'',p.employees?('Employees: '+fmt(p.employees)):'',p.rev?('Revenue A$m: '+fmt(Math.round(p.rev*10)/10)):''].filter(Boolean);
+  const b = $('#mbody'); b.replaceChildren(
+    el('span',{class:'pill',text:p.sector}), el('h2',{id:'mt',text:p.name}),
+    el('p',{class:'small',text:`${p.hq} · name in file: ${p.sheet}`}),
+    el('div',{class:'srcs',style:'margin-top:12px'},facts.map(f=>el('span',{class:'pill',text:f}))),
+    el('h4',{text:'What they do'}), el('p',{text:p.about}),
+    ...section('How big',p.scale), ...section('How they operate',p.process),
+    el('h4',{text:'Likely role as a supplier (inferred)'}), el('p',{text:p.role}),
+    el('h4',{text:'What it means for the file'}),
+    el('div',{class:'callout'},[el('p',{text:p.angle}),el('p',{class:'small mono',style:'margin-top:10px',text:'Source-file '+(p.rows.length>1?'rows ':'row ')+p.rows.join(', ')})]),
+    el('h4',{text:'Confidence'}), el('p',{text:p.conf}),
+    el('h4',{text:'Sources'}), el('div',{class:'srcs'},p.src.map(([l,u])=>el('a',{href:u,target:'_blank',rel:'noopener',text:l})))
+  );
+  $('#scrim').classList.add('on'); $('#mx').focus();
+}
+function closeModal(){ $('#scrim').classList.remove('on'); if(lastFocus) lastFocus.focus(); }
+$('#mx').onclick=closeModal; $('#scrim').addEventListener('click',e=>{ if(e.target.id==='scrim') closeModal(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape' && $('#scrim').classList.contains('on')) closeModal(); });
+
+/* explorer: rows are [row, name, type, kind, contact, domain, sector] */
+const rowToProfile = {}; PR.forEach((p,i)=>p.rows.forEach(x=>rowToProfile[x]=i));
+const EKL={role:['Role mailbox','good'],person:['Named person',''],consumer:['Consumer mail','warn'],internal:['Host-company address',''],none:['No email','bad']};
+const KL={company:'Company',other:'Individual or unclear',employee:'Employee payee',cost_centre:'Internal cost centre'};
+let ACC=[], page=0; const PS=40;
+function filt(){
+  const q=$('#q').value.toLowerCase().trim(), ek=$('#fek').value, kd=$('#fkind').value, ty=$('#ftype').value;
+  return ACC.filter(r=>(!q||(r[0]+' '+r[1]+' '+r[5]).toLowerCase().includes(q))&&(!ek||r[4]===ek)&&(!kd||r[3]===kd)&&(ty===''||String(r[2])===ty));
+}
+function drawRows(){
+  const f=filt(), max=Math.max(0,Math.ceil(f.length/PS)-1); if(page>max) page=max;
+  const tb=$('#rows'); tb.replaceChildren();
+  f.slice(page*PS,page*PS+PS).forEach(r=>{
+    const nameCell=el('td',{});
+    if(rowToProfile[r[0]]!==undefined){ const b=el('button',{class:'link',type:'button',text:r[1]}); b.onclick=()=>openProfile(rowToProfile[r[0]]); nameCell.append(b); } else nameCell.textContent=r[1];
+    tb.append(el('tr',{},[el('td',{class:'mono',text:r[0]}),nameCell,el('td',{text:'Type '+r[2]}),el('td',{text:KL[r[3]]}),el('td',{},el('span',{class:'pill '+EKL[r[4]][1],text:EKL[r[4]][0]})),el('td',{class:'mono',text:r[5]||'–'})]));
+  });
+  if(!f.length) tb.append(el('tr',{},el('td',{colspan:'6',class:'small',text:'No records match these filters.'})));
+  $('#count').textContent=`${fmt(f.length)} records · page ${page+1} of ${max+1}`;
+  $('#prev').disabled=page===0; $('#next').disabled=page>=max;
+}
+['q','fek','fkind','ftype'].forEach(id=>$('#'+id).addEventListener('input',()=>{page=0;drawRows();}));
+$('#prev').onclick=()=>{page--;drawRows();}; $('#next').onclick=()=>{page++;drawRows();};
+fetch('accounts.json').then(r=>r.json()).then(a=>{ACC=a;drawRows();}).catch(()=>{ $('#rows').replaceChildren(el('tr',{},el('td',{colspan:'6',class:'small',text:'The record list could not load. Reload the page to try again.'}))); });
+
+/* plan */
+const PHASES = [
+ ['1','Discover','1 to 3 days · no coding · about 3 h',[
+  'Write the sentence: This helps AP staff send remittance advice to the right inbox so suppliers stop chasing payments.',
+  'Name one real person who sends remittance advice. If you cannot, stop.',
+  'Ask 3 to 5 people the five questions in the projects section.',
+  'Check what exists: Excel Power Query, email-verification services.',
+  'Go or no-go: at least one person says they would use it. Otherwise return it to the parking lot.']],
+ ['2','Define','1 day · about 2 h',[
+  'List every feature you imagine, then circle the one that solves the core problem.',
+  'Write the not-now list: sending, bounce reading, ERP write-back, logins.',
+  'Copy the definition of done onto the first line of your notes.']],
+ ['3','Design','1 to 2 days · about 4 h',[
+  'Sketch 3 screens on paper: upload, results table, summary and export.',
+  'List the data: row, status, reason, rule that fired. No database yet, it all stays in the browser.',
+  'Pick a stack you already know. No new tools.',
+  'Cut the work into tasks of 1 to 3 hours (list below).']],
+ ['4','Build','1 to 2 weeks · about 15 h',[
+  'Task 1 (1 h): read the xlsx in the browser and show the row count.',
+  'Task 2 (2 h): rules for missing, consumer, host-company and role-versus-person.',
+  'Task 3 (2 h): rules for shared mailbox, duplicate name and 36-character names.',
+  'Task 4 (3 h): results table with filters.',
+  'Task 5 (1 h): summary tiles.',
+  'Task 6 (2 h): export Excel with Status and Reason columns.',
+  'Task 7 (1 h): editable domain lists for consumer mail.',
+  'Commit after each task. If stuck 45 minutes, write down the exact blocker and ask.',
+  'End each session by writing the next task.']],
+ ['5','Test and debug','2 to 3 days · about 5 h',[
+  'Run it on the real 3,423-row file and compare counts to this page.',
+  'Try to break it: empty file, wrong file type, blank rows, two emails in one cell.',
+  'Fix only bugs that stop the definition of done.']],
+ ['6','Deploy','1 day · about 1 h',[
+  'Put it online or send it to the user.',
+  'Run it yourself from a different device.']],
+ ['7','Pilot','1 to 2 weeks · about 2 h of watching',[
+  'Give it to 1 to 3 real users.',
+  'Watch them use it and note where they get confused.',
+  'Ask: would you pay for this? How much?']],
+ ['8','Decide','1 evening',[
+  'Used and will pay: charge, then improve from feedback.',
+  'Used but will not pay: find out why, or shelve it.',
+  'Nobody cares: write a short note on what you learned and pick the next idea.']]
+];
+let saved={}; try{ saved=JSON.parse(localStorage.getItem('plan-ticks')||'{}'); }catch(e){}
+const root=$('#phases'); let total=0;
+PHASES.forEach(([n,t,meta,items])=>{
+  const ul=el('ul');
+  items.forEach((it,j)=>{ total++; const key=n+'-'+j; const cb=el('input',{type:'checkbox',id:'c'+key}); cb.checked=!!saved[key];
+    const li=el('li',{class:cb.checked?'done':''},el('label',{for:'c'+key},[cb,el('span',{text:it})]));
+    cb.onchange=()=>{ li.classList.toggle('done',cb.checked); saved[key]=cb.checked; try{localStorage.setItem('plan-ticks',JSON.stringify(saved));}catch(e){} prog(); };
+    ul.append(li); });
+  root.append(el('div',{class:'phase'},[el('div',{class:'ph'},[document.createTextNode(n),el('small',{text:'PHASE'})]),el('div',{},[el('h3',{text:t}),el('p',{class:'small',text:meta}),ul])]));
+});
+function prog(){ const d=Object.values(saved).filter(Boolean).length; $('#pcount').textContent=`${d} of ${total} steps done`; $('#pbar').style.width=(d/total*100)+'%'; }
+prog();
+</script>
+</body>
+</html>
