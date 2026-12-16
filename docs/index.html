@@ -321,11 +321,19 @@ body{overflow-x:hidden}
 <section id="explorer" class="view"><div class="wrap">
   <div class="sec-head"><div class="k">06 · All records</div><h2>Search every record</h2>
   <p>Row number, name and contact quality for all 3,423 rows. Names of individuals and employees are withheld, and no email address, phone number or supplier number is shown. Business mailboxes show only their domain.</p></div>
+  <div class="card" style="margin-bottom:18px"><h3 style="font-size:18px;margin-bottom:8px">How to read the columns</h3>
+    <p class="small" style="margin-bottom:10px"><b>Type</b> is the supplier type code (field IDSUTY) from the sheet. The file has no legend for it, so the meanings below are my reading of the records and should be confirmed with whoever owns the supplier master.</p>
+    <ul class="small" style="margin:0 0 10px 18px;line-height:1.7">
+      <li><b>Type 0</b> (585 rows): mostly company names, about 405 of them, plus individuals and one cost centre. These look like the larger or formally set-up suppliers, and they have the most missing emails (198 of 585).</li>
+      <li><b>Type 1</b> (1 row): a single record, an individual or unclear name. Only one exists, so there is nothing to generalise from.</li>
+      <li><b>Type 2</b> (2,837 rows): the bulk of the file. A mix of companies (about 1,967), individuals, and 308 internal or employee-style records such as EMP accounts and cost centres. It looks like the general or everyday supplier group.</li>
+    </ul>
+    <p class="small" style="margin:0"><b>Kind</b> is my classification from the name: Company, Individual or unclear, Employee payee, or Internal cost centre. <b>Contact</b> is the kind of email on file: none, role mailbox such as accounts@, named person, consumer mail such as Gmail, or a host-company address.</p></div>
   <div class="tools">
     <input class="search" id="q" type="search" placeholder="Search name, row number or domain" aria-label="Search records">
     <select class="search" id="fek" aria-label="Contact quality"><option value="">All contact kinds</option><option value="none">No email</option><option value="role">Role mailbox</option><option value="person">Named person</option><option value="consumer">Consumer mail</option><option value="internal">Host-company address</option></select>
     <select class="search" id="fkind" aria-label="Record kind"><option value="">All record kinds</option><option value="company">Company</option><option value="other">Individual or unclear</option><option value="employee">Employee payee</option><option value="cost_centre">Internal cost centre</option></select>
-    <select class="search" id="ftype" aria-label="Type code"><option value="">Both types</option><option value="0">Type 0</option><option value="2">Type 2</option></select>
+    <select class="search" id="ftype" aria-label="Type code"><option value="">All types</option><option value="0">Type 0</option><option value="1">Type 1</option><option value="2">Type 2</option></select>
   </div>
   <div class="tablewrap"><table>
     <thead><tr><th>Row</th><th>Name</th><th>Type</th><th>Kind</th><th>Contact</th><th>Domain</th></tr></thead>
