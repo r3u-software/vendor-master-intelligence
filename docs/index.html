@@ -174,7 +174,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 <body>
 <nav class="nav" aria-label="Sections"><div class="wrap">
   <span class="brand">Vendor intelligence</span>
-  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#directory">Every company</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
+  <a href="#file">The file</a><a href="#health">Data health</a><a href="#companies">Companies</a><a href="#fundamentals">Fundamentals</a><a href="#directory">Every company</a><a href="#explorer">All records</a><a href="#method">Method</a><a href="#build">The build</a><a href="#projects">Projects</a><a href="#plan">Plan</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -304,8 +304,142 @@ footer ul{padding-left:20px;display:grid;gap:6px}
   </div>
 </div></section>
 
+<style>
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:8px 0}
+.flow .st{flex:1 1 150px;min-width:150px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;position:relative;margin:0 22px 18px 0;box-shadow:var(--shadow)}
+.flow .st b{display:block;font:600 13px var(--mono);color:var(--accent);margin-bottom:6px}
+.flow .st h4{margin:0 0 6px;font-size:16px}
+.flow .st p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.45}
+.flow .st:not(:last-child)::after{content:"→";position:absolute;right:-20px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:20px}
+.flow .st.out{background:var(--accent-soft);border-color:var(--accent)}
+.lane{display:grid;grid-template-columns:130px 1fr;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.lane>div{padding:14px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.lane>div:nth-last-child(-n+2){border-bottom:0}
+.lane .who{background:var(--bg);font:600 13px var(--mono);color:var(--ink)}
+.lane .do{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lane .do span{background:var(--accent-soft);color:var(--ink);border-radius:8px;padding:6px 10px;font-size:13px}
+.lane .do span.sys{background:var(--good-soft)}
+.shot{border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
+.shot .bar2{display:flex;gap:6px;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line);align-items:center}
+.shot .bar2 i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.shot .bar2 em{font:500 12px var(--mono);color:var(--muted);margin-left:8px;font-style:normal}
+.shot .body2{padding:18px}
+.drop{border:2px dashed var(--accent);border-radius:12px;padding:28px 12px;text-align:center;background:var(--accent-soft);color:var(--ink)}
+.kan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kan>div{background:var(--bg);border-radius:10px;padding:8px;min-height:120px}
+.kan h5{margin:0 0 8px;font:600 12px var(--mono);color:var(--muted)}
+.kan .jc{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px;margin-bottom:6px}
+.gantt{display:grid;grid-template-columns:150px repeat(5,1fr);gap:6px 4px;font-size:13px;align-items:center}
+.gantt .h{font:600 12px var(--mono);color:var(--muted);text-align:center}
+.gantt .gb{height:22px;border-radius:6px;background:var(--accent)}
+.gantt .gb.b2{background:var(--good)}
+.gantt .gb.b3{background:var(--warn)}
+.protoTiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.protoTiles button{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px;cursor:pointer;font:inherit}
+.protoTiles button[aria-pressed=true]{outline:2px solid var(--accent)}
+.protoTiles b{display:block;font:600 26px var(--display)}
+.protoTiles span{font-size:13px;color:var(--muted)}
+@media(max-width:720px){.lane{grid-template-columns:1fr}.kan{grid-template-columns:repeat(2,1fr)}.gantt{grid-template-columns:100px repeat(5,1fr)}}
+</style>
+<section id="build"><div class="wrap">
+  <div class="sec-head"><div class="k">08 · The build, visualised</div><h2>What I recommend, shown step by step</h2>
+  <p>You said you could not picture the build. This section shows it three ways: the evidence behind the recommendation, the workflow, and a working prototype you can click on the public data. There are two tracks. Track A is the first thing to build, using the file you already have. Track B is what you could offer small and mid-size companies once Track A proves you can deliver.</p></div>
+
+  <h3 style="font-size:26px;margin:0 0 6px">1. Why: what the researched companies need</h3>
+  <p class="small" style="margin-bottom:18px" id="themenote"></p>
+  <div class="card" style="margin-bottom:56px"><div class="bars" id="themes"></div>
+    <p class="small" style="margin-top:16px">Counted from the &quot;where software could help&quot; notes on the profiles. Those notes are my inference from public descriptions, so read the counts as a pattern to test with real people, not as proof. The same words recur because the companies are mostly trucking, workshops, parts and trades.</p></div>
+
+  <h3 style="font-size:26px;margin:0 0 6px">2. Track A (build first): Vendor Contact Health Check</h3>
+  <p class="small" style="margin-bottom:18px">A small web tool for the accounts-payable team. It reads the supplier export and says, for every row, whether remittance advice can safely go to that address. It needs no server and no database.</p>
+
+  <h4 style="margin:0 0 10px">Workflow</h4>
+  <div class="flow">
+    <div class="st"><b>01</b><h4>Export</h4><p>AP exports the supplier master from the ERP to Excel. Same file as this analysis.</p></div>
+    <div class="st"><b>02</b><h4>Drop in</h4><p>User drops the file on the page. It is read in the browser. Nothing is uploaded.</p></div>
+    <div class="st"><b>03</b><h4>Apply 6 rules</h4><p>Internal row, missing email, personal inbox, named person, role mailbox, long name.</p></div>
+    <div class="st"><b>04</b><h4>Status + reason</h4><p>Every row gets Ready, Review, Fix, Missing or Skip, with one plain reason.</p></div>
+    <div class="st"><b>05</b><h4>Work the queue</h4><p>AP fixes the Fix and Missing rows first, using the filtered list.</p></div>
+    <div class="st out"><b>06</b><h4>Export</h4><p>Download Excel with Status and Reason columns added. Done in under a minute.</p></div>
+  </div>
+
+  <h4 style="margin:28px 0 10px">Who does what, in a weekly run</h4>
+  <div class="lane">
+    <div class="who">AP staff</div><div class="do"><span>Exports supplier list</span><span>Drops file in the tool</span><span>Reads the summary</span><span>Fixes Fix and Missing rows in the ERP</span><span>Re-runs to confirm</span></div>
+    <div class="who">The tool</div><div class="do"><span class="sys">Reads xlsx in the browser</span><span class="sys">Applies rules</span><span class="sys">Counts by status</span><span class="sys">Writes Excel with Status and Reason</span></div>
+    <div class="who">Supplier</div><div class="do"><span>Receives remittance advice at a checked address</span><span>Stops phoning to ask where the money is</span></div>
+  </div>
+
+  <h4 style="margin:36px 0 10px">The six rules, with counts on the real file</h4>
+  <div class="tablewrap"><table><thead><tr><th>#</th><th>Rule (checked in this order)</th><th>Result</th><th>Rows</th></tr></thead>
+  <tbody id="rulerows"></tbody></table></div>
+
+  <h4 style="margin:36px 0 10px">Try it: the prototype on the public data</h4>
+  <p class="small" style="margin-bottom:8px">This runs the six rules on the sanitized records (no emails, so mailbox type is taken from the analysis). Click a status to filter. The real tool would do the same on a file you drop in.</p>
+  <div class="shot"><div class="bar2"><i></i><i></i><i></i><em>Health Check · results</em></div><div class="body2">
+    <div class="protoTiles" id="ptiles"></div>
+    <div class="tablewrap"><table><thead><tr><th>Row</th><th>Name</th><th>Status</th><th>Reason</th></tr></thead><tbody id="prows"><tr><td colspan="4" class="small">Loading…</td></tr></tbody></table></div>
+    <div class="pager"><span class="small num" id="pcount2"></span><span><button class="btn" id="pexport">Download results as CSV</button></span></div>
+  </div></div>
+
+  <h4 style="margin:36px 0 10px">The three screens</h4>
+  <div class="grid g3">
+    <div class="shot"><div class="bar2"><i></i><i></i><i></i><em>1 · Upload</em></div><div class="body2"><div class="drop"><b>Drop the supplier export here</b><br><span class="small">.xlsx · read on your computer, not uploaded</span></div><p class="small" style="margin-top:12px">Shows the row count the moment the file loads, so the user knows it read correctly.</p></div></div>
+    <div class="shot"><div class="bar2"><i></i><i></i><i></i><em>2 · Results</em></div><div class="body2"><div style="display:flex;gap:6px;margin-bottom:10px"><span class="pill good">Ready 1,501</span><span class="pill warn">Review 945</span><span class="pill" style="background:var(--bad-soft);color:var(--bad)">Fix 380</span></div><div style="height:8px;background:var(--bg);border-radius:6px;margin-bottom:8px"></div><div style="height:8px;background:var(--bg);border-radius:6px;margin-bottom:8px;width:80%"></div><div style="height:8px;background:var(--bg);border-radius:6px;width:60%"></div><p class="small" style="margin-top:12px">The table above, with search and one filter per status.</p></div></div>
+    <div class="shot"><div class="bar2"><i></i><i></i><i></i><em>3 · Export</em></div><div class="body2"><div style="border:1px solid var(--line);border-radius:8px;padding:10px;font:12px var(--mono)">Row · Name · <b>Status</b> · <b>Reason</b></div><button class="btn primary" style="margin-top:12px">Download Excel</button><p class="small" style="margin-top:12px">Same file plus two new columns. Nothing else changes.</p></div></div>
+  </div>
+  <p class="small" style="margin-top:10px">The Ready, Review and Fix numbers in screen 2 are examples. The live table above has the real counts.</p>
+
+  <h4 style="margin:36px 0 10px">How it is put together</h4>
+  <div class="flow">
+    <div class="st"><b>BROWSER</b><h4>One HTML page</h4><p>Reads the xlsx with a spreadsheet library. No login.</p></div>
+    <div class="st"><b>LOGIC</b><h4>Rules file</h4><p>The six rules plus two editable lists: personal-mail domains and host domains.</p></div>
+    <div class="st"><b>VIEW</b><h4>Table + tiles</h4><p>Status counts, filters, search. Same as the prototype above.</p></div>
+    <div class="st out"><b>OUTPUT</b><h4>Excel download</h4><p>Original columns plus Status and Reason.</p></div>
+  </div>
+  <p class="small">Stack: HTML, JavaScript and one spreadsheet library. Chosen because it needs no new tools and no hosting beyond a static page (GitHub Pages works). Later steps such as a send log would add a database.</p>
+
+  <h4 style="margin:36px 0 10px">Timeline: 5 weeks of evening blocks</h4>
+  <div class="gantt">
+    <div class="h" style="text-align:left">Phase</div><div class="h">Wk 1</div><div class="h">Wk 2</div><div class="h">Wk 3</div><div class="h">Wk 4</div><div class="h">Wk 5</div>
+    <div>1 Discover (talk to 3 to 5 AP people)</div><div class="gb" style="grid-column:2/3"></div><div></div><div></div><div></div><div></div>
+    <div>2 to 3 Define and design</div><div class="gb" style="grid-column:2/4;margin-left:50%;width:50%"></div><div></div><div></div><div></div><div></div>
+    <div>4 Build (7 tasks)</div><div></div><div class="gb b2" style="grid-column:3/5"></div><div></div><div></div><div></div>
+    <div>5 Test on the real file</div><div></div><div></div><div></div><div class="gb b3" style="grid-column:5/6;width:60%"></div><div></div>
+    <div>6 to 7 Deploy and pilot</div><div></div><div></div><div></div><div></div><div class="gb b3" style="grid-column:6/7"></div>
+  </div>
+  <p class="small" style="margin-top:8px">About 26 to 34 hours in total at 1 to 2 hours a block. Pilot results decide Phase 8.</p>
+
+  <h3 style="font-size:26px;margin:64px 0 6px">3. Track B (offer to small and mid-size clients): Job and Parts Tracker</h3>
+  <p class="small" style="margin-bottom:18px">This is the product the evidence points to for the trucking, workshop and parts companies. It is a shared board where a job, its parts and its status live in one place, so customers stop phoning to ask where their truck or part is. Build it only after Track A, and only after at least one small company says they would use it.</p>
+  <div class="flow">
+    <div class="st"><b>01</b><h4>Enquiry</h4><p>Customer calls or emails. Staff create a job card.</p></div>
+    <div class="st"><b>02</b><h4>Quote</h4><p>Parts and labour added, quote sent from the card.</p></div>
+    <div class="st"><b>03</b><h4>Parts</h4><p>Parts allocated or ordered, with an expected date.</p></div>
+    <div class="st"><b>04</b><h4>In workshop</h4><p>Job moves on the board. Customer gets a status link.</p></div>
+    <div class="st"><b>05</b><h4>Ready</h4><p>Customer is told. Compliance record attached.</p></div>
+    <div class="st out"><b>06</b><h4>Invoice</h4><p>Totals pass to the accounts system.</p></div>
+  </div>
+  <h4 style="margin:24px 0 10px">What the main screen could look like (illustrative mock-up, sample jobs invented)</h4>
+  <div class="shot"><div class="bar2"><i></i><i></i><i></i><em>Job board</em></div><div class="body2"><div class="kan">
+    <div><h5>QUOTED</h5><div class="jc"><b>Hose assembly</b><br>Mining customer<br><span class="pill">awaiting yes</span></div></div>
+    <div><h5>WAITING ON PARTS</h5><div class="jc"><b>Steering box rebuild</b><br>Carrier<br><span class="pill warn">parts due Thu</span></div><div class="jc"><b>Radiator fit</b><br>Farm<br><span class="pill warn">parts due Fri</span></div></div>
+    <div><h5>IN WORKSHOP</h5><div class="jc"><b>Brake service</b><br>Prime mover<br><span class="pill good">on track</span></div></div>
+    <div><h5>READY</h5><div class="jc"><b>Service and inspection</b><br>Tipper<br><span class="pill good">customer told</span></div></div>
+  </div></div></div>
+  <p class="small" style="margin-top:10px">These are made-up sample jobs to show the idea. The first real version would be built with one friendly company, not guessed here.</p>
+
+  <h3 style="font-size:26px;margin:56px 0 12px">4. Decision path</h3>
+  <div class="flow">
+    <div class="st"><b>NOW</b><h4>Build Track A</h4><p>Proves you can turn real data into a working tool.</p></div>
+    <div class="st"><b>WEEK 5</b><h4>Pilot with AP</h4><p>Ask: would you use it, and what would you pay?</p></div>
+    <div class="st"><b>IF YES</b><h4>Show a client</h4><p>Take the finished tool to one small company as proof.</p></div>
+    <div class="st out"><b>THEN</b><h4>Track B with them</h4><p>Build the tracker around their real jobs.</p></div>
+  </div>
+</div></section>
+
 <section id="projects"><div class="wrap">
-  <div class="sec-head"><div class="k">08 · Projects to propose</div><h2>Three ideas, one recommendation</h2>
+  <div class="sec-head"><div class="k">09 · Projects compared</div><h2>Three ideas, one recommendation</h2>
   <p>Ranked using the workflow: one project at a time, real data on hand, a real person with the problem, and an MVP finished in blocks outside 8 to 5. Scores are my judgement, not measurements.</p></div>
 
   <div class="grid g2" style="align-items:start">
@@ -374,7 +508,7 @@ footer ul{padding-left:20px;display:grid;gap:6px}
 </div></section>
 
 <section id="plan"><div class="wrap">
-  <div class="sec-head"><div class="k">09 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
+  <div class="sec-head"><div class="k">10 · Plan for the Health Check</div><h2>The 8 phases, filled in</h2>
   <p>Follows the workflow in order. Tick items as you go; ticks are saved in this browser only. Estimated effort is about 26 to 34 hours, which is roughly 4 to 5 weeks of 1 to 2 hour evening blocks.</p>
   <div><span class="small num" id="pcount"></span><div class="progress"><i id="pbar"></i></div></div></div>
   <div class="card" id="phases"></div>
@@ -537,7 +671,7 @@ function drawRows(){
 }
 ['q','fek','fkind','ftype'].forEach(id=>$('#'+id).addEventListener('input',()=>{page=0;drawRows();}));
 $('#prev').onclick=()=>{page--;drawRows();}; $('#next').onclick=()=>{page++;drawRows();};
-fetch('accounts.json').then(r=>r.json()).then(a=>{ACC=a;drawRows();}).catch(()=>{ $('#rows').replaceChildren(el('tr',{},el('td',{colspan:'6',class:'small',text:'The record list could not load. Reload the page to try again.'}))); });
+fetch('accounts.json').then(r=>r.json()).then(a=>{ACC=a;drawRows();renderProto();}).catch(()=>{ $('#rows').replaceChildren(el('tr',{},el('td',{colspan:'6',class:'small',text:'The record list could not load. Reload the page to try again.'}))); });
 
 
 /* directory: [rank, name, status, score, accounts, domain, sector, entityId] */
@@ -554,6 +688,37 @@ function drawDir(){ const f=dfilt(), max=Math.max(0,Math.ceil(f.length/DPS)-1); 
 $('#dprev').onclick=()=>{dpage--;drawDir();}; $('#dnext').onclick=()=>{dpage++;drawDir();};
 fetch('entities.json').then(r=>r.json()).then(a=>{DIR=a;$('#ndir').textContent=fmt(a.length);const c=k=>a.filter(r=>r[2]===k).length;$('#dstats').textContent=`${c('researched')} researched, ${c('searched, nothing found')} searched with nothing found, ${fmt(c('not yet searched'))} not yet searched.`;drawDir();}).catch(()=>{$('#drows').replaceChildren(el('tr',{},el('td',{colspan:'7',class:'small',text:'The company list could not load. Reload the page to try again.'})));});
 
+/* build section */
+(function(){
+  const TH=[['Tracking of parts, jobs, orders and deliveries',['track','status','visib','stock','inventory']],['Quoting, ordering and customer portals',['quot','order','portal','booking','tender']],['Scheduling, rosters and dispatch',['schedul','roster','dispatch','booking','route']],['Service jobs and workshop work',['workshop','service job','warranty','repair']],['Compliance, maintenance and safety records',['complian','maintenance','safety','certificat','audit','inspection']],['Duplicate or merged vendor records',['duplicate','merge','single remittance','one remittance','shared']]];
+  const withO=PR.filter(p=>p.opps&&p.opps.length); const c=TH.map(([l,ws])=>[l,withO.filter(p=>ws.some(w=>p.opps.join(' ').toLowerCase().includes(w))).length]).sort((a,b)=>b[1]-a[1]);
+  $('#themenote').textContent=`Based on ${withO.length} researched companies that have software-opportunity notes.`;
+  bars('#themes',c);
+})();
+const ST={ready:['Ready','good','Role mailbox on a business domain'],review:['Review','warn','Named person, not a shared inbox'],fix:['Fix','bad','Personal inbox or host address on a supplier'],missing:['Missing','bad','No email on file'],skip:['Skip','','Employee or cost-centre row, not an external supplier'],check:['Check','warn','Individual or unclear name']};
+function pstat(r){ const [row,name,type,kind,ek]=r;
+  if(kind==='employee'||kind==='cost_centre') return ['skip',ST.skip[2]];
+  if(kind==='other') return ['check',ST.check[2]+(ek==='none'?', no email':'')];
+  if(ek==='none') return ['missing',ST.missing[2]];
+  if(ek==='consumer') return ['fix','Consumer mail (Gmail, Bigpond and similar)'];
+  if(ek==='internal') return ['fix','Host-company address on a supplier row'];
+  if(ek==='person') return ['review',ST.review[2]];
+  return ['ready',ST.ready[2]]; }
+let pfilter='', ppage=0; const PPS=12;
+function renderProto(){
+  const res=ACC.map(r=>{const [s,why]=pstat(r); return [r[0],r[1],s,why+(r[1].length>=36?' · name may be cut at 36 characters':'')];});
+  const cnt={}; res.forEach(x=>cnt[x[2]]=(cnt[x[2]]||0)+1);
+  const rb=$('#rulerows'); rb.replaceChildren();
+  [['Employee or cost-centre row','skip'],['Individual or unclear name','check'],['No email on file','missing'],['Consumer mail or host-company address','fix'],['Named person in the mailbox','review'],['Role mailbox on a business domain','ready']].forEach(([t,k],i)=>rb.append(el('tr',{},[el('td',{class:'mono',text:i+1}),el('td',{text:t}),el('td',{},el('span',{class:'pill '+ST[k][1],text:ST[k][0]})),el('td',{class:'num',text:fmt(cnt[k]||0)})])));
+  const pt=$('#ptiles'); pt.replaceChildren();
+  [['',`All records`,res.length],...['ready','review','fix','missing','check','skip'].map(k=>[k,ST[k][0],cnt[k]||0])].forEach(([k,l,n])=>{const b=el('button',{type:'button','aria-pressed':String(k===pfilter)},[el('b',{text:fmt(n)}),el('span',{text:l})]); b.onclick=()=>{pfilter=k;ppage=0;renderProto();}; pt.append(b);});
+  const f=res.filter(x=>!pfilter||x[2]===pfilter), max=Math.max(0,Math.ceil(f.length/PPS)-1); if(ppage>max) ppage=max;
+  const tb=$('#prows'); tb.replaceChildren();
+  f.slice(ppage*PPS,ppage*PPS+PPS).forEach(x=>tb.append(el('tr',{},[el('td',{class:'mono',text:x[0]}),el('td',{text:x[1]}),el('td',{},el('span',{class:'pill '+ST[x[2]][1],text:ST[x[2]][0]})),el('td',{class:'small',text:x[3]})])));
+  $('#pcount2').textContent=`${fmt(f.length)} rows · showing ${ppage*PPS+1} to ${Math.min(f.length,ppage*PPS+PPS)}`;
+  $('#pexport').onclick=()=>{const csv='row_ref,name,status,reason\n'+f.map(x=>[x[0],'"'+x[1].replace(/"/g,'""')+'"',ST[x[2]][0],'"'+x[3]+'"'].join(',')).join('\n'); const a=el('a',{href:URL.createObjectURL(new Blob([csv],{type:'text/csv'})),download:'health-check-results.csv'}); document.body.append(a); a.click(); a.remove();};
+}
+$('#pcount2').addEventListener&&0;
 /* plan */
 const PHASES = [
  ['1','Discover','1 to 3 days · no coding · about 3 h',[

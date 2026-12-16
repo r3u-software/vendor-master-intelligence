@@ -52,3 +52,7 @@ After editing or adding a file in `research/`, run `build_report.py` to refresh 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: pick a row from the backlog, copy a profile in `research/`, fill it in with sources, open a pull request.
 
 Research is business analysis, not investment advice.
+
+## The build, visualised
+
+The dashboard (`docs/index.html`, section "The build") shows the recommended Vendor Contact Health Check as a workflow, a swim-lane of who does what, the six rules with counts on the real file, a clickable prototype, three screen mock-ups and a 5-week timeline. It also shows a second track (a Job and Parts Tracker for small and mid-size clients) with its workflow and a mock-up board using invented sample jobs.
