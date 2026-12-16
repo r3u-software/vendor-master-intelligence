@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 82 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 201 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,12 +81,12 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **82**, covering **153** source rows (6.5% of company rows).
-- Entities profiled: 94 of 2,194 (4.3%).
-- By tier: 64 large or national names, 18 small and mid-size companies (the tier that matters most for new clients).
+- Profiled companies: **201**, covering **289** source rows (12.2% of company rows).
+- Entities profiled: 213 of 2,194 (9.7%).
+- By tier: 95 large or national names, 106 small and mid-size companies (the tier that matters most for new clients).
 - Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 48, Good 21, Low 13.
+- Confidence of the profiles: Medium 108, Good 53, Low 40.
 
 ## 6. Fundamentals of the profiled set
 
@@ -94,15 +94,15 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Foreign-owned subsidiary or affiliate | 38 | 46.3% |
-| Private (family or Australian) | 20 | 24.4% |
-| Unclear or regional group | 7 | 8.5% |
-| Listed company | 6 | 7.3% |
-| Subsidiary of a listed Australian group | 5 | 6.1% |
-| Franchise network | 4 | 4.9% |
-| Government-owned | 2 | 2.4% |
+| Private (family or Australian) | 98 | 48.8% |
+| Foreign-owned subsidiary or affiliate | 65 | 32.3% |
+| Unclear or regional group | 20 | 10.0% |
+| Listed company | 6 | 3.0% |
+| Subsidiary of a listed Australian group | 5 | 2.5% |
+| Franchise network | 4 | 2.0% |
+| Government-owned | 3 | 1.5% |
 
-- Listed on a stock exchange: 6 of 82.
+- Listed on a stock exchange: 6 of 201.
 - Employees known for 25 companies: median 2,000, mean 5,500, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
@@ -119,7 +119,120 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Parts & distribution | 5 |
 | Filtration & components | 4 |
 | Franchise networks | 4 |
+| Transport & logistics | 3 |
+| Truck dealership | 2 |
 | Government & community | 2 |
+| Engineering & fabrication | 2 |
+| Electrical contracting | 2 |
+| Truck and bus dealership | 2 |
+| Truck, bus and trailer brake systems supply | 1 |
+| Battery importing and distribution | 1 |
+| Pest control | 1 |
+| Electrical engineering, mining and industrial electrification | 1 |
+| Auto electrical | 1 |
+| Electricity and gas retail | 1 |
+| Heavy engineering and component repair | 1 |
+| Employer and industry association | 1 |
+| Industry association (trucking) | 1 |
+| Auto electrical, lighting and safety products distribution | 1 |
+| Bearings and power transmission distribution | 1 |
+| Generators and welding equipment supply | 1 |
+| Truck and machinery dealer | 1 |
+| Commercial truck and trailer dealership; agriculture machinery | 1 |
+| Building and industrial supplies / fasteners | 1 |
+| Freight forwarding & 3PL | 1 |
+| Truck repairs and servicing | 1 |
+| Energy management and power electronics manufacturing | 1 |
+| Compressed air, blowers and power equipment | 1 |
+| Diesel repair & parts | 1 |
+| Fire protection and security services | 1 |
+| Electrical wholesale | 1 |
+| Workers compensation insurance (NSW coal industry) | 1 |
+| Generator and power control systems | 1 |
+| Industrial cooling and heat exchange | 1 |
+| Truck dealership and service | 1 |
+| Fuel and lubricants distribution | 1 |
+| Crane hire and heavy lifting | 1 |
+| IT hardware and services | 1 |
+| Turbochargers and diesel fuel injection parts | 1 |
+| Storage and materials-handling systems | 1 |
+| Diesel engines, parts and service | 1 |
+| Automotive aftermarket driveline parts and services | 1 |
+| Pump manufacturing | 1 |
+| Electrical, fire and biomedical compliance testing | 1 |
+| LPG supply | 1 |
+| Industrial batteries and stored energy | 1 |
+| Electrical, communications & energy services | 1 |
+| Aftermarket diesel engine parts | 1 |
+| Engine systems & filtration supply/fabrication | 1 |
+| Electrical, refrigeration and solar | 1 |
+| Credit bureau and data analytics | 1 |
+| Security systems installation and service | 1 |
+| Expense and payment management software (SaaS) | 1 |
+| Crane hire & heavy lifting | 1 |
+| Road freight | 1 |
+| Compressors, vacuum and blowers | 1 |
+| Crane hire / lifting | 1 |
+| Earthmoving and quarry products | 1 |
+| Cable assemblies and wiring harnesses | 1 |
+| Safety, industrial and workwear supply | 1 |
+| Low-voltage electrical equipment manufacturing | 1 |
+| Heavy vehicle repairs and parts | 1 |
+| Heavy equipment sales and support (mining and construction) | 1 |
+| Heavy haulage & transport | 1 |
+| Local government | 1 |
+| Vocational training (RTO) | 1 |
+| Electrical and mechanical contracting and engineering | 1 |
+| Motor vehicle and truck dealership | 1 |
+| Security systems integration | 1 |
+| Engineering and fabrication | 1 |
+| Metal fabrication and engineering | 1 |
+| Trailer manufacturing and sales | 1 |
+| Recruitment and workforce solutions | 1 |
+| Elevators, escalators & building access | 1 |
+| Professional services (audit, tax, advisory, consulting) | 1 |
+| Industrial coatings and paint manufacturing | 1 |
+| Optical retail | 1 |
+| Engineered exhausts and thermal covers for heavy equipment | 1 |
+| Staffing and recruitment | 1 |
+| Plumbing and gas fitting | 1 |
+| Alternator sales and support | 1 |
+| Precision engineering and contract manufacturing | 1 |
+| Mobile fuel and lubricant delivery | 1 |
+| Freight and haulage | 1 |
+| Apprenticeship employment & training | 1 |
+| Axial fans (industrial cooling/ventilation) | 1 |
+| Heavy vehicle accident repairs | 1 |
+| Heavy-duty exhaust manufacture and supply | 1 |
+| Truck dealership (Western Star) | 1 |
+| Transport and logistics | 1 |
+| Road freight and distribution | 1 |
+| Courier and taxi truck services | 1 |
+| Engine reconditioning tools distributor | 1 |
+| Commercial construction | 1 |
+| Industrial parts washer manufacturing | 1 |
+| Bearings and power transmission supplies | 1 |
+| Truck and trailer accident repair | 1 |
+| Workplace and road safety retail and hire | 1 |
+| Shipping container hire, sales and logistics | 1 |
+| Marketing and directories | 1 |
+| Facility management and commercial cleaning | 1 |
+| Workplace safety signs and labels | 1 |
+| Plastic and rubber product protection manufacturing | 1 |
+| Truck dealership (IVECO) | 1 |
+| Non-profit first aid, training and event health services | 1 |
+| Office products supply | 1 |
+| Transformer manufacturing | 1 |
+| Pumps and rotating equipment services | 1 |
+| Freight and express transport | 1 |
+| Freight and logistics | 1 |
+| Truck and trailer repairs, servicing and parts | 1 |
+| Engine reconditioning and machining | 1 |
+| Cable manufacturing | 1 |
+| Industry association | 1 |
+| Equipment and container hire | 1 |
+| Critical digital infrastructure (power and cooling) | 1 |
+| Motor dealership (cars and trucks) | 1 |
 
 ## 7. Small and mid-size companies
 
@@ -127,34 +240,122 @@ These are the companies most likely to become clients of a small software team. 
 
 | Company | Size | Sector | HQ | Confidence |
 |---|---|---|---|---|
+| [ABC Heavy Engineering (Australian Bearings Corporation Pty Ltd)](../research/australian-bearings-corporation-pty-e0123.md) | Small to mid-size | Heavy engineering and component repair | Mackay, Queensland | Low |
+| [Adtrans Truck Centre](../research/adtrans-truck-centre-e0156.md) | Mid-size | Truck dealership | Victoria and NSW | Medium |
+| [Air Brake Corporation of Australia Pty Ltd](../research/air-brake-corporation-e0180.md) | Small to mid-size | Truck, bus and trailer brake systems supply | Hornsby, NSW | Low |
 | [Air Radiators](../research/air-radiators.md) | Mid-size | Industrial & engineering | Lara VIC | Medium |
+| [All Metal Solutions](../research/all-metal-solutions-pty-ltd-e0206.md) | Small | Engineering & fabrication | Mackay (Paget), QLD | Medium |
+| [Allstate Pest Control Pty Ltd](../research/allstate-pest-control-pty-ltd-e0207.md) | Small to mid-size | Pest control | Adelaide, SA | Good |
+| [Arkon Auto Electrical & Instruments Pty Ltd](../research/arkon-auto-electrical-e0255.md) | Small | Auto electrical | Wodonga VIC | Medium |
+| [Australian Trucking Association](../research/australian-trucking-association-act-e2045.md) | Small to mid-size | Industry association (trucking) | Forrest, ACT | Good |
+| [Auto Electrical Imports Pty Ltd (AEI)](../research/auto-electrical-imports-e0164.md) | Small to mid-size | Auto electrical, lighting and safety products distribution | Queensland (started in Cleveland, QLD) | Medium |
 | [BAC Systems](../research/bac-systems.md) | Small to mid-size | Industrial & engineering | Glendenning NSW | Medium |
+| [Bell & Orders Pty Ltd](../research/bell-orders-pty-ltd-e0335.md) | Small | Generators and welding equipment supply | Heidelberg West, Victoria | Low |
 | [Bicknells Transport](../research/bicknells-transport.md) | Small | Transport & trucks | Goulburn Valley VIC | Low |
+| [Bishops Transport](../research/g-bishops-transport-services-e0033.md) | Small to mid-size | Road freight | Forrestfield, WA | Medium |
+| [Black Truck Sales](../research/black-truck-sales-qld-e0353.md) | Mid-size | Truck and machinery dealer | Toowoomba QLD | Medium |
+| [Building & Industrial Supplies Group Pty Limited](../research/building-industrial-supplies-group-e0359.md) | Small to mid-size | Building and industrial supplies / fasteners | Australia (state not confirmed) | Low |
 | [CBC Australia (Consolidated Bearing Co)](../research/cbc-australia-consolidated-bearing-co.md) | Mid-size | Industrial supply | Australia-wide | Medium |
 | [CMV Truck & Bus](../research/cmv-truck-bus.md) | Mid-size | Transport & trucks | Victoria (Derrimut and seven other sites) | Medium |
+| [COR Cooling](../research/cor-engineered-cooling-pty-ltd-e0498.md) | Small to mid-size | Industrial cooling and heat exchange | Rutherford, NSW (Hunter region) | Medium |
+| [Canberra Truck Repairs Pty Limited (CTR)](../research/canberra-truck-repairs-pty-ltd-e0407.md) | Small to mid-size | Truck repairs and servicing | Canberra region (listing shows Queanbeyan NSW) | Low |
+| [Caps Australia Pty Ltd](../research/caps-australia-pty-ltd-e0414.md) | Small to mid-size | Compressed air, blowers and power equipment | Welshpool, WA | Low |
+| [Captech Pty Ltd (Ampcontrol Captech)](../research/capacitor-technologies-pty-ltd-e0415.md) | Small to mid-size | Energy management and power electronics manufacturing | Ferntree Gully, Vic | Low |
+| [Central West Diesel](../research/central-west-diesel-pty-ltd-e0438.md) | Small | Diesel repair & parts | Forbes, NSW | Low |
+| [Coal Mines Insurance Pty Ltd (CMI), subsidiary of Coal Services Pty Limited](../research/coal-mines-insurance-pty-ltd-e0469.md) | Mid-size | Workers compensation insurance (NSW coal industry) | New South Wales | Good |
+| [ComAp Pty Ltd](../research/comap-pty-ltd-e0476.md) | Small to mid-size | Generator and power control systems | Adelaide SA per one source (other sources say Perth WA or Yarraville VIC) | Medium |
+| [Crib Point Engineering Pty Ltd](../research/crib-point-engineering-pty-ltd-e0508.md) | Small | Engineering & fabrication | Crib Point, Victoria | Low |
+| [Crokers Fuel & Oils Pty Ltd](../research/crokers-fuel-oils-pty-ltd-e0518.md) | Small to mid-size | Fuel and lubricants distribution | Paget (Mackay), QLD | Medium |
+| [Crokers Truck Centre](../research/croker-truck-centre-e0519.md) | Small to mid-size | Truck dealership and service | Mackay, QLD | Medium |
+| [Crossy's Crane Hire](../research/crossy-s-crane-hire-e0521.md) | Small | Crane hire and heavy lifting | Cairns, Queensland | Low |
+| [Denco Diesel & Turbo](../research/denco-diesel-turbo-e1290.md) | Small to mid-size | Turbochargers and diesel fuel injection parts | Australia (head office not stated in results) | Medium |
+| [Dexion (Australia) Pty Ltd](../research/dexion-australia-pty-ltd-e0575.md) | Mid-size | Storage and materials-handling systems | Seven Hills, NSW | Medium |
+| [Diesel Parts & Service Pty Ltd](../research/diesel-parts-service-pty-ltd-e0584.md) | Small to mid-size | Diesel engines, parts and service | Hamilton, Brisbane QLD | Medium |
+| [Driveline Services Australia Pty Ltd](../research/driveline-services-australia-e0602.md) | Mid-size | Automotive aftermarket driveline parts and services | Acacia Ridge, Queensland | Medium |
+| [Ebsray Pumps Pty Limited](../research/ebs-ray-pumps-pty-ltd-e1721.md) | Mid-size | Pump manufacturing | Cromer, Sydney NSW | Good |
+| [Electrical Testing Services Pty Ltd (ETS)](../research/electrical-testing-services-pt-l-aud-e0053.md) | Small to mid-size | Electrical, fire and biomedical compliance testing | NSW (Castle Hill / Baulkham Hills) | Medium |
+| [Engine Australia](../research/engine-australia-e0662.md) | Small to mid-size | Aftermarket diesel engine parts | Australia (location not stated in results) | Low |
+| [Engine Protection Equipment Pty Ltd (EPE)](../research/engine-protection-equipment-pty-ltd-e0674.md) | Small to mid-size | Engine systems & filtration supply/fabrication | Bibra Lake WA | Good |
+| [Enirgi Power Storage Pty Ltd (formerly Alco Battery Sales (Aust) Pty Limited)](../research/alco-battery-sales-aust-pty-ltd-e0666.md) | Mid-size | Battery importing and distribution | NSW (began in Sydney); branches listed in Orange NSW and Toowoomba QLD | Medium |
+| [Enwise Electrical Pty Ltd](../research/enwise-electrical-pty-ltd-e0671.md) | Small to mid-size | Electrical, refrigeration and solar | Emerald, Queensland | Medium |
+| [Fleurieu Security Systems](../research/fleurieu-security-systems-e0731.md) | Small | Security systems installation and service | Victor Harbor, SA | Low |
 | [Followmont Transport](../research/followmont-transport.md) | Large | Transport & trucks | Brisbane QLD | Good |
+| [Fraedom Pty Ltd (formerly Spendvision, earlier Circum Solutions)](../research/fraedom-pty-ltd-e1899.md) | Mid-size | Expense and payment management software (SaaS) | Australian entity; group headquarters listed as London, UK | Medium |
+| [Freo Group Pty Ltd (formerly Freo Machinery)](../research/freo-machinery-e0752.md) | Mid-size | Crane hire & heavy lifting | Western Australia (Bibra Lake / Collie listings) | Medium |
+| [Geraldton Cranes](../research/geraldton-cranes-pty-ltd-e0056.md) | Small | Crane hire / lifting | Geraldton, WA | Low |
 | [Golding Contractors](../research/golding-contractors.md) | Mid to large | Mining & resources | Queensland | Medium |
+| [Goodsell Earthmoving Pty Ltd](../research/goodsell-earthmoving-pty-ltd-e0802.md) | Small to mid-size | Earthmoving and quarry products | Townsville, Queensland | Low |
 | [Hallam Truck Centre](../research/hallam-truck-centre.md) | Mid-size | Transport & trucks | Hallam VIC | Medium |
+| [Harnex](../research/harnex-pty-ltd-e0835.md) | Small | Cable assemblies and wiring harnesses | Brendale, QLD | Low |
+| [Hartwigs Trucks Pty Ltd](../research/hartwig-s-trucks-pty-ltd-e0837.md) | Mid-size | Truck and bus dealership | Wagga Wagga NSW | Good |
+| [Heatleys (Heatley Sales Pty Ltd)](../research/heatley-sales-pty-ltd-e0846.md) | Mid-size | Safety, industrial and workwear supply | Canning Vale, Western Australia | Medium |
+| [Heinemann Electric Pty Ltd t/as CBI-electric: Australia](../research/heinemann-electrical-pty-ltd-e0426.md) | Mid-size | Low-voltage electrical equipment manufacturing | Hallam, Melbourne VIC | Medium |
+| [Hi-Torque](../research/hi-torque-truck-spares-e0855.md) | Small | Heavy vehicle repairs and parts | Wetherill Park NSW (also Dubbo NSW) | Low |
+| [Hogan's Heavy Haulage](../research/hogans-heavy-haulage-pty-ltd-e0061.md) | Small to mid-size | Heavy haulage & transport | Hunter Valley, NSW | Low |
 | [HoseCo Australia](../research/hoseco-australia.md) | Small to mid-size | Parts & distribution | Midvale WA | Low to medium |
 | [Hydrosteer](../research/hydrosteer.md) | Small to mid-size | Parts & distribution | Bayswater and Laverton North VIC | Medium |
+| [Industrial Plant Training Group Pty Ltd, trading as Start Training Group](../research/industrial-plant-training-group-e0096.md) | Small to mid-size | Vocational training (RTO) | Ferntree Gully, Victoria | Medium |
 | [Inland Truck Centres](../research/inland-truck-centres.md) | Mid-size | Transport & trucks | Dubbo NSW (head office) | Low to medium |
+| [J&P Richardson Industries (JPR)](../research/j-p-richardson-industries-pty-ltd-e0963.md) | Mid-size | Electrical and mechanical contracting and engineering | Wacol, QLD | Medium |
+| [J.T. Fossey (Sales) Pty Ltd](../research/j-t-fossey-sales-pty-ltd-e0968.md) | Mid-size | Motor vehicle and truck dealership | Tamworth NSW (inferred) | Medium |
+| [JD Security](../research/jd-security-pty-ltd-e0943.md) | Mid-size | Security systems integration | Brisbane QLD (one source says Wetherill Park NSW) | Medium |
 | [JJ's Waste & Recycling](../research/jj-s-waste-recycling.md) | Mid-size | Services & facilities | Brisbane QLD and Victoria | Medium |
+| [Jenkin Bros Engineers (Australia) Pty Ltd](../research/jenkin-bros-engineers-aust-p-l-ce-e0945.md) | Mid-size | Engineering and fabrication | Melbourne outer east, VIC | Medium |
+| [Jenkin Bros Engineers (Australia) Pty Ltd, trading as Jenera](../research/jenkin-bros-engineers-aust-p-l-e0944.md) | Small to mid-size | Metal fabrication and engineering | Bayswater, Victoria (Melbourne) | Good |
+| [John Papas Trailers](../research/john-papas-trailers-aust-pty-ltd-e1654.md) | Small to mid-size | Trailer manufacturing and sales | Welshpool, WA | Medium |
+| [Lacnam Paints Australia](../research/lacnam-paints-australia-e1021.md) | Small | Industrial coatings and paint manufacturing | Girraween NSW | Low |
+| [Laser Electrical Swan Hill (formerly Elliott's Electrical)](../research/elliott-s-electrical-e1026.md) | Small to mid-size | Electrical contracting | Swan Hill, Vic | Medium |
+| [MRAEL Limited](../research/mrael-limited-e1162.md) | Mid-size | Apprenticeship employment & training | Mackay, QLD | Medium |
 | [MTQ Engine Systems](../research/mtq-engine-systems.md) | Mid-size | Parts & distribution | Australia-wide (head office Victoria) | Medium |
+| [Mammoth Equipment & Exhausts (MEI Group)](../research/mammoth-equipment-exhausts-e0068.md) | Mid-size | Engineered exhausts and thermal covers for heavy equipment | Canning Vale, Perth, WA | Medium |
+| [McCarthy Plumbing Group (formerly David McCarthy Plumbing)](../research/mccarthy-plumbing-group-e0070.md) | Small | Plumbing and gas fitting | Laverton North, Victoria | Medium |
+| [Mecc Alte Alternators Pty Ltd](../research/mecc-alte-alternators-pty-ltd-e1114.md) | Small to mid-size | Alternator sales and support | Dry Creek, SA | Medium |
 | [Membrey's Transport & Crane Hire](../research/membrey-s-transport-crane-hire.md) | Small to mid-size | Equipment hire & rental | Dandenong South VIC | Medium |
 | [Mildura Truck Centre](../research/mildura-truck-centre.md) | Small to mid-size | Transport & trucks | Mildura VIC | Low to medium |
+| [Milspec Manufacturing Pty Ltd](../research/milspec-manufacturing-pty-ltd-e1142.md) | Small to mid-size | Precision engineering and contract manufacturing | Albury, NSW | Good |
+| [Mini-Tankers Australia Pty Ltd (Refuelling Solutions group)](../research/mini-tankers-australia-pty-ltd-e1763.md) | Mid-size | Mobile fuel and lubricant delivery | Australia-wide | Medium |
+| [Monaro Freight](../research/monaro-freight-e1887.md) | Small | Freight and haulage | Cooma NSW | Low |
+| [Multi-wing Australia](../research/multi-wing-australia-e1173.md) | Small | Axial fans (industrial cooling/ventilation) | Tullamarine VIC | Low |
+| [National Truck Repairs Newcastle Pty Ltd](../research/national-truck-repairs-newcastle-p-l-e1615.md) | Small | Heavy vehicle accident repairs | Beresfield (Newcastle), NSW | Low |
+| [Nelson Exhaust (QLD) Pty Ltd](../research/nelson-exhaust-qld-pty-ltd-e1582.md) | Small | Heavy-duty exhaust manufacture and supply | Rocklea, QLD | Medium |
 | [Network Transport Services](../research/network-transport-services.md) | Small to mid-size | Transport & trucks | Clayton VIC | Low |
+| [North Star Motors](../research/north-star-motors-nsw-pty-ltd-e1605.md) | Small to mid-size | Truck dealership (Western Star) | Heatherbrae (Newcastle area) NSW | Medium |
+| [O'Brien Electrical Campbellfield](../research/o-brien-electrical-campbellfield-e0052.md) | Small | Electrical contracting | Campbellfield VIC | Medium |
+| [Parry Logistics Pty Ltd](../research/parry-logistics-e1657.md) | Small to mid-size | Transport and logistics | Taminda, NSW | Medium |
+| [Pickering Transport Group (PTG)](../research/pickering-transport-pty-ltd-e1724.md) | Mid-size | Road freight and distribution | Victoria/NSW border region (Swan Hill, Murray Downs) | Medium |
+| [Progress Couriers and Taxi Trucks](../research/progress-couriers-taxi-trucks-e1718.md) | Small | Courier and taxi truck services | Adelaide, SA | Low |
+| [Redlands Reconditioning Supplies](../research/redlands-reconditioning-supplies-p-l-e1760.md) | Small to mid-size | Engine reconditioning tools distributor | Australia (location not stated in results) | Medium |
+| [Regal Transport (formerly N&L Transport)](../research/regal-transport-group-limited-t-as-n-e1765.md) | Mid-size | Transport & logistics | Western Australia (Hazelmere) | Low |
+| [Robowash Pty Ltd](../research/robowash-pty-ltd-e1802.md) | Small to mid-size | Industrial parts washer manufacturing | Henderson WA | Medium |
+| [Rolling Bearings Company (Tasmania) Pty Ltd](../research/rolling-bearings-company-tas-p-l-e1751.md) | Small | Bearings and power transmission supplies | Devonport, Tas | Low |
 | [Ross Transport (R & A Ross)](../research/ross-transport-r-a-ross.md) | Mid-size | Transport & trucks | Port Kembla NSW | Medium |
+| [Royan Truck & Trailer Repairs Pty Ltd (Royans)](../research/royan-truck-trailer-repairs-e0090.md) | Mid-size | Truck and trailer accident repair | Australia-wide (NSW, VIC, QLD sites) | Medium |
+| [SCF (SCF Containers) / S.C.F Group Pty Ltd](../research/scf-group-e1838.md) | Mid-size | Shipping container hire, sales and logistics | Adelaide SA head office, national depots | Medium |
+| [Seton Australia (Brady Corporation group)](../research/seton-australia-pty-ltd-e0013.md) | Mid-size | Workplace safety signs and labels | Greystanes NSW | Medium |
+| [Shaw's Darwin Transport Pty Limited](../research/shaw-s-darwin-transport-pty-e1859.md) | Mid-size | Transport & logistics | Western Sydney NSW (depot also East Arm, Darwin NT) | Medium |
+| [Sinclair & Rush Pty Limited](../research/sinclair-rush-pty-limited-e1875.md) | Small to mid-size | Plastic and rubber product protection manufacturing | Riverstone, NSW | Low |
+| [Skipper Trucks](../research/skipper-trucks-e1882.md) | Mid-size | Truck dealership (IVECO) | Welshpool, WA | Medium |
+| [South Central Trucks](../research/south-central-trucks-pty-ltd-e2102.md) | Mid-size | Truck and bus dealership | Wayville, SA | Low |
+| [Stemar Electrical Products Pty Ltd](../research/stemar-electrical-products-e1915.md) | Small to mid-size | Transformer manufacturing | Revesby NSW | Medium |
+| [Tamex Transport](../research/tamex-transport-pty-ltd-e1958.md) | Small to mid-size | Freight and express transport | Tamworth NSW | Medium |
+| [Tasmanian Freight Services Pty Ltd (Tasfreight)](../research/tasmanian-freight-service-e1964.md) | Mid-size | Freight and logistics | Devonport, TAS | Medium |
+| [Tatiara Truck & Trailers](../research/tatiara-truck-trailers-pty-ltd-e2056.md) | Small to mid-size | Truck and trailer repairs, servicing and parts | Bordertown, South Australia | Good |
+| [Teterin Engineering](../research/teterin-engineering-co-pty-limited-e0100.md) | Small to mid-size | Engine reconditioning and machining | Islington, NSW | Medium |
+| [TriCab (Australia) Pty Ltd, formerly Triangle Cables (Aust) Pty Ltd](../research/triangle-cables-aust-pty-ltd-e2035.md) | Mid-size | Cable manufacturing | Port Melbourne, VIC | Good |
+| [Truck Industry Council (TIC)](../research/truck-industry-council-e2044.md) | Small | Industry association | Mermaid Waters QLD | Good |
+| [Wagga Motors Pty Limited](../research/wagga-motors-pty-ltd-e2110.md) | Mid-size | Motor dealership (cars and trucks) | Wagga Wagga, NSW | Medium |
+| [Westco Trucks / Westco Truck Kobelco](../research/westco-truck-sales-qld-e2145.md) | Small to mid-size | Truck dealership | Rockhampton / central Queensland | Low |
 | [Western Environmental](../research/western-environmental.md) | Small to mid-size | Services & facilities | Victoria | Low |
 
 Recurring themes in the opportunity notes (count of mentions):
 
 | Theme | Mentions |
 |---|---:|
-| Tracking (parts, jobs, deliveries) | 12 |
-| Quoting and ordering | 5 |
+| Tracking (parts, jobs, deliveries) | 51 |
+| Scheduling and job status | 32 |
+| Compliance and maintenance records | 11 |
+| Quoting and ordering | 10 |
 | Duplicate or merged vendor records | 3 |
-| Compliance and maintenance records | 3 |
-| Scheduling and job status | 3 |
 | Remittance contact per group | 2 |
 - Contact kinds come from rules on the email text. No address was tested or contacted.
 - Record classes come from ID prefixes. `OF` as one-off is an inference.
