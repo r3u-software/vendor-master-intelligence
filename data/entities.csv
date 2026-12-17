@@ -111,7 +111,7 @@ E0109,FIRST CHOICE CLEANING SERVICES,1,1472,1stchoicecleaning.com.au,0,1,0,0,2,"
 E0110,247 FUELS PTY LTD,1,1430,247fuels.com.au,0,1,0,0,2,,no
 E0111,26 NORTH ELECTRICAL PTY LTD,1,3368,26n.com.au,0,1,0,0,2,Electrical & power,no
 E0112,AMPAC DEBT RECOVERY (VIC) PTY LTD,1,1711,4ampac.com.au,1,0,0,0,2,,no
-E0113,TAMWORTH BROADCAST SERVICES,1,2681,889fmtamworth.com.au,1,0,0,0,2,Construction & civil,no
+E0113,TAMWORTH BROADCAST SERVICES,1,2681,889fmtamworth.com.au,1,0,0,0,2,Construction & civil,yes
 E0114,BATSEC PTY LTD T/AS A1 BATTERYPRO,1,1804,a1batterypro.com.au,0,1,0,0,2,Electrical & power,no
 E0115,A1 SHOPFITTERS PTY LTD,1,2560,a1shopfitters.com.au,1,0,0,0,2,,no
 E0116,AAA EXHAUSTS AND FABRICATIONS,1,1566,aaaexhaust.com.au,1,0,0,0,2,Engineering & fabrication,yes
@@ -189,7 +189,7 @@ E0187,AIRSKILL PTY LTD,1,2435,airskill.com.au,0,1,0,0,2,,no
 E0188,Emerald Air Starters & Equipment,1,1040,airstart.com.au,1,0,0,0,2,,no
 E0189,AJ Blunt Painting Contractors Pty Lt,1,2020,ajbluntpaint.com.au,0,1,0,0,2,Construction & civil,no
 E0190,AJM TRANSPORT (NSW) PTY LTD,1,2453,ajmtransport.com.au,0,1,0,0,2,Transport & logistics,no
-E0191,Piping & Industrial Supplies Austral,1,2941,ajpind.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E0191,Piping & Industrial Supplies Austral,1,2941,ajpind.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E0192,AKRAS INDUSTRIES,1,1798,akras.com.au,1,0,0,0,2,,no
 E0193,AKZO NOBEL PTY LTD,1,42,akzonobel.com,1,0,0,0,0,,yes
 E0194,Albin Civil Pty Ltd ATF Robert Albin,1,1901,albincivil.com.au,0,1,0,0,2,Construction & civil,no
@@ -511,7 +511,7 @@ E0509,Complete Pneumatic Solutions Hire Pt,1,1312,cpscompressors.com.au,0,1,0,0,
 E0510,Crane Aid Pty Ltd,1,635,craneaid.com.au,0,1,0,0,2,Construction & civil,no
 E0511,Crane Logistics Pty Ltd,1,2325,cranelogistics.com.au,1,0,0,0,2,Transport & logistics,yes
 E0512,Southern Cross Crane Services Pty Lt,1,2131,cranes.net.au,1,0,0,0,2,Construction & civil,no
-E0513,Starlluf Cranes Pty Ltd,1,1074,cranetec.com.au,1,0,0,0,2,Construction & civil,no
+E0513,Starlluf Cranes Pty Ltd,1,1074,cranetec.com.au,1,0,0,0,2,Construction & civil,yes
 E0514,CRANE WORLDWIDE LOGISTICS (AUSTRALIA,1,2277,craneww.com,0,1,0,0,2,Transport & logistics,no
 E0515,Crea Laboratory Technologies,1,1222,crealt.com.au,1,0,0,0,2,,no
 E0516,Cribbins and Matting Co Pty Ltd,1,2165,cribandmatco.com.au,0,1,0,0,2,,no
@@ -559,7 +559,7 @@ E0557,D&D Radiator Service Centre Pty Ltd,1,619,ddradiators.com.au,0,1,0,0,2,"Pa
 E0558,Deadly Design Pty Ltd,1,949,deadlydesign.com.au,1,0,0,0,2,,no
 E0559,DEKORT SYSTEMS PTY LTD T/AS DEKOR,1,1674,dekort.com.au,1,0,0,0,2,,no
 E0560,DELAWARE NORTH VENUE SERVICES PTY LT,1,2568,delawarenorth.com,0,1,0,0,2,,no
-E0561,REDFRAME P/L T/A DELRON CLEANING,1,1244,delger.com.au,1,0,0,0,2,"Property, facilities & services",no
+E0561,REDFRAME P/L T/A DELRON CLEANING,1,1244,delger.com.au,1,0,0,0,2,"Property, facilities & services",yes
 E0562,Dell Australia Pty Ltd,1,330,dell.com,1,0,0,0,0,,yes
 E0563,Delta T Technologies Pty Ltd,1,1956,deltattechnologies.com.au,0,1,0,0,2,,no
 E0564,DEMAG CRANES & COMPONENTS,1,69,demag.com.au,1,0,0,0,0,Construction & civil,yes
@@ -709,7 +709,7 @@ E0707,FARINOLA DIESEL SERVICES,1,2827,farinolads.com.au,1,0,0,0,2,"Parts, hydrau
 E0708,FAST ENERGY PTY LTD,1,3017,fastenergy.com.au,0,1,0,0,2,Electrical & power,no
 E0709,F.A.S.T. FIRE PROTECTION PTY LTD,1,3324,fastfireprotection.com.au,1,0,0,0,2,"Government, health & community",yes
 E0710,FORKLIFT ATTACHMENT SOLUTIONS PTY LT,1,3380,faswa.com.au,0,1,0,0,2,,no
-E0711,Ryde Batteries Wholsale Pty Ltd,1,729,federalbatteries.com.au,1,0,0,0,2,Electrical & power,no
+E0711,Ryde Batteries Wholsale Pty Ltd,1,729,federalbatteries.com.au,1,0,0,0,2,Electrical & power,yes
 E0712,Fedex Express Australia P/L trading,1,2343,fedex.com,0,1,0,0,2,Transport & logistics,no
 E0713,FENNELL FORESTRY PTY LTD,1,1597,fennellforestry.com,1,0,0,0,2,,no
 E0714,FERGUSON DIESEL SERVICE PTY LTD,1,1363,fergusondiesel.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
@@ -1177,7 +1177,7 @@ E1175,ALMOSS HOLDINGS PTY LTD T/AS MULTI R,1,3054,multirack.com.au,0,1,0,0,2,,no
 E1176,Multi Torque Industries Pty Ltd,1,988,multitorque.com,1,0,0,0,2,,no
 E1177,JAMES AIR PTY LTD,1,3183,mvconcretepolishing.com.au,0,1,0,0,2,,no
 E1178,Mackay & Whitsunday Locksmiths,1,574,mwlocks.com.au,0,1,0,0,2,"Property, facilities & services",no
-E1179,Northwest Mining Auto Electrical & M,1,2182,mwminingcompany.com,1,0,0,0,2,Mining & resources,no
+E1179,Northwest Mining Auto Electrical & M,1,2182,mwminingcompany.com,1,0,0,0,2,Mining & resources,yes
 E1180,MYCOM P/L,1,1915,mycom.com.au,1,0,0,0,2,,no
 E1181,RIVERINA TRAINING COMPANY PTY LTD,1,3090,myplanconnect.com.au,1,0,0,0,2,,no
 E1182,MY REWARDS PTY LTD,1,2799,myrewards.com.au,0,1,0,0,2,,no
@@ -1418,7 +1418,7 @@ E1416,NORIDO PTY LTD,1,1884,,0,0,1,0,2,,no
 E1417,North West Paint & Bumper Repairs,1,2256,,0,0,1,0,2,,no
 E1418,NORTHERN PLUMBING MAINTENANCE,1,103,,0,0,1,0,0,"Property, facilities & services",no
 E1419,NORTHERN VICTORIAN CLEANING,1,2006,,0,0,1,0,2,"Property, facilities & services",no
-E1420,NOWRA TRUCK & TRACTOR REPAIRS P/L,1,53,,0,0,0,1,0,Transport & logistics,no
+E1420,NOWRA TRUCK & TRACTOR REPAIRS P/L,1,53,,0,0,0,1,0,Transport & logistics,yes
 E1421,NP Sparkes Auto Electrical,1,2081,,0,0,1,0,2,Electrical & power,no
 E1422,O'BRIENS DIESEL ENGINEERING,1,243,,0,0,0,1,0,Engineering & fabrication,no
 E1423,OEM DYNAMICS PTY LTD,1,371,,0,0,0,1,0,,no
@@ -1482,10 +1482,10 @@ E1480,ROBKIN TRANSPORT PTY LTD,1,1904,,0,0,1,0,2,Transport & logistics,no
 E1481,ROCKET INDUSTRIES PTY LTD,1,436,,0,0,0,1,0,,no
 E1482,Rod Geddes Electrical,1,2148,,0,0,1,0,2,Electrical & power,no
 E1483,ROTATING ELECTRICAL ENGINEERING SERV,1,792,,0,0,1,0,2,Electrical & power,no
-E1484,ROYAN TRUCK & TRAILER REPAIRS,1,236,,0,0,0,1,0,Transport & logistics,no
+E1484,ROYAN TRUCK & TRAILER REPAIRS,1,236,,0,0,0,1,0,Transport & logistics,yes
 E1485,Royans Melbourne Pty Ltd t/a Sheppar,1,2303,,0,0,0,1,2,,no
 E1486,RS ENTERPRISES WA,1,1842,,0,0,1,0,2,,no
-E1487,S E BATTERY SERVICE PTY LTD,1,419,,0,0,0,1,0,Electrical & power,no
+E1487,S E BATTERY SERVICE PTY LTD,1,419,,0,0,0,1,0,Electrical & power,yes
 E1488,S & K PANARELLO PTY LTD T/A PRESTO C,1,1790,,0,0,1,0,2,,no
 E1489,SAM'S RIVERLAND REPAIRS,1,411,,0,0,0,1,0,,no
 E1490,Sandford Cleaning Supplies,1,331,,0,0,0,1,0,"Parts, hydraulics & supplies",no
@@ -1499,7 +1499,7 @@ E1497,SESA FINEMORE PTY LTD ATF SA & EJ FI,1,2781,,0,0,1,0,2,,no
 E1498,Shanelle Pty Ltd T/as Wallace Engine,1,2539,,0,0,1,0,2,,no
 E1499,SHATRICK COMPANY,1,2958,,0,0,1,0,2,,no
 E1500,South East Water limited,1,388,,0,0,0,1,0,,no
-E1501,SOUTHERN TRUCK CENTRE PTY LTD,1,353,,0,0,0,1,0,Transport & logistics,no
+E1501,SOUTHERN TRUCK CENTRE PTY LTD,1,353,,0,0,0,1,0,Transport & logistics,yes
 E1502,SOUTHMONT PTY LTD,1,2400,,0,0,1,0,2,,no
 E1503,SPARK SOUND SYSTEMS,1,266,,0,0,1,0,0,,no
 E1504,SSS Heavy Repairs T/A Express Truck,1,1171,,0,0,1,0,2,Transport & logistics,no
@@ -1575,7 +1575,7 @@ E1573,NAVICO AUSTRALIA PTY LTD,1,1911,navico.com,0,1,0,0,2,,no
 E1574,Navistar Auspac Pty Ltd,1,2183,navistar.com,0,1,0,0,2,,no
 E1575,MDS Services T/A NB Industries,1,925,nbindustries.com.au,1,0,0,0,2,,no
 E1576,NCH Australia Pty Ltd,1,884,nch.com,1,0,0,0,2,,no
-E1577,North Coast Heavy Towing PTY LTD,1,2709,nctowing.com.au,1,0,0,0,2,Transport & logistics,no
+E1577,North Coast Heavy Towing PTY LTD,1,2709,nctowing.com.au,1,0,0,0,2,Transport & logistics,yes
 E1578,Newcastle Commercial Vehicles Pty Lt,1,983,ncvtrucks.com.au,1,0,0,0,2,,no
 E1579,NEAMCO Pty Ltd,1,2009,neamco.com.au,1,0,0,0,2,,no
 E1580,NEBULA CONTRACTORS PTY LTD,1,2822,nebulaelectrical.com,0,1,0,0,2,Construction & civil,no
@@ -1598,7 +1598,7 @@ E1596,N & K Adornato Pty Ltd,1,2133,nkjautoelectrics.com.au,0,1,0,0,2,,no
 E1597,NOBLE LOGISTICS PTY LTD,1,2544,noblelogistics.com.au,1,0,0,0,2,Transport & logistics,no
 E1598,A. Noble & Son Ltd,1,870,nobles.com.au,1,0,0,0,2,,no
 E1599,NOORDEMAN DIESEL PTY LTD,1,1329,noordeman.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
-E1600,Norbar Torque Tools Pty Ltd,1,880,norbar.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1600,Norbar Torque Tools Pty Ltd,1,880,norbar.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1601,NORMAN CARRIERS (AUST) PTY LTD ATF H,1,3188,normancarriers.com.au,1,0,0,0,2,Transport & logistics,yes
 E1602,Normist Pty Ltd,1,875,normist.com.au,1,0,0,0,2,,no
 E1603,NORTHERN CRANES P/L,1,2241,northerncranes.com.au,0,1,0,0,2,Construction & civil,no
@@ -1626,7 +1626,7 @@ E1624,Oilvac Systems Australia Pty Ltd,1,2102,oilvacsystems.com.au,0,1,0,0,2,,no
 E1625,AIS - Auto Industry Services Pty Ltd,1,1213,oleology.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E1626,OMNIFLEX PTY LTD,1,2573,omniflex.com,1,0,0,0,2,,no
 E1627,OMNI GROUP PTY LTD,1,1672,omnigroupcom.au,1,0,0,0,2,,no
-E1628,O'NEILL & BROWNE FIRE SERVICES PTY L,1,1521,onbgroup.com.au,1,0,0,0,2,"Government, health & community",no
+E1628,O'NEILL & BROWNE FIRE SERVICES PTY L,1,1521,onbgroup.com.au,1,0,0,0,2,"Government, health & community",yes
 E1629,One Source Print Pty Ltd,1,1479,onesourceprint.com.au,1,0,0,0,2,,no
 E1630,ONE STOP MACHINERY SHOP PTY LTD,1,2028,onestopmachineryshop.com.au,1,0,0,0,2,Engineering & fabrication,no
 E1631,ONETRAK PTY LTD,1,2767,onetrak.com.au,0,1,0,0,2,,no
@@ -1644,12 +1644,12 @@ E1642,Brian Bell & Company (Australia) Pty,1,2678,orangedigital.com.au,1,0,0,0,2
 E1643,O'Reilly Truck Repairs Pty Ltd,1,1963,oreillytrucks.com.au,0,1,0,0,2,Transport & logistics,no
 E1644,ORESOME AIRCON CLEANING PTY LTD T/AS,1,3056,oresomeair.com.au,1,0,0,0,2,"Property, facilities & services",no
 E1645,O'SHEA SERVICES PTY LTD,1,2586,osheaservices.com.au,0,1,0,0,2,,no
-E1646,ON THE MOVE TRANSPORT PTY LTD,1,3408,otmtransport.com.au,1,0,0,0,2,Transport & logistics,no
+E1646,ON THE MOVE TRANSPORT PTY LTD,1,3408,otmtransport.com.au,1,0,0,0,2,Transport & logistics,yes
 E1647,Lacama Holdings Pty Ltd Trading as O,1,1475,outandaboutcouriers.com,1,0,0,0,2,,no
 E1648,OZAIR (PTY) LTD,1,602,ozair.net.au,0,1,0,0,2,,no
-E1649,PACIFIC ENERGY PTY LTD,1,2946,pacificenergy.com.au,1,0,0,0,2,Electrical & power,no
+E1649,PACIFIC ENERGY PTY LTD,1,2946,pacificenergy.com.au,1,0,0,0,2,Electrical & power,yes
 E1650,PACIFIC POWER SOLUTIONS PTY LTD ATF,1,3261,pacificpowersolutions.com.au,0,1,0,0,2,Electrical & power,no
-E1651,PACIFIC RADIATOR SERVICES,1,2270,pacificradiators.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1651,PACIFIC RADIATOR SERVICES,1,2270,pacificradiators.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1652,JA Lawrence Investments Pty Ltd T/A,1,2482,paintncolour.com.au,1,0,0,0,2,,no
 E1653,PAKSTAT AUSTRALIA PTY LTD,1,2161,pakstat.com.au,1,0,0,0,2,,no
 E1654,JOHN PAPAS TRAILERS (AUST) PTY LTD,1,541,papastrailers.com.au,1,0,0,0,0,Transport & logistics,yes
@@ -1695,7 +1695,7 @@ E1693,PILBARA MEDICAL HOLDINGS PTY LTD T/A,1,3136,porthedlandmedical.com.au,1,0,
 E1694,POSITIVE ELECTRICAL SERVICES PTY LTD,1,1537,positiveelectricalservices.com.au,1,0,0,0,2,Electrical & power,no
 E1695,FLEET COMPLETE AUSTRALIA PTY LTD,1,2895,powerfleet.com,1,0,0,0,2,,no
 E1696,POWER LEARNING PTY LTD,1,2031,powerlearning.net.au,0,1,0,0,2,Electrical & power,no
-E1697,POWERTEC TELECOMMUNICATIONS PTD LTD,1,3384,powertec.com.au,1,0,0,0,2,Electrical & power,no
+E1697,POWERTEC TELECOMMUNICATIONS PTD LTD,1,3384,powertec.com.au,1,0,0,0,2,Electrical & power,yes
 E1698,PPG Industries Pty Ltd,1,1961,ppg.com,0,1,0,0,2,,no
 E1699,PRECISE PROJECTS WA PTY LTD,1,3200,preciseprojects.com.au,1,0,0,0,2,,no
 E1700,Preco Engineering Pty Ltd,1,820,preco.com.au,0,1,0,0,2,Engineering & fabrication,no
@@ -1704,7 +1704,7 @@ E1702,PremiAir Fuels Pty Ltd trading as Ea,1,2283,premiairfuels.com.au,1,0,0,0,2
 E1703,Premium Health Pty Ltd,1,1144,premiumhealth.com.au,0,1,0,0,2,"Government, health & community",no
 E1704,Premo Fuel Maintenance Pty Ltd,1,933,premofuelmaintenance.com.au,1,0,0,0,2,,no
 E1705,PRESCRIBE EXERCISE AUSTRALIA PTY LTD,1,3038,prescribeaustralia.com.au,0,1,0,0,2,,no
-E1706,PRESTIGE AUTOMOTIVE NT P/L,1,1837,prestigeautomotivent.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1706,PRESTIGE AUTOMOTIVE NT P/L,1,1837,prestigeautomotivent.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1707,PREZZEE PTY LTD,1,2851,prezzee.com,1,0,0,0,2,,no
 E1708,Prime Creative Media Pty Ltd,1,2383,primecreative.com.au,1,0,0,0,2,,no
 E1709,PP NEWMAN PTY LTD ATF PRIME PRIVATE,1,2659,primeprivate.au,0,1,0,0,2,,no
@@ -1713,7 +1713,7 @@ E1711,PRINT LOGISTICS (AUST) PTY. LTD,1,3085,printlogistics.com.au,0,1,0,0,2,Tra
 E1712,Process Systems Pty Ltd,1,1145,processystems.com.au,1,0,0,0,2,,no
 E1713,PROCHEM HAULAGE PTY LTD,1,1720,prochemagencies.com,1,0,0,0,2,Transport & logistics,no
 E1714,Diverse Strategic Group Pty Ltd,1,1326,profcon.com.au,0,1,0,0,2,,no
-E1715,PROFIRE SAFETY SERVICES PTY LTD,1,2356,profiresafety.com.au,1,0,0,0,2,"Government, health & community",no
+E1715,PROFIRE SAFETY SERVICES PTY LTD,1,2356,profiresafety.com.au,1,0,0,0,2,"Government, health & community",yes
 E1716,PEAC SERVICES PTY LTD,1,2973,profixaustralia.com.au,1,0,0,0,2,,no
 E1717,PROGATE AUTOMATION PTY LTD,1,3239,progateautomation.com.au,0,1,0,0,2,"Parts, hydraulics & supplies",no
 E1718,Progress Couriers & Taxi Trucks,1,522,progresscouriers.com.au,0,1,0,0,0,Transport & logistics,yes
@@ -1724,22 +1724,22 @@ E1722,PSI AUTOMATION PTY LTD,1,3165,psiautomation.com.au,1,0,0,0,2,"Parts, hydra
 E1723,PSI Systems,1,1249,psisystems.com.au,0,1,0,0,2,,no
 E1724,PICKERING TRANSPORT PTY LTD,1,97,ptg.com.au,1,0,0,0,0,Transport & logistics,yes
 E1725,PT METALWERX PTY LTD,1,1866,ptmetalwerx.com.au,1,0,0,0,2,Engineering & fabrication,no
-E1726,PULLELLA EARTHMOVING PTY LTD,1,2531,pullellaearthmoving.com.au,1,0,0,0,2,Construction & civil,no
+E1726,PULLELLA EARTHMOVING PTY LTD,1,2531,pullellaearthmoving.com.au,1,0,0,0,2,Construction & civil,yes
 E1727,Pumps Australia Pty Ltd,1,2350,pumpsaustralia.com.au,0,1,0,0,2,,no
 E1728,PUMP SUPPLIES PTY LTD,1,1655,pumpsupplies.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
-E1729,PUMPWEST ENGINEERING,1,1554,pumpwesteng.com.au,1,0,0,0,2,Engineering & fabrication,no
+E1729,PUMPWEST ENGINEERING,1,1554,pumpwesteng.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E1730,PURE DIESEL SOLUTIONS PTY LTD,1,3248,puredieselsolutions.com.au,0,1,0,0,2,"Parts, hydraulics & supplies",no
 E1731,ELECTRICAL DATA & FIBER OPTIC SYSTEM,1,3030,purviewservices.com,0,1,0,0,2,Electrical & power,no
-E1732,PAULL & WARNER RESOURCES PTY LTD,1,2966,pwr.net.au,1,0,0,0,2,Mining & resources,no
-E1733,POWERNET CONSTRUCTIONS PTY LTD,1,1726,pwrnet.com.au,1,0,0,0,2,Construction & civil,no
+E1732,PAULL & WARNER RESOURCES PTY LTD,1,2966,pwr.net.au,1,0,0,0,2,Mining & resources,yes
+E1733,POWERNET CONSTRUCTIONS PTY LTD,1,1726,pwrnet.com.au,1,0,0,0,2,Construction & civil,yes
 E1734,Fishwebb Pty Ltd T/A NQ Electrical,1,1007,q1servicesgroup.com.au,1,0,0,0,2,Electrical & power,yes
 E1735,QUEENSLAND CALIBRATION SERVICES,1,479,qcal.com.au,1,0,0,0,0,,no
 E1736,MCELLIGOTTS PTY LTD,1,1419,qld.mcelligotts.com.au,0,1,0,0,2,,no
-E1737,QUEENSLAND TRUCKING ASSOCIATION,1,572,qta.com.au,1,0,0,0,2,Transport & logistics,no
+E1737,QUEENSLAND TRUCKING ASSOCIATION,1,572,qta.com.au,1,0,0,0,2,Transport & logistics,yes
 E1738,QUAD SERVICES PTY LTD,1,1863,quadservices.com.au,1,0,0,0,2,,no
 E1739,QUALITY TREE SERVICES PTY LTD,1,3337,qualitytreeservices.com.au,1,0,0,0,2,,no
 E1740,Quantec Safety Solutions,1,1011,quantc.com.au,1,0,0,0,2,,no
-E1741,QWEST CRANE HIRE PTY LTD,1,2219,qwestgroup.com.au,1,0,0,0,2,Construction & civil,no
+E1741,QWEST CRANE HIRE PTY LTD,1,2219,qwestgroup.com.au,1,0,0,0,2,Construction & civil,yes
 E1742,RADICAL TORQUE SOLUTIONS PTY LTD,1,3301,radicaltorque.com.au,1,0,0,0,2,,no
 E1743,ENIRGI POWER,1,1758,ramcar.com.au,0,1,0,0,2,Electrical & power,no
 E1744,CTBC Ram Australia Pty Ltd,1,2490,ramfirstaid.com.au,1,0,0,0,2,,no
@@ -1747,12 +1747,12 @@ E1745,RANGE MOTORS PTY LTD,1,3069,rangeford.com.au,0,1,0,0,2,"Parts, hydraulics 
 E1746,RYDER HOLDINGS PTY LTD T/AS RAPID HY,1,3022,rapidhydraulics.com.au,1,0,0,0,2,,no
 E1747,Rapid Rewinding Pty Ltd,1,719,rapidpower.com.au,1,0,0,0,2,,no
 E1748,RAPID RUBBER LINING PTY LTD,1,2244,rapidrubberlining.com.au,0,1,0,0,2,,no
-E1749,RAPTOR SUPPLIES PTY LTD,1,3101,raptorsupplies.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1749,RAPTOR SUPPLIES PTY LTD,1,3101,raptorsupplies.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1750,RALPH BEATTIE BOSWORTH PTY LTD,1,2413,rbb.com.au,1,0,0,0,2,,no
 E1751,Rolling Bearings Company (Tas) P/L,1,335,rbctas.com.au,1,0,0,0,0,"Parts, hydraulics & supplies",yes
 E1752,RBH REAL ESTATE PTY LTD,1,1791,rbhrealestate.com.au,0,1,0,0,2,"Property, facilities & services",no
 E1753,RC METALCRAFT PTY LTD,1,2443,rcmetalcraft.com.au,1,0,0,0,2,Engineering & fabrication,no
-E1754,RED DRAGON CRANE HIRE,1,1659,rdch.com.au,1,0,0,0,2,Construction & civil,no
+E1754,RED DRAGON CRANE HIRE,1,1659,rdch.com.au,1,0,0,0,2,Construction & civil,yes
 E1755,Realport Traders Pty Ltd,1,850,realport.com.au,1,0,0,0,2,,no
 E1756,RECSEC PTY LTD ATF THE SHERA FAMILY,1,1698,receptivesecurity.com.au,1,0,0,0,2,,no
 E1757,Jotar Pty Ltd Redback Towing,1,1335,redbacktowing.com,1,0,0,0,2,Transport & logistics,no
@@ -1788,7 +1788,7 @@ E1786,Pilbara Iron Company Services,1,775,riotinto.com,0,1,0,0,2,,no
 E1787,RISK AVERSION PTY LTD,1,3068,riskaversion.com.au,0,1,0,0,2,,no
 E1788,RISK STRATEGIES PTY LTD,1,3023,riskstrategies.com.au,0,1,0,0,2,,no
 E1789,Arbon Equipment Pty Ltd,1,1336,ritehite.com,0,1,0,0,2,,no
-E1790,RIVSTEEL SHEDS & TRAILERS PTY LTD,1,3113,rivsteel.com.au,1,0,0,0,2,Transport & logistics,no
+E1790,RIVSTEEL SHEDS & TRAILERS PTY LTD,1,3113,rivsteel.com.au,1,0,0,0,2,Transport & logistics,yes
 E1791,R&I ZAMBESI PTY LTD,1,1820,rizambesi.com.au,1,0,0,0,2,,no
 E1792,R&J Batteries Pty Ltd,1,1187,rjbatt.com.au,0,1,0,0,2,Electrical & power,no
 E1793,RJN TRANSPORT PTY LTD,1,2621,rjntransport.com.au,1,0,0,0,2,Transport & logistics,no
@@ -1802,16 +1802,16 @@ E1800,RMS SERVICES (NSW) PTY LTD,1,1673,rmsservice.com.au,1,0,0,0,2,,no
 E1801,RISK MANAGEMENT TECHNOLOGIES,1,1273,rmt.com.au,1,0,0,0,2,,no
 E1802,ROBOWASH PTY LTD,1,167,robowash.com.au,1,0,0,0,0,,yes
 E1803,ROCK AND WIRE SECURITY PTY LTD,1,2412,rockandwire.com.au,0,1,0,0,2,"Property, facilities & services",no
-E1804,Rocky's Own Transport,1,672,rockysown.com.au,1,0,0,0,2,Transport & logistics,no
+E1804,Rocky's Own Transport,1,672,rockysown.com.au,1,0,0,0,2,Transport & logistics,yes
 E1805,Romteck Grid Pty Ltd,1,739,romteckgrid.com.au,1,0,0,0,2,,no
 E1806,RONSTAN INTERNATIONAL PTY LTD,1,465,ronstan.com.au,0,1,0,0,0,,yes
 E1807,ROYANS WODONGA PTY LTD,1,2027,royanswodonga.com.au,0,1,0,0,2,,no
-E1808,Roy Powell Security,1,872,roypowellsecurity.com.au,1,0,0,0,2,"Property, facilities & services",no
+E1808,Roy Powell Security,1,872,roypowellsecurity.com.au,1,0,0,0,2,"Property, facilities & services",yes
 E1809,R S COMPONENTS PTY LTD,1,46,rs-components.com,1,0,0,0,0,,yes
 E1810,RSEA Pty Ltd,1,507,rseasafety.com.au,1,0,0,0,0,,yes
-E1811,ROAD TRAINS OF AUSTRALIA,1,3077,rta.net.au,1,0,0,0,2,Construction & civil,no
+E1811,ROAD TRAINS OF AUSTRALIA,1,3077,rta.net.au,1,0,0,0,2,Construction & civil,yes
 E1812,Synergy Business Systems Pty Ltd t/a,1,1089,rudd.com.au,1,0,0,0,2,,no
-E1813,RYCON ELECTRICAL AUTOMATION,1,2748,rycon.au,1,0,0,0,2,Electrical & power,no
+E1813,RYCON ELECTRICAL AUTOMATION,1,2748,rycon.au,1,0,0,0,2,Electrical & power,yes
 E1814,Ryder Machining Services Pty Ltd,1,1897,rydermachining.com.au,1,0,0,0,2,Engineering & fabrication,no
 E1815,RYMAX CLEANING SERVICES PTY LTD,1,1343,rymax.com.au,1,0,0,0,2,"Property, facilities & services",no
 E1816,P W Saddington & Sons Pty Ltd,1,776,saddingtons.com.au,1,0,0,0,2,,no
@@ -1827,7 +1827,7 @@ E1825,Portable Cooling Solutions,1,908,safetycool.com.au,1,0,0,0,2,,no
 E1826,Safety Inductions Pty Ltd,1,660,safetyinductions.com.au,1,0,0,0,2,,no
 E1827,MINING INDUSTRIAL TRADE SUPPLIERS PT,1,2503,safetymits.com,0,1,0,0,2,Mining & resources,no
 E1828,Safety Quip PJ & JL Francis P/L,1,725,safetyquip.com.au,0,1,0,0,2,,no
-E1829,Safetytech Fire Servcies Pty Ltd,1,2480,safetytech.net.au,1,0,0,0,2,"Government, health & community",no
+E1829,Safetytech Fire Servcies Pty Ltd,1,2480,safetytech.net.au,1,0,0,0,2,"Government, health & community",yes
 E1830,SAGE PUBLISHING GROUP PTY. LTD. T/A,1,3412,sagemedia.com.au,0,1,0,0,2,,no
 E1831,LCD OPERRATIONS PTY LTD T/A SA GROUN,1,3171,sagroundsandgardens.com.au,0,1,0,0,2,,no
 E1832,Sai Global,1,35,saiglobal.com,1,0,0,0,0,,yes
@@ -1835,21 +1835,21 @@ E1833,SA LIFT & LOADER PTY LTD,1,63,saliftandloader.com.au,0,1,0,0,0,,no
 E1834,SAN-TECH MACHINING PTY LTD,1,3346,santech.com.au,1,0,0,0,2,Engineering & fabrication,no
 E1835,Santrix Pty Ltd,1,886,santrix.net.au,0,1,0,0,2,,no
 E1836,SAPIO PTY LTD,1,1814,sapio.com.au,1,0,0,0,2,,no
-E1837,SARINA CRANE HIRE PTY LTD,1,1892,sarinacranehire.com.au,1,0,0,0,2,Construction & civil,no
+E1837,SARINA CRANE HIRE PTY LTD,1,1892,sarinacranehire.com.au,1,0,0,0,2,Construction & civil,yes
 E1838,SCF Group,1,57,scfgroup.com.au,1,0,0,0,0,,yes
 E1839,THE PILBARA CLEAN MACHINES PTY LTD,1,1364,schlam.com,1,0,0,0,2,Engineering & fabrication,no
 E1840,SCP CONSULTING PTY LTD,1,2868,scpconsult.com.au,0,1,0,0,2,,no
 E1841,SCP MIDWEST PTY LTD,1,2871,scpmw.com.au,1,0,0,0,2,,no
 E1842,SHIPPING CONTAINER RENTALS PTY LTD,1,2897,scraustralia.com,0,1,0,0,2,"Property, facilities & services",no
 E1843,Scribal Group Pty Limited,1,1951,scribal.co.nz,1,0,0,0,2,,no
-E1844,STATEWIDE CRANE TRUCKS PTY LTD AS TR,1,2668,sctvic.com.au,1,0,0,0,2,Transport & logistics,no
+E1844,STATEWIDE CRANE TRUCKS PTY LTD AS TR,1,2668,sctvic.com.au,1,0,0,0,2,Transport & logistics,yes
 E1845,Schneider Electric (Australia),1,70,se.com,0,1,0,0,0,Electrical & power,yes
 E1846,SEAIRLAND SYSTEMS,1,744,seairland.com.au,0,1,0,0,2,,no
 E1847,SECURE SHUTTERS PTY LTD,1,3365,secureshutters.com.au,1,0,0,0,2,,no
 E1848,Sedl Agencies Pty Ltd,1,687,sedlagencies.com.au,1,0,0,0,2,,no
 E1849,Select Awards Pty Ltd,1,1081,selectawards.com.au,0,1,0,0,2,,no
 E1850,SENSIS PTY LTD,1,444,sensis.com.au,1,0,0,0,0,,yes
-E1851,SOUTH EAST PLUMBING GROUP,1,1390,sepg.com.au,1,0,0,0,2,"Property, facilities & services",no
+E1851,SOUTH EAST PLUMBING GROUP,1,1390,sepg.com.au,1,0,0,0,2,"Property, facilities & services",yes
 E1852,ServiceFM Pty Ltd,1,213,servicefm.com.au,1,0,0,0,0,,yes
 E1853,SGR ROOFING NATIONAL PTY LTD,1,3199,sgrroofing.com.au,0,1,0,0,2,,no
 E1854,SGS AUSTRALIA PTY LTD,1,80,sgs.com,1,0,0,0,0,,yes
@@ -1859,9 +1859,9 @@ E1857,SHAPE-CUT PTY LIMITED,1,1292,shapecut.com.au,1,0,0,0,2,,no
 E1858,Phillippa Henderson Pty Ltd,1,2358,sharing.shed.com,0,1,0,0,2,,no
 E1859,SHAW'S DARWIN TRANSPORT PTY,1,229,shaws.net.au,1,0,0,0,0,Transport & logistics,yes
 E1860,SHELLBY POWER PTY LTD,1,2236,shellbypower.com.au,1,0,0,0,2,Electrical & power,no
-E1861,Shell Energy Retail Pty Ltd,1,996,shellenergy.com.au,1,0,0,0,2,Electrical & power,no
+E1861,Shell Energy Retail Pty Ltd,1,996,shellenergy.com.au,1,0,0,0,2,Electrical & power,yes
 E1862,SHEPELEC CONTRACTING SERVICES PTY LT,1,2915,shepelec.net.au,0,1,0,0,2,Construction & civil,no
-E1863,SHERRIFF ELECTRICAL WHOLESALERS,1,1728,sherriff.com.au,1,0,0,0,2,Electrical & power,no
+E1863,SHERRIFF ELECTRICAL WHOLESALERS,1,1728,sherriff.com.au,1,0,0,0,2,Electrical & power,yes
 E1864,VALSPAR AUTOMOTIVE AUSTRALIA PTY LTD,1,3305,sherwin.com,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E1865,Shinewing Australia,1,207,shinewing.com.au,1,0,0,0,0,,yes
 E1866,SHORELANDS PTY LTD,1,265,shorelandsgroup.com.au,0,1,0,0,0,,yes
@@ -1882,13 +1882,13 @@ E1880,SJO MAINTENANCE PTY LTD,1,3258,sjomaintenance.com.au,0,1,0,0,2,,no
 E1881,Skin Patrol Pty Ltd,1,1099,skinpatrol.com.au,0,1,0,0,2,,no
 E1882,Skipper Trucks,1,115,skippertrucks.com.au,1,0,0,0,0,Transport & logistics,yes
 E1883,SLINGSHOT HAULAGE PTY LTD,1,241,slingshothaulage.com.au,0,1,0,0,0,Transport & logistics,no
-E1884,SMART WASTE SOLUTIONS AUSTRALIA,1,1713,smartwaste.net.au,1,0,0,0,2,"Property, facilities & services",no
+E1884,SMART WASTE SOLUTIONS AUSTRALIA,1,1713,smartwaste.net.au,1,0,0,0,2,"Property, facilities & services",yes
 E1885,Simon Marston Window Cleaning,1,2217,smwindowcleaning.com.au,0,1,0,0,2,"Property, facilities & services",no
-E1886,SNAGFU PTY LTD T/AS DCE ELECTRICAL &,1,3071,snagfu.com.au,1,0,0,0,2,Electrical & power,no
+E1886,SNAGFU PTY LTD T/AS DCE ELECTRICAL &,1,3071,snagfu.com.au,1,0,0,0,2,Electrical & power,yes
 E1887,Monaro Freight,1,386,snowy.net.au,0,1,0,0,0,Transport & logistics,yes
 E1888,SOFRA GROUP PTY LTD,1,3314,sofragroup.com.au,0,1,0,0,2,,no
-E1889,Sonic HealthPlus Pty Ltd,1,828,sonichealthplus.com.au,1,0,0,0,2,"Government, health & community",no
-E1890,SOS DIESEL SERVICES,1,1874,sosdieselservices.com,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1889,Sonic HealthPlus Pty Ltd,1,828,sonichealthplus.com.au,1,0,0,0,2,"Government, health & community",yes
+E1890,SOS DIESEL SERVICES,1,1874,sosdieselservices.com,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1891,SOUND IMAGES PTY LTD,1,2693,soundimages.com.au,1,0,0,0,2,,no
 E1892,GROOTE EYLANDT MINING COMPANY PTY LT,1,1872,south32.net,0,1,0,0,2,Mining & resources,no
 E1893,Southern Cross Mining Services t/a S,1,856,southerncrossgroup.com.au,1,0,0,0,2,Mining & resources,no
@@ -1901,11 +1901,11 @@ E1899,Fraedom Pty Ltd,1,503,spendvision.com,1,0,0,0,0,,yes
 E1900,SPILL STATION AUSTRALIA PTY LTD,1,772,spillstation.com.au,0,1,0,0,2,Agriculture & rural,no
 E1901,Spinefex Industries Pty Ltd ATF the,1,1931,spinefex.com.au,1,0,0,0,2,,no
 E1902,SYDNEY CLEANING EQUIPMENT PTY LTD T/,1,1369,spitwaternsw.com.au,0,1,0,0,2,"Property, facilities & services",no
-E1903,Spray Nozzle Engineering Pty ltd,1,851,spraynozzle.com.au,1,0,0,0,2,Engineering & fabrication,no
+E1903,Spray Nozzle Engineering Pty ltd,1,851,spraynozzle.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E1904,SALES & SERVICE AUST. (EWP) PTY LTD,1,2986,ssaewp.com.au,1,0,0,0,2,,no
 E1905,Jardem P/L t/as SSO,1,943,ssostorage.com.au,1,0,0,0,2,,no
 E1906,ST8 WIDE ELECTRICAL PTY LTD,1,3375,st8wideelectrical.com.au,1,0,0,0,2,Electrical & power,no
-E1907,STANYER ENGINEERING PTY LTD,1,2414,stanyerengineering.com.au,1,0,0,0,2,Engineering & fabrication,no
+E1907,STANYER ENGINEERING PTY LTD,1,2414,stanyerengineering.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E1908,BAYSTAR EXPRESS PTY LTD,1,2775,starhygiene.com.au,1,0,0,0,2,Transport & logistics,yes
 E1909,STATEWIDE AIR AND NOISE PTY LTD,1,2922,statewideairandnoise.com.au,0,1,0,0,2,,no
 E1910,Statewide Cleaning Cloths Pty Ltd,1,1182,statewideaustralia.com,0,1,0,0,2,"Property, facilities & services",no
@@ -1938,17 +1938,17 @@ E1936,SUREPAK PTY LTD,1,3072,surepak.com.au,0,1,0,0,2,,no
 E1937,SUREWELD AUSTRALIA PTY LTD,1,2950,sureweld.com.au,1,0,0,0,2,Engineering & fabrication,no
 E1938,SUTTONS MOTORS ARNCLIFFE PTY LTD,1,2657,suttonsarncliffe.com.au,0,1,0,0,2,"Parts, hydraulics & supplies",no
 E1939,DT SWADLING ENTERPRISES PTY LTD,1,2886,swadlingengineering.com.au,0,1,0,0,2,,no
-E1940,Swan Fabricators (WA) Pty Ltd,1,1005,swanfab.com.au,1,0,0,0,2,Engineering & fabrication,no
+E1940,Swan Fabricators (WA) Pty Ltd,1,1005,swanfab.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E1941,SOUTH WEST CLEANING,1,1821,swclean.com.au,0,1,0,0,2,"Property, facilities & services",no
 E1942,STATEWIDE SALES & SERVICE PTY LTD,1,1562,swdoors.com.au,1,0,0,0,2,,no
 E1943,TAMWORTH TAXI TRUCK,1,1826,sweenstaxitruck.com,0,1,0,0,2,Transport & logistics,no
 E1944,Australian Sweeper Company,1,716,sweeper.com.au,1,0,0,0,2,,no
-E1945,South West Freight,1,1048,swfreight.com.au,1,0,0,0,2,Transport & logistics,no
+E1945,South West Freight,1,1048,swfreight.com.au,1,0,0,0,2,Transport & logistics,yes
 E1946,YOUR BUSINESS PARTNERS PTY LTD,1,2278,swiftmetalfab.com.au,1,0,0,0,2,,no
 E1947,MORANBAH SERVICES PTY LTD,1,2818,swiftyclean.com.au,0,1,0,0,2,,no
 E1948,SWQ TRAINING PTY LTD,1,1586,swqtraining.com.au,1,0,0,0,2,,no
 E1949,Cleantex Pty Ltd,1,2382,swsgroup.com.au,0,1,0,0,2,"Property, facilities & services",no
-E1950,Sydney Tools,1,2090,sydneytools.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E1950,Sydney Tools,1,2090,sydneytools.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1951,SYKES TRANSPORT WA,1,1375,sykestransport.com.au,0,1,0,0,2,Transport & logistics,no
 E1952,SYNCROTECH CONTROLS PTY LTD,1,1683,synchrotechcontrols.com.au,0,1,0,0,2,,no
 E1953,SYNERGY POWER SYSTEMS PTY LTD,1,2712,synergypowersystems.com.au,0,1,0,0,2,Electrical & power,no
@@ -2147,7 +2147,7 @@ E2145,Westco Truck Sales (Qld),1,131,westcotrucksales.com.au,0,1,0,0,0,Transport
 E2146,West Crane Services Pty Ltd,1,2101,westcranes.com.au,1,0,0,0,2,Construction & civil,no
 E2147,WESTERN ENVIRONMENTAL (QLD) PTY LTD,1,3192,westernenv.com.au,0,1,0,0,2,,yes
 E2148,WESTERN PLAINS MOTORS PTY LTD,1,3422,westernplainsmotors.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
-E2149,S.M.A Motors Pty Ltd T/as City Hino,1,1563,westerntoyota.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
+E2149,S.M.A Motors Pty Ltd T/as City Hino,1,1563,westerntoyota.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E2150,WEST GROUP DOORS,1,2150,westgroupdoors.com.au,1,0,0,0,2,,no
 E2151,West Vic Industrial Supplies,1,939,westvicindustrial.com.au,0,1,0,0,2,"Parts, hydraulics & supplies",no
 E2152,WE US AN CO PTY LTD,1,448,weusanco.com,1,0,0,0,0,,no
