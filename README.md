@@ -11,7 +11,7 @@ and what do the larger companies do and how are they owned.
 
 | Path | What it holds |
 |---|---|
-| `research/*.md` | One profile per researched company (481 so far): what they do, size, ownership, how they operate, sources, confidence |
+| `research/*.md` | One profile per researched company (496 so far): what they do, size, ownership, how they operate, sources, confidence |
 | `data/accounts_sanitized.csv` | All 3,423 rows by row number, kind and contact quality. No emails, phones or supplier numbers |
 | `data/entities_ranked.csv` | Every company-like entity (2,194) ranked by fit score, marked researched or classified only |
 | `data/entities.csv` | Company-like rows grouped into about 2,200 entities |
@@ -24,7 +24,7 @@ and what do the larger companies do and how are they owned.
 
 ## Coverage, honestly
 
-- About 493 companies are researched (481 profile files in `research/`), plus 236 companies searched with nothing reliable found (`data/research_not_found.csv`). About 1,465 are not yet searched. Research runs in batches of 30 to 50 by rank, limited by the web search budget; see `data/entities_ranked.csv` for each company's status.
+- About 508 companies are researched (496 profile files in `research/`), plus 241 companies searched with nothing reliable found (`data/research_not_found.csv`). About 1,445 are not yet searched. Research runs in batches of 30 to 50 by rank, limited by the web search budget; see `data/entities_ranked.csv` for each company's status.
 - Every other company is listed in `data/entities_ranked.csv` and on the dashboard, classified from the file only (not web-researched).
 - Next: more small and mid-size companies from `data/research_backlog.csv`.
 - The other entities are mostly small local suppliers. They are classified from the file only (kind, contact quality, sector keywords).
