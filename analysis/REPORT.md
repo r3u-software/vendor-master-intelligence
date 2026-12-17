@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 603 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 618 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,12 +81,12 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **603**, covering **715** source rows (30.3% of company rows).
-- Entities profiled: 615 of 2,194 (28.0%).
-- By tier: 159 large or national names, 444 small and mid-size companies (the tier that matters most for new clients).
+- Profiled companies: **618**, covering **730** source rows (30.9% of company rows).
+- Entities profiled: 630 of 2,194 (28.7%).
+- By tier: 163 large or national names, 455 small and mid-size companies (the tier that matters most for new clients).
 - Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 259, Low 247, Good 97.
+- Confidence of the profiles: Medium 266, Low 254, Good 98.
 
 ## 6. Fundamentals of the profiled set
 
@@ -94,15 +94,15 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Private (family or Australian) | 324 | 53.7% |
-| Unclear or regional group | 168 | 27.9% |
-| Foreign-owned subsidiary or affiliate | 84 | 13.9% |
-| Listed company | 11 | 1.8% |
-| Government-owned | 7 | 1.2% |
+| Private (family or Australian) | 331 | 53.6% |
+| Unclear or regional group | 175 | 28.3% |
+| Foreign-owned subsidiary or affiliate | 84 | 13.6% |
+| Listed company | 12 | 1.9% |
+| Government-owned | 7 | 1.1% |
 | Subsidiary of a listed Australian group | 5 | 0.8% |
-| Franchise network | 4 | 0.7% |
+| Franchise network | 4 | 0.6% |
 
-- Listed on a stock exchange: 6 of 603.
+- Listed on a stock exchange: 6 of 618.
 - Employees known for 25 companies: median 2,000, mean 5,500, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
@@ -294,6 +294,7 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Concreting | 1 |
 | Mine maintenance services | 1 |
 | Electrical and communications cabling | 1 |
+| Marine transmissions, diesel engines and generator hire | 1 |
 | Electrical cable supply | 1 |
 | Janitorial and facility supplies | 1 |
 | Truck repairs and servicing | 1 |
@@ -324,24 +325,38 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Septic systems, tanks and pumps | 1 |
 | Workforce accommodation and catering | 1 |
 | Electric motor repair and rewinding | 1 |
+| Towing and heavy vehicle recovery | 1 |
 | Oil analysis, filtration and lubrication | 1 |
 | Pallets and crates, plus pine sawmill and treated timber | 1 |
 | Workers compensation insurance (NSW coal industry) | 1 |
 | Agricultural machinery dealer | 1 |
+| Temperature-controlled transport and storage | 1 |
 | Generator and power control systems | 1 |
 | Electrical, HVAC and plumbing contractor | 1 |
+| Telecommunications, SIP trunking and radio networks | 1 |
+| Toll road operation | 1 |
+| Industrial storage and spill containment equipment | 1 |
 | Material handling and warehouse automation | 1 |
 | Temporary cooling and heating hire | 1 |
 | Hydraulics, pneumatics and fluid handling | 1 |
 | Industrial cooling and heat exchange | 1 |
+| Flags and banners | 1 |
+| Residential and commercial building | 1 |
+| Fastener and trade distribution | 1 |
+| Cooling equipment maintenance and supply | 1 |
+| Freight forwarding and contract logistics | 1 |
+| Commercial credit reporting | 1 |
 | Diesel and generator repairs | 1 |
 | Truck dealership and service | 1 |
 | Fuel and lubricants distribution | 1 |
 | Generators and compressed air equipment | 1 |
 | Crane hire and heavy lifting | 1 |
 | Forklifts and material handling | 1 |
+| Critical communications and telecommunications systems | 1 |
 | Livestock haulage | 1 |
+| Engine machining and reconditioning | 1 |
 | Contracting and building services | 1 |
+| Pre-employment screening | 1 |
 | Cleaning and facility services | 1 |
 | Hotshot freight and heavy haulage | 1 |
 | Plumbing and roofing | 1 |
@@ -739,8 +754,11 @@ These are the companies most likely to become clients of a small software team. 
 | [CMTP (packaging and timber; entity unclear)](../research/cmtp-pty-ltd-e0041.md) | Mid | Pallets and crates, plus pine sawmill and treated timber | Victoria and Tasmania (Branxholm sawmill) | Low |
 | [CMV Truck & Bus](../research/cmv-truck-bus.md) | Mid-size | Transport & trucks | Victoria (Derrimut and seven other sites) | Medium |
 | [COR Cooling](../research/cor-engineered-cooling-pty-ltd-e0498.md) | Small to mid-size | Industrial cooling and heat exchange | Rutherford, NSW (Hunter region) | Medium |
+| [CSE Crosscom Pty Ltd](../research/cse-crosscom-pty-ltd-e0524.md) | Mid | Critical communications and telecommunications systems | Port Melbourne VIC | Medium |
+| [CV Check Limited (UK)](../research/cv-check-limited-e0533.md) | Small | Pre-employment screening | Newton Abbot, Devon, England | Low to medium |
 | [Cablewise Electrical and Communications Pty Ltd](../research/cablewise-electrical-communication-e0397.md) | Small | Electrical and communications cabling | Western Australia (postcode 6090) | Low |
 | [Cairns Cleaning Contractors Pty Ltd (trustee for a trust; related to Abelia Cleaning)](../research/cairns-cleaning-contractors-e0399.md) | Small | Commercial cleaning | Aeroglen (Cairns) QLD | Medium |
+| [Cairns Sim Trans](../research/cairns-sim-trans-pty-ltd-e0400.md) | Small | Marine transmissions, diesel engines and generator hire | Portsmith, Cairns QLD | Low |
 | [Camerons Electrical Cables & Accessories (CECA) Pty Ltd](../research/camerons-electrical-cables-accesso-e0434.md) | Small | Electrical cable supply | Geebung (Brisbane) QLD | Low |
 | [Campbell's Janitor Supplies Pty Ltd (trades as The Goods)](../research/campbells-janitor-supplies-pty-ltd-e1992.md) | Mid | Janitorial and facility supplies | Rivervale WA | Medium |
 | [Canberra Truck Repairs Pty Limited (CTR)](../research/canberra-truck-repairs-pty-ltd-e0407.md) | Small to mid-size | Truck repairs and servicing | Canberra region (listing shows Queanbeyan NSW) | Low |
@@ -762,16 +780,23 @@ These are the companies most likely to become clients of a small software team. 
 | [Circular Solutions (listed on Close the Loop's contacts page)](../research/circular-solutions-pty-ltd-e0039.md) | Mid | Resource recovery and recycling | Reservoir VIC | Low |
 | [Civcon Water Services](../research/civcon-water-services-pty-ltd-e0455.md) | Small | Septic systems, tanks and pumps | Heatherbrae NSW | Low |
 | [Clamp Electrical Industries Pty Ltd](../research/clamp-electrical-industries-pty-ltd-e0457.md) | Small | Electric motor repair and rewinding | Port Melbourne VIC | Low |
+| [Clayton's Towing Service](../research/clayton-s-towing-service-pty-ltd-e0461.md) | Mid | Towing and heavy vehicle recovery | Nambour QLD, with depots from the Gold Coast to Mackay | Low to medium |
 | [Clean Oil Services Pty Ltd (formerly Oil Solutions N.Q.)](../research/clean-oil-services-pty-ltd-t-a-oil-s-e1262.md) | Small | Oil analysis, filtration and lubrication | Garbutt (Townsville) QLD | Medium |
 | [Coal Mines Insurance Pty Ltd (CMI), subsidiary of Coal Services Pty Limited](../research/coal-mines-insurance-pty-ltd-e0469.md) | Mid-size | Workers compensation insurance (NSW coal industry) | New South Wales | Good |
 | [Codemo Machinery Services Pty Ltd](../research/codemo-machinery-services-e1264.md) | Small | Agricultural machinery dealer | Griffith NSW | Good |
 | [ComAp Pty Ltd](../research/comap-pty-ltd-e0476.md) | Small to mid-size | Generator and power control systems | Adelaide SA per one source (other sources say Perth WA or Yarraville VIC) | Medium |
 | [Comlek Group Pty Ltd](../research/comlek-group-pty-ltd-e0044.md) | Mid | Electrical, HVAC and plumbing contractor | Mackay Harbour QLD | Medium |
+| [Comtel (comtel.com.au); legal entity not confirmed](../research/comtel-pty-ltd-e0483.md) | Small | Telecommunications, SIP trunking and radio networks | Queensland (Brisbane branch, directory lists Toowoomba) | Medium |
+| [Containit Solutions](../research/containit-solutions-e0489.md) | Mid | Industrial storage and spill containment equipment | Australia (sells nationwide) | Medium |
 | [Conveyor Logistics](../research/conveyor-logistics-pty-ltd-e0492.md) | Small | Material handling and warehouse automation | Epping VIC | Low |
 | [Cool Breeze Rentals (legal entity is a unit trust)](../research/cool-breeze-rentals-pty-ltd-e0493.md) | Mid | Temporary cooling and heating hire | National (Melbourne, Sydney, Brisbane, Adelaide, Perth, Newcastle, plus NZ) | Good |
 | [Cooper Fluid Systems](../research/cooper-fluid-systems-e0447.md) | Mid | Hydraulics, pneumatics and fluid handling | Branches in QLD, NSW, VIC, WA and TAS | Medium |
+| [Corporate Flag and Banner Co Pty Ltd](../research/corporate-flag-banner-co-pty-ltd-e0442.md) | Small | Flags and banners | Bayswater VIC | Low |
+| [Cotter Builders](../research/cotter-builders-pty-ltd-e0505.md) | Small | Residential and commercial building | Mackay and Whitsundays QLD | Low to medium |
+| [Coxons Group Australia](../research/coxons-group-australia-e0506.md) | Small to mid | Cooling equipment maintenance and supply | Location unconfirmed | Low |
 | [Crane Logistics Pty Ltd](../research/crane-logistics-pty-ltd-e0511.md) | Small | Crane hire | Paget (Mackay) QLD | Low |
 | [Cranetec (match to Starlluf unconfirmed)](../research/starlluf-cranes-pty-ltd-e0513.md) | Small | Crane sales, rental and maintenance | Smithfield NSW (pages also mention Melbourne) | Low |
+| [CreditorWatch Pty Ltd](../research/creditorwatch-pty-ltd-e2033.md) | Mid | Commercial credit reporting | Sydney NSW | Medium |
 | [Crib Point Engineering Pty Ltd](../research/crib-point-engineering-pty-ltd-e0508.md) | Small | Engineering & fabrication | Crib Point, Victoria | Low |
 | [Critical Diesel Services (a division of The Critical Group)](../research/critical-diesel-services-e0517.md) | Small | Diesel and generator repairs | Erskine Park NSW | Low |
 | [Crokers Fuel & Oils Pty Ltd](../research/crokers-fuel-oils-pty-ltd-e0518.md) | Small to mid-size | Fuel and lubricants distribution | Paget (Mackay), QLD | Medium |
@@ -779,6 +804,7 @@ These are the companies most likely to become clients of a small software team. 
 | [Crommelins (The Crommelin Group)](../research/crommelin-air-and-power-pty-ltd-t-as-e0178.md) | Mid | Generators and compressed air equipment | Australia (city not confirmed) | Low |
 | [Crossy's Crane Hire](../research/crossy-s-crane-hire-e0521.md) | Small | Crane hire and heavy lifting | Cairns, Queensland | Low |
 | [Cummins & Noonan Electrical](../research/cummins-noonan-electrical-pty-ltd-e0528.md) | Small | Electrical contracting | Mildura VIC | Low |
+| [Curtin Engine Reconditioning](../research/curtin-engine-reconditioning-pty-ltd-e1276.md) | Small | Engine machining and reconditioning | Paget (Mackay) QLD | Low to medium |
 | [Customer First Contracting](../research/customer-first-contracting-e0530.md) | Small | Contracting and building services | Newman WA (per one listing) | Low |
 | [DGL AUSblue Pty Ltd](../research/ausblue-pty-ltd-e0049.md) | Mid | AdBlue (diesel exhaust fluid) manufacture | Brisbane QLD (earlier reports: WA) | Medium |
 | [DMK Engineering Pty Ltd](../research/dmk-engineering-e0595.md) | Mid | Engineering and fabrication | Mount Gambier SA | Medium |
@@ -1047,9 +1073,9 @@ Recurring themes in the opportunity notes (count of mentions):
 
 | Theme | Mentions |
 |---|---:|
-| Tracking (parts, jobs, deliveries) | 225 |
+| Tracking (parts, jobs, deliveries) | 234 |
 | Scheduling and job status | 124 |
-| Quoting and ordering | 54 |
+| Quoting and ordering | 56 |
 | Compliance and maintenance records | 44 |
 | Duplicate or merged vendor records | 8 |
 | Remittance contact per group | 2 |
