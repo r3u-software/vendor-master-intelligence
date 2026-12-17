@@ -53,6 +53,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: pick a row from the backl
 
 Research is business analysis, not investment advice.
 
-## The build, visualised
+## Prospecting views
 
-The dashboard (`docs/index.html`, section "The build") shows the recommended Vendor Contact Health Check as a workflow, a swim-lane of who does what, the six rules with counts on the real file, a clickable prototype, three screen mock-ups and a 5-week timeline. It also shows a second track (a Job and Parts Tracker for small and mid-size clients) with its workflow and a mock-up board using invented sample jobs.
+The dashboard is for finding which researched companies could buy a software, website or automation service. It has:
+
+- **The pipeline:** the flow from research to a paying client, who does what, eight standard services with previews, ways to get paid, and a pitch calculator.
+- **Prospects:** every researched company with a suggested service, a priority score and the reason from its profile. It has a top-ten list, a pipeline board (saved in your browser only), filters and a shortlist CSV with no contact details.
+- **Analytics:** charts for research coverage, priority, size, evidence quality, services, industries and states.
+- **Team plan:** a tick-box plan from first call to purchase or subscription.
+- **Quick search:** press Ctrl+K to jump to a company or view. A company window can create a pitch brief to copy.
+
+The suggested service, band and score come from simple keyword rules in `scripts/pitch.py` applied to the public research. They sort a call list and must be tested on discovery calls. Build-time and recurring-income notes are rough estimates and no market prices were researched. The supplier names come from a company's supplier master, so check that your company allows using it to find prospects, and check marketing-email rules before contacting anyone.
