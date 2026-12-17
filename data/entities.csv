@@ -327,9 +327,9 @@ E0325,BARTEL KAMPERS PTY LTD,1,2206,barteltrailers.com.au,1,0,0,0,2,,yes
 E0326,SUNFUN ENTERPRISES PTY LTD T/A BATEL,1,2610,batleyelectrics.com.au,1,0,0,0,2,,no
 E0327,SPECIALIST WHOLESALERS PTY LTD,1,1886,baxtersmtq.com.au,1,0,0,0,2,,no
 E0328,BCI MEDIA GROUP,1,2349,bciaustralia.com,0,1,0,0,2,,no
-E0329,BCI SALES PTY LTD,1,1498,bcibus.com.au,1,0,0,0,2,,no
+E0329,BCI SALES PTY LTD,1,1498,bcibus.com.au,1,0,0,0,2,,yes
 E0330,HUBEXO AUSTRALIA PTY LTD,1,3240,bcicentral.com,0,1,0,0,2,,no
-E0331,BDO SERVICES PTY LTD,1,2760,bdo.com.au,1,0,0,0,2,,no
+E0331,BDO SERVICES PTY LTD,1,2760,bdo.com.au,1,0,0,0,2,,yes
 E0332,BDSS PTY LTD,1,2398,bdss.net.au,1,0,0,0,2,,no
 E0333,BEARFAST PTY LTD,1,2803,bearfast.com.au,0,1,0,0,2,,no
 E0334,Beaut Vans Courier Services,1,1067,beaut-vans.com.au,1,0,0,0,2,Transport & logistics,yes
@@ -340,17 +340,17 @@ E0338,SETODA HOLDINGS PTY LTD,1,3298,bennymahonconstructions.com.au,0,1,0,0,2,,n
 E0339,BERLISS PTY LTD ATF RM & TJ BERTAZZO,1,2908,bertazzo.com.au,0,1,0,0,2,,no
 E0340,BE SWITCHCRAFT PTY LTD,1,3109,beswitchcraft.com.au,1,0,0,0,2,Electrical & power,yes
 E0341,Bez Engineering Pty Ltd,1,1044,bezengineering.com.au,1,0,0,0,2,Engineering & fabrication,yes
-E0342,BIC SERVICES PTY LTD,1,2237,bic-services.com.au,1,0,0,0,2,,no
+E0342,BIC SERVICES PTY LTD,1,2237,bic-services.com.au,1,0,0,0,2,,yes
 E0343,BICKNELLS TRANSPORT,1,427,bicknellsfreight.com.au,1,0,0,0,0,Transport & logistics,yes
 E0344,Big Ass Fans Australia Pty Ltd,1,1477,bigassfans.com.au,1,0,0,0,2,,no
-E0345,BINTECH SYSTEMS PTY LTD,1,1332,bintech.com.au,1,0,0,0,2,,no
-E0346,BUILDING & INDUSTRIAL SUPPLIES GROUP,1,3219,bisg.com.au,0,1,0,0,2,Construction & civil,no
-E0347,BIZMATRIX PTY LTD,1,1756,bizmatrix.com.au,1,0,0,0,2,,no
+E0345,BINTECH SYSTEMS PTY LTD,1,1332,bintech.com.au,1,0,0,0,2,,yes
+E0346,BUILDING & INDUSTRIAL SUPPLIES GROUP,1,3219,bisg.com.au,0,1,0,0,2,Construction & civil,yes
+E0347,BIZMATRIX PTY LTD,1,1756,bizmatrix.com.au,1,0,0,0,2,,yes
 E0348,BKB Services Pty Ltd,1,451,bkbservices.com.au,1,0,0,0,0,,no
 E0349,BKM CUSTOM FABRICATION (SA) PTY LTD,1,3124,bkmcustomfabrication.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E0350,Black Diamond Group Limited,1,1114,blackdiamondgroup.com,1,0,0,0,2,,no
 E0351,Blacklocks Truck Centre,1,1188,blacklocks.com.au,1,0,0,0,2,Transport & logistics,yes
-E0352,BLACKROCK ELECTRICAL CONTRACTORS PTY,1,3284,blackrockelectrical.com.au,0,1,0,0,2,Construction & civil,no
+E0352,BLACKROCK ELECTRICAL CONTRACTORS PTY,1,3284,blackrockelectrical.com.au,0,1,0,0,2,Construction & civil,yes
 E0353,BLACK TRUCK SALES (QLD),1,272,blacktrucksales.com.au,0,1,0,0,0,Transport & logistics,yes
 E0354,Blenners Transport QLD P/L,1,2502,blenners.com.au,0,1,0,0,2,Transport & logistics,no
 E0355,TOCHARIAN ENTERPRISES PTY LTD,1,3146,bluehealersrestock.com.au,1,0,0,0,2,,no
@@ -360,7 +360,7 @@ E0358,BOC GASES AUSTRALIA  LTD,1,16,boc.com,1,0,0,0,0,,yes
 E0359,BUILDING & INDUSTRIAL SUPPLIES GROUP,1,5,boltsandmoore.com.au,1,0,0,0,0,Construction & civil,yes
 E0360,Boom Logistics limited,1,426,boomlogistics.com.au,1,0,0,0,0,Transport & logistics,yes
 E0361,BOOTH RIGHT PTY LTD,1,3351,boothright.com.au,1,0,0,0,2,,no
-E0362,BORDER LIFTING & SAFETY PTY LTD,1,1195,borderlifting.com.au,1,0,0,0,2,,no
+E0362,BORDER LIFTING & SAFETY PTY LTD,1,1195,borderlifting.com.au,1,0,0,0,2,,yes
 E0363,BOWEN INTERIORS PTY LTD,1,2791,boweninteriors.com.au,0,1,0,0,2,,no
 E0364,BOXSHALL INDUSTRIES PTY LTD,1,2361,boxshall.com.au,0,1,0,0,2,,no
 E0365,BSC GROUP PTY LTD TRADING AS BRENDON,1,2697,bpch.com.au,1,0,0,0,2,,no
@@ -371,25 +371,25 @@ E0369,Brianna Tilt Trays & Towing Pty Ltd,1,2534,brianna.com.au,1,0,0,0,2,Transp
 E0370,BJ & PJ Smith Pty Ltd,1,2259,briansmithtrans.com.au,1,0,0,0,2,,no
 E0371,BRIFOR MANAGEMENT PTY LTD T/A BRIGHT,1,2628,brightonford.com.au,1,0,0,0,2,,no
 E0372,BRITER DOOR SOLUTIONS PTY LTD,1,3114,briterdoors.com.au,1,0,0,0,2,,no
-E0373,BRITEWAYS PTY LTD,1,1572,britewayspainting.com.au,1,0,0,0,2,,no
+E0373,BRITEWAYS PTY LTD,1,1572,britewayspainting.com.au,1,0,0,0,2,,yes
 E0374,MORRIS WINDROWING PTY LTD T/AS B.R.M,1,2205,brmelectrical.com.au,1,0,0,0,2,,no
 E0375,Brown & Hurley Group Pty Ltd,1,273,brownandhurley.com.au,1,0,0,0,0,,yes
 E0376,BRYANT DIESEL PTY LTD,1,3139,bryantdiesel.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E0377,Bryant Engineering,1,89,bryantengineering.com.au,1,0,0,0,0,Engineering & fabrication,no
 E0378,BSA GROUP,1,2264,bsa.com.au,0,1,0,0,2,,no
-E0379,BATTERY SPECIALTIES (NSW) P/L,1,1138,bsaga.com.au,0,1,0,0,2,Electrical & power,no
-E0380,BSI Group ANZ Pty Ltd,1,1178,bsigroup.com,1,0,0,0,2,,no
+E0379,BATTERY SPECIALTIES (NSW) P/L,1,1138,bsaga.com.au,0,1,0,0,2,Electrical & power,yes
+E0380,BSI Group ANZ Pty Ltd,1,1178,bsigroup.com,1,0,0,0,2,,yes
 E0381,BENDIGO TRUCK REPAIRS,1,178,btc-bendigo.com.au,1,0,0,0,0,Transport & logistics,no
 E0382,Built Pty Ltd,1,2460,built.com.au,0,1,0,0,2,,no
 E0383,Bulk Fuel Australia Pty Ltd,1,1066,bulkfuel.com.au,1,0,0,0,2,,no
-E0384,BUNZL OUTSOURCING SERVICES,1,758,bunzl.com.au,1,0,0,0,2,,no
+E0384,BUNZL OUTSOURCING SERVICES,1,758,bunzl.com.au,1,0,0,0,2,,yes
 E0385,BUPA HI PTY LTD,1,2197,bupa.com.au,0,1,0,0,2,,no
 E0386,BURGESS RAWSON & ASSOCIATES PTY LTD,1,2606,burgessrawson.com.au,1,0,0,0,2,,no
-E0387,BURWELL TECHNOLOGIES PTY LTD,1,1797,burwell.com.au,1,0,0,0,2,,no
+E0387,BURWELL TECHNOLOGIES PTY LTD,1,1797,burwell.com.au,1,0,0,0,2,,yes
 E0388,BIS SPECIAL PRODUCTS PTY LTD,1,41,busimp.com.au,0,1,0,0,0,,no
 E0389,Bus and Coach Industrial Association,1,2481,busnsw.com.au,0,1,0,0,2,Transport & logistics,no
 E0390,BUTLERS MECHANICAL PTY LTD,1,3028,butlersmechanical.com.au,1,0,0,0,2,Engineering & fabrication,yes
-E0391,BUTTERFIELDS SERVICES PTY LTD,1,1768,butterfields.com.au,1,0,0,0,2,,no
+E0391,BUTTERFIELDS SERVICES PTY LTD,1,1768,butterfields.com.au,1,0,0,0,2,,yes
 E0392,B.V PRODUCTS PTY LTD,1,1699,bvproducts.com.au,0,1,0,0,2,,no
 E0393,LE JARVIS AUSTRALIA PTY LTD,1,3319,bwe.com.au,0,1,0,0,2,,no
 E0394,BWS Industries Pty Ltd,1,652,bwsind.com.au,1,0,0,0,2,,no
@@ -804,7 +804,7 @@ E0802,GOODSELL EARTHMOVING PTY LTD,1,1839,goodsellearthmoving.com.au,1,0,0,0,2,C
 E0803,GoProto (ANZ) Pty Ltd,1,2120,goproto.com.au,0,1,0,0,2,,no
 E0804,GPI Apparel & Concepts Pty Ltd,1,971,gpi.com.au,1,0,0,0,2,,no
 E0805,GPMX Solutions Pty Ltd T/A BeWorkFit,1,1529,gpsclinic.com.au,1,0,0,0,2,,no
-E0806,BM GAVIN PTY LTD T/AS GRAFTON AIR CO,1,3004,graftonair.com.au,1,0,0,0,2,,no
+E0806,BM GAVIN PTY LTD T/AS GRAFTON AIR CO,1,3004,graftonair.com.au,1,0,0,0,2,,yes
 E0807,Grafton Hydraulics Pty Ltd,1,673,graftonhyd.com.au,0,1,0,0,2,"Parts, hydraulics & supplies",no
 E0808,GBCC PTY LTD,1,3083,grangebanks.com.au,0,1,0,0,2,,no
 E0809,Gravotech Australia Pty Ltd,1,1234,gravotech.com,1,0,0,0,2,,no
@@ -1023,7 +1023,7 @@ E1021,LACNAM PAINTS AUSTRALIA,1,350,lacnam.com.au,1,0,0,0,0,,yes
 E1022,LAI Switchboards Australia Pty Ltd,1,2091,laiswitchboards.com.au,1,0,0,0,2,Electrical & power,yes
 E1023,LAKEWOOD ELECTRICAL SERVICES PTY LTD,1,1887,lakewoodelectrical.com.au,0,1,0,0,2,Electrical & power,no
 E1024,LANDSCAPE ELEMENTS PTY LTD,1,1807,landscapeelements.com.au,0,1,0,0,2,,no
-E1025,BRL HOLDINGS PTY LTD T/A LAND TRANSP,1,1642,landtransport.com.au,1,0,0,0,2,,no
+E1025,BRL HOLDINGS PTY LTD T/A LAND TRANSP,1,1642,landtransport.com.au,1,0,0,0,2,,yes
 E1026,ELLIOTT'S ELECTRICAL,1,223,laserelectrical.com.au,1,0,0,0,0,Electrical & power,yes
 E1027,LATERAL LOGISTICS PTY LTD,1,1116,laterallogistics.com.au,0,1,0,0,2,Transport & logistics,no
 E1028,LAVAZZA AUSTRALIA OCS PTY LTD,1,1680,lavazza.com,1,0,0,0,2,,no
@@ -1134,7 +1134,7 @@ E1132,METROMATICS PTY LTD,1,1130,metromatics.com.au,1,0,0,0,2,,no
 E1133,METRO PLUMBING GROUP PTY LTD,1,2802,metroplumbinggroup.com.au,0,1,0,0,2,"Property, facilities & services",no
 E1134,METROPOLIS AGENCY PTY LTD,1,3201,metropolis.com.au,1,0,0,0,2,,no
 E1135,MGAC (AUSTRALIA) PTY LTD,1,2870,mgac.com.au,0,1,0,0,2,,no
-E1136,BLUE LAKE VEHICLES PTY LTD T/A MOUNT,1,1635,mgcv.com.au,1,0,0,0,2,,no
+E1136,BLUE LAKE VEHICLES PTY LTD T/A MOUNT,1,1635,mgcv.com.au,1,0,0,0,2,,yes
 E1137,MG WASTE MANAGEMENT PTY LTD ATFT MG,1,1747,mgwastemanagement.com.au,1,0,0,0,2,"Property, facilities & services",no
 E1138,MOBILE HOSE SOLUTIONS PTY. LTD. T/AS,1,3110,mhsgroup.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",yes
 E1139,JMH STAINLESS PTY LTD,1,2792,mhstainless.com.au,0,1,0,0,2,,no
@@ -2053,7 +2053,7 @@ E2051,TRUCKZONE PTY LTD,1,2282,truckzone.com.au,1,0,0,0,2,Transport & logistics,
 E2052,Truflow Spray Booths Pty Ltd,1,972,truflowspraybooths.com.au,1,0,0,0,2,,no
 E2053,TRUIS PTY LTD,1,423,truis.com.au,0,1,0,0,0,,yes
 E2054,Toowoomba Truck Spares,1,892,ttspares.com.au,1,0,0,0,2,Transport & logistics,yes
-E2055,BURONGA TRUCK SALES & SERVICE P/L,1,2308,ttssh.com.au,0,1,0,0,2,Transport & logistics,no
+E2055,BURONGA TRUCK SALES & SERVICE P/L,1,2308,ttssh.com.au,0,1,0,0,2,Transport & logistics,yes
 E2056,Tatiara Truck & Trailers (Pty) Ltd.,1,163,tttbt.com.au,0,1,0,0,0,Transport & logistics,yes
 E2057,Tufwrap Australia Pty Ltd,1,1054,tufwrap.com.au,0,1,0,0,2,,no
 E2058,TURNER & TOWNSEND PTY LTD,1,2194,turntown.com,1,0,0,0,2,,no
