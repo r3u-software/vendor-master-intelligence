@@ -112,12 +112,12 @@ E0110,247 FUELS PTY LTD,1,1430,247fuels.com.au,0,1,0,0,2,,no
 E0111,26 NORTH ELECTRICAL PTY LTD,1,3368,26n.com.au,0,1,0,0,2,Electrical & power,no
 E0112,AMPAC DEBT RECOVERY (VIC) PTY LTD,1,1711,4ampac.com.au,1,0,0,0,2,,yes
 E0113,TAMWORTH BROADCAST SERVICES,1,2681,889fmtamworth.com.au,1,0,0,0,2,Construction & civil,yes
-E0114,BATSEC PTY LTD T/AS A1 BATTERYPRO,1,1804,a1batterypro.com.au,0,1,0,0,2,Electrical & power,no
+E0114,BATSEC PTY LTD T/AS A1 BATTERYPRO,1,1804,a1batterypro.com.au,0,1,0,0,2,Electrical & power,yes
 E0115,A1 SHOPFITTERS PTY LTD,1,2560,a1shopfitters.com.au,1,0,0,0,2,,yes
 E0116,AAA EXHAUSTS AND FABRICATIONS,1,1566,aaaexhaust.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E0117,AAA TOWING SERVICE PTY LTD,1,3263,aaatruckrepairs.com.au,1,0,0,0,2,Transport & logistics,no
 E0118,I.C.W. AIR PTY LTD T/AS AAEM GROUP,1,3105,aaemgroup.au,1,0,0,0,2,,no
-E0119,Australian Access Hire Pty Ltd,1,1937,aah.com.au,0,1,0,0,2,"Property, facilities & services",no
+E0119,Australian Access Hire Pty Ltd,1,1937,aah.com.au,0,1,0,0,2,"Property, facilities & services",yes
 E0120,COMPLIANCE INTEGRITY SERVICES PTY LT,1,3393,aainspections.com.au,1,0,0,0,2,,no
 E0121,ADAPT-A-LIFT GROUP PTY LTD,1,1664,aalhyster.com.au,0,1,0,0,2,,no
 E0122,A B AUTO ELECTRICS PTY LTD,1,231,abautoelectrics.com.au,1,0,0,0,0,Electrical & power,no
@@ -127,8 +127,8 @@ E0125,ABLE DOOR SERVICES (NSW) PTY LTD,1,393,abledoors.com.au,1,0,0,0,0,,yes
 E0126,ABLE SCALE CO P/L,1,1420,ablescale.com.au,1,0,0,0,2,,yes
 E0127,ABMARC PTY LTD,1,1686,abmarc.co.au,1,0,0,0,2,,yes
 E0128,ABSOLUTE ENTERPRISES,1,2769,absoluteenterprises.com.au,1,0,0,0,2,,yes
-E0129,Absorb Environmental Solutions,1,1088,absorbenviro.com.au,1,0,0,0,2,,no
-E0130,Abstract Industries Pty Ltd,1,1223,abstractindustries.com.au,1,0,0,0,2,,no
+E0129,Absorb Environmental Solutions,1,1088,absorbenviro.com.au,1,0,0,0,2,,yes
+E0130,Abstract Industries Pty Ltd,1,1223,abstractindustries.com.au,1,0,0,0,2,,yes
 E0131,TURBO SYSTEMS AUSTRALIA,1,2613,accelleron-industries.com,0,1,0,0,2,,no
 E0132,ACCESS EQUIPMENT GROUP PTY LTD,1,2904,accessgroup.net.au,0,1,0,0,2,,no
 E0133,MONK LEGAL PTY LTD T/A J T M FABRIC,1,3279,accoladescreens.com.au,0,1,0,0,2,Engineering & fabrication,no
@@ -136,7 +136,7 @@ E0134,CONTRACTOR ACCREDITATION LIMITED,1,1348,accreditation.com.au,0,1,0,0,2,Con
 E0135,ACCUMAX GLOBAL PTY LTD,1,1755,accumax.com.au,1,0,0,0,2,,yes
 E0136,ADEPT ENGINEERING PTY LTD T/AS ACE E,1,2939,ace-me.com,1,0,0,0,2,Engineering & fabrication,no
 E0137,ACECOM NT PTY LTD,1,3216,acecomnt.com.au,1,0,0,0,2,,yes
-E0138,Aceit Transport Solutions Pty Ltd,1,912,aceitcouriers.com.au,0,1,0,0,2,Transport & logistics,no
+E0138,Aceit Transport Solutions Pty Ltd,1,912,aceitcouriers.com.au,0,1,0,0,2,Transport & logistics,yes
 E0139,ACOUSTICS CONSULTANTS AUSTRALIA,1,2427,acousticsconsultants.com.au,0,1,0,0,2,,no
 E0140,ACRAN Sound Control Pty Ltd,1,2836,acransoundcontrol.com.au,1,0,0,0,2,,no
 E0141,Actel Pty Ltd,1,1971,actelgroup.com.au,0,1,0,0,2,,no
@@ -158,7 +158,7 @@ E0156,Adtrans Truck Centre,1,478,adtranstrucks.com.au,1,0,0,0,0,Transport & logi
 E0157,ADT SECURITY GROUP PTY LTD,1,3418,adtsecurity.com.au,0,1,0,0,2,"Property, facilities & services",yes
 E0158,ACR Complete Hire Pty Ltd t/a Advanc,1,2511,advancedcranes.com.au,1,0,0,0,2,"Property, facilities & services",yes
 E0159,ADVANCED WIRING AUSTRALIA PTY LTD,1,1783,advancedwiring.com.au,1,0,0,0,2,,no
-E0160,Advantech Australia Pty Ltd,1,889,advantech.com,1,0,0,0,2,,no
+E0160,Advantech Australia Pty Ltd,1,889,advantech.com,1,0,0,0,2,,yes
 E0161,ADVITECH PTY LIMITED,1,1980,advitech.com.au,0,1,0,0,2,,no
 E0162,ADVANCED SHEET METAL & MARINE PTY LT,1,811,advsheetmetal.com.au,0,1,0,0,2,Engineering & fabrication,no
 E0163,AECAA PTY LTD,1,805,ae4a.com.au,1,0,0,0,2,,yes
@@ -183,7 +183,7 @@ E0181,AIR ENERGY PTY LTD,1,2106,airenergy.com.au,1,0,0,0,2,Electrical & power,ye
 E0182,AIRFIRST PTY LTD,1,2175,airfirst.com.au,1,0,0,0,2,,no
 E0183,Air & Gas Industries,1,1103,airgas.com.au,0,1,0,0,2,,no
 E0184,AHPC PTY LTD,1,1397,airhyd.com.au,1,0,0,0,2,,no
-E0185,Air Liquide Australia Ltd,1,1068,airliqiuid.com,1,0,0,0,2,,no
+E0185,Air Liquide Australia Ltd,1,1068,airliqiuid.com,1,0,0,0,2,,yes
 E0186,AIR POWERED SERVICES PTY LTD,1,1257,airpoweredservices.com.au,1,0,0,0,2,Electrical & power,yes
 E0187,AIRSKILL PTY LTD,1,2435,airskill.com.au,0,1,0,0,2,,no
 E0188,Emerald Air Starters & Equipment,1,1040,airstart.com.au,1,0,0,0,2,,no
@@ -208,7 +208,7 @@ E0206,ALL METAL SOLUTIONS PTY LTD,1,524,allmetal.com.au,1,0,0,0,0,Engineering & 
 E0207,Allstate Pest Control Pty Ltd,1,1702,allstatepest.com.au,1,0,0,0,2,"Property, facilities & services",yes
 E0208,RDMP Investments Pty Ltd,1,2287,allstoragesystems.com.au,1,0,0,0,2,,no
 E0209,ALLTORQ TOOLS,1,2655,alltorqtools.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
-E0210,Alltraders Pty Ltd,1,900,alltraders.com,1,0,0,0,2,,no
+E0210,Alltraders Pty Ltd,1,900,alltraders.com,1,0,0,0,2,,yes
 E0211,ALL FABRICATIONS PTY LTD,1,2222,alltrays.com.au,1,0,0,0,2,Engineering & fabrication,no
 E0212,Truck Towing Pty Ltd,1,1097,alltrucktowing.com.au,1,0,0,0,2,Transport & logistics,no
 E0213,BPP ELECTRICS PTY LTD T/A ALPHA ELEC,1,2669,alphaelectrics.com.au,1,0,0,0,2,Electrical & power,yes
@@ -217,7 +217,7 @@ E0215,ASTEG ENGINEERING SUPPLIES - MELBOUR,1,753,alphalink.com.au,0,1,0,0,2,Engi
 E0216,Alpha Printing Co Pty Ltd,1,694,alphaprinting.com.au,1,0,0,0,2,,no
 E0217,ALTERNATE POWER,1,1454,alternatepower.net.au,0,1,0,0,2,Electrical & power,no
 E0218,AMA Group Solutions Pty Ltd,1,1950,amagroupsolutions.com.au,1,0,0,0,2,,yes
-E0219,Amare Safety Pty Ltd,1,1350,amare.com.au,1,0,0,0,2,,no
+E0219,Amare Safety Pty Ltd,1,1350,amare.com.au,1,0,0,0,2,,yes
 E0220,AMCAP / SKIPPER TRANSPORT PARTS,1,1696,amcap.com.au,1,0,0,0,2,Transport & logistics,yes
 E0221,AMC COMMERCIAL CLEANING (WA) PTY LTD,1,2945,amcclean.com.au,0,1,0,0,2,"Property, facilities & services",yes
 E0222,AMCOSH PTY LTD,1,1612,amcosh.com.au,1,0,0,0,2,,yes
@@ -230,7 +230,7 @@ E0228,AMRON INDUSTRIES PTY LTD,1,2023,amronind.com.au,0,1,0,0,2,,no
 E0229,AM STRUCTURAL ENGINEERING SERVICES P,1,3217,amses.com.au,1,0,0,0,2,Engineering & fabrication,no
 E0230,ANCHOR SAFE SYSTEMS PTY LTD,1,3111,anchorsafe.com.au,1,0,0,0,2,,yes
 E0231,Trade Media Group Pty Ltd,1,871,ancr.com.au,0,1,0,0,2,,no
-E0232,Australian Network on Disability,1,1230,and.org.au,1,0,0,0,2,,no
+E0232,Australian Network on Disability,1,1230,and.org.au,1,0,0,0,2,,yes
 E0233,ANGLO ITALIAN HOLDINGS TRADING AS AN,1,3040,angloitalian.com.au,0,1,0,0,2,,no
 E0234,Anitech P/L,1,2058,anitechgroup.com,0,1,0,0,2,,no
 E0235,AUSTRALIAN OPERATOR TRAINING PTY LTD,1,2696,aot.net.au,1,0,0,0,2,,yes
@@ -249,7 +249,7 @@ E0247,AUSTRALIAN RAIL TECHNOLOGY,1,2972,ar-tech.com.au,1,0,0,0,2,,yes
 E0248,ARA ELECTRICAL ENGINEERING SERVICES,1,1451,araelect.com.au,0,1,0,0,2,Electrical & power,yes
 E0249,ARA FIRE PROTECTION SERVICES PTY LTD,1,2989,arafire.com.au,1,0,0,0,2,"Government, health & community",yes
 E0250,ARB Corporation Ltd,1,1096,arb.com.au,0,1,0,0,2,,no
-E0251,Archive Management Company QLD Pty L,1,894,archivemanagement.com.au,1,0,0,0,2,,no
+E0251,Archive Management Company QLD Pty L,1,894,archivemanagement.com.au,1,0,0,0,2,,yes
 E0252,ARCO QLD PTY LTD,1,2902,arcoaustralia.com.au,0,1,0,0,2,,no
 E0253,ARGONAUT ENGINEERING & CONSTRUCTION,1,1724,argonautengineering.com.au,1,0,0,0,2,Construction & civil,no
 E0254,AUSTRALIAN RECRUITING PTY LTD,1,2917,argworkforce.com,0,1,0,0,2,,no
@@ -310,11 +310,11 @@ E0308,AV INDUSTRY SERVICES PTY LTD,1,1829,avindustries.net.au,1,0,0,0,2,,no
 E0309,AVIS AUSTRALIA,1,54,avis.com.au,1,0,0,0,0,,yes
 E0310,ASW DIESEL PTY LTD T/A AW DIESEL RE,1,1782,awdiesel.com.au,1,0,0,0,2,"Parts, hydraulics & supplies",no
 E0311,AUSTRALIAN GOVERNMENT DEPT OF THE EN,1,1920,awe.gov.au,0,1,0,0,2,"Government, health & community",no
-E0312,BACKSAFE GLOBAL PTY LTD,1,2268,backsafeaustralia.com.au,1,0,0,0,2,,no
+E0312,BACKSAFE GLOBAL PTY LTD,1,2268,backsafeaustralia.com.au,1,0,0,0,2,,yes
 E0313,BARRY ALLEN ELECTRICAL SERVICES PTY,1,1580,baesbunbury.com.au,1,0,0,0,2,Electrical & power,yes
 E0314,Baker Technical Services Pty Ltd,1,1987,bakertec.com.au,0,1,0,0,2,,no
 E0315,Baker & Farrow Pty Ltd,1,651,bakfar.com.au,0,1,0,0,2,,no
-E0316,BALDWIN INDUSTRIAL SYSTEMS PTY LTD,1,2757,baldwin.com.au,1,0,0,0,2,,no
+E0316,BALDWIN INDUSTRIAL SYSTEMS PTY LTD,1,2757,baldwin.com.au,1,0,0,0,2,,yes
 E0317,J & B WADE JACK SALES AND SERVICES,1,1519,ballarattelco.net.au,0,1,0,0,2,,no
 E0318,Blyth Asset Management Pty Ltd,1,2334,bamanagement.com.au,0,1,0,0,2,,no
 E0319,MALUKA ACCOMMODATION PTY LTD,1,2746,bananaaccommodation.com,1,0,0,0,2,,no
@@ -323,7 +323,7 @@ E0321,BARRETT WORX PTY LTD,1,2029,barrettworx.com.au,1,0,0,0,2,,no
 E0322,Barrier Group,1,1186,barriergroup.com.au,1,0,0,0,2,,no
 E0323,THE 4WD CENTRE PTY LTD T/A BARRY MAN,1,1706,barrymaney.com.au,0,1,0,0,2,,no
 E0324,Bartec Pty Ltd,1,2011,bartec.com.au,0,1,0,0,2,,no
-E0325,BARTEL KAMPERS PTY LTD,1,2206,barteltrailers.com.au,1,0,0,0,2,,no
+E0325,BARTEL KAMPERS PTY LTD,1,2206,barteltrailers.com.au,1,0,0,0,2,,yes
 E0326,SUNFUN ENTERPRISES PTY LTD T/A BATEL,1,2610,batleyelectrics.com.au,1,0,0,0,2,,no
 E0327,SPECIALIST WHOLESALERS PTY LTD,1,1886,baxtersmtq.com.au,1,0,0,0,2,,no
 E0328,BCI MEDIA GROUP,1,2349,bciaustralia.com,0,1,0,0,2,,no
@@ -410,7 +410,7 @@ E0408,CAP22 CONTRACTORS PTY LTD,1,2797,cap22services.com.au,1,0,0,0,2,Constructi
 E0409,CAPEM PTY LIMITED T/A NORTH EAST ISU,1,3387,capem.com.au,1,0,0,0,2,,no
 E0410,CAPITAL BOILER AND BURNER SERVICES P,1,2262,capitalboiler.com.au,1,0,0,0,2,,no
 E0411,CAPITAL CRANES & HOISTS (AUST) PTY L,1,2977,capitalcranes.com.au,0,1,0,0,2,Construction & civil,no
-E0412,Alice Lawrence Pty Ltd ATF Didier fa,1,2045,capitaldoorworks.com.au,1,0,0,0,2,,no
+E0412,Alice Lawrence Pty Ltd ATF Didier fa,1,2045,capitaldoorworks.com.au,1,0,0,0,2,,yes
 E0413,CAPITAL LOGISTICS (VIC) PTY LTD,1,2949,capitallogistics.com.au,1,0,0,0,2,Transport & logistics,no
 E0414,Caps Australia Pty Ltd,1,220,caps.com.au,1,0,0,0,0,,yes
 E0415,CAPACITOR TECHNOLOGIES PTY LTD,1,570,captech.com.au,1,0,0,0,0,,yes
@@ -1092,7 +1092,7 @@ E1090,A.R.M. MARKETING PTY LTD AS TRUSTEE,1,2387,marshadvertising.com.au,0,1,0,0
 E1091,MARSHALL ENGINEERING PTY LTD,1,3093,marshall-eng.com.au,1,0,0,0,2,Engineering & fabrication,yes
 E1092,MARSHALL SECURITY SERVICE,1,3049,marshallsecurity.com.au,1,0,0,0,2,"Property, facilities & services",no
 E1093,Martins Stock Haulage Pty Ltd,1,1900,martinshaulage.com.au,1,0,0,0,2,Transport & logistics,yes
-E1094,B.K SALES AUSTRALIA P/L,1,1890,martoraustralia.com.au,1,0,0,0,2,,no
+E1094,B.K SALES AUSTRALIA P/L,1,1890,martoraustralia.com.au,1,0,0,0,2,,yes
 E1095,MARVIG EQUIPMENT CARE PTY LTD,1,3211,marvigequipmentcare.com,0,1,0,0,2,,no
 E1096,MASON MERCER HOLDINGS PTY LTD,1,1745,masonmercer.com.au,1,0,0,0,2,,no
 E1097,MYNESIGHT PTY LTD,1,1856,mastermyne.com.au,1,0,0,0,2,,no
@@ -1942,7 +1942,7 @@ E1940,Swan Fabricators (WA) Pty Ltd,1,1005,swanfab.com.au,1,0,0,0,2,Engineering 
 E1941,SOUTH WEST CLEANING,1,1821,swclean.com.au,0,1,0,0,2,"Property, facilities & services",no
 E1942,STATEWIDE SALES & SERVICE PTY LTD,1,1562,swdoors.com.au,1,0,0,0,2,,no
 E1943,TAMWORTH TAXI TRUCK,1,1826,sweenstaxitruck.com,0,1,0,0,2,Transport & logistics,no
-E1944,Australian Sweeper Company,1,716,sweeper.com.au,1,0,0,0,2,,no
+E1944,Australian Sweeper Company,1,716,sweeper.com.au,1,0,0,0,2,,yes
 E1945,South West Freight,1,1048,swfreight.com.au,1,0,0,0,2,Transport & logistics,yes
 E1946,YOUR BUSINESS PARTNERS PTY LTD,1,2278,swiftmetalfab.com.au,1,0,0,0,2,,no
 E1947,MORANBAH SERVICES PTY LTD,1,2818,swiftyclean.com.au,0,1,0,0,2,,no
@@ -2170,7 +2170,7 @@ E2168,WEST KIMBERLEY MOBILE MECHANICAL PTY,1,2771,wkmm.com.au,0,1,0,0,2,Engineer
 E2169,WOODWARD AUSTRALIA CONTROL SOLUTIONS,1,32,woodward.com,0,1,0,0,0,,yes
 E2170,WOOTTON & BYRNE PTY LTD,1,347,wootton-byrne.com,1,0,0,0,0,,no
 E2171,WORK180 PTY LTD,1,2121,work180.co,0,1,0,0,2,,no
-E2172,Abbott Engineering Aust Pty Ltd,1,2074,workbenchwarehouse.com.au,0,1,0,0,2,Engineering & fabrication,no
+E2172,Abbott Engineering Aust Pty Ltd,1,2074,workbenchwarehouse.com.au,0,1,0,0,2,Engineering & fabrication,yes
 E2173,OHTAS PTY LTD T/A WORKPLACE RISK SOL,1,2132,workplacerisksolutions.com.au,1,0,0,0,2,,no
 E2174,WORKPLACE SAFETY AUSTRALIA,1,756,worksafe.com.au,1,0,0,0,2,,no
 E2175,WORMALD AUSTRALIA PTY LTD,1,210,wormald.com.au,0,1,0,0,0,,yes
