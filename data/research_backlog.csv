@@ -1,201 +1,201 @@
 priority,entity_id,name,accounts,mailbox_domain,sector_guess,type_codes,source_rows,claimed_by,status
 1,E0311,AUSTRALIAN GOVERNMENT DEPT OF THE EN,1,awe.gov.au,"Government, health & community",2,1920,,open
-2,E1589,Bengalla Mining Company Pty Ltd,1,newhopegroup.com.au,Mining & resources,2,2051,,open
-3,E0354,Blenners Transport QLD P/L,1,blenners.com.au,Transport & logistics,2,2502,,open
-4,E1234,Bottomline Technologies (Aust) Pty L,1,,,0,251,,open
-5,E0389,Bus and Coach Industrial Association,1,busnsw.com.au,Transport & logistics,2,2481,,open
-6,E0397,CABLEWISE ELECTRICAL & COMMUNICATION,1,cablewise.com.au,Electrical & power,2,2658,,open
-7,E0411,CAPITAL CRANES & HOISTS (AUST) PTY L,1,capitalcranes.com.au,Construction & civil,2,2977,,open
-8,E0416,CARACAL ENGINEERING PTY LTD,1,caracal.com.au,Engineering & fabrication,2,3390,,open
-9,E0525,CASEY'S BATTERY CENTRES PTY LTD,1,ctibatteries.com.au,Electrical & power,2,1499,,open
-10,E0424,CAVA HYDRAULICS & ENGINEERING,1,cavahydraulics.com.au,Engineering & fabrication,2,2820,,open
-11,E0428,CBS BEARINGS & INDUSTRIAL PTY LTD,1,cbsbearings.com.au,"Parts, hydraulics & supplies",2,3250,,open
-12,E0430,CDA Eastland Trade Supplies Pty Ltd,1,cdaets.com.au,"Parts, hydraulics & supplies",2,1163,,open
-13,E0435,CEEJAY PRECISION ENGINEERING,1,ceejayengineering.com.au,Engineering & fabrication,2,2304,,open
-14,E1257,CHARMANS SPRAY & POWDER EQUIPMENT,1,,,0,61,,open
-15,E0449,CHEMETALL (AUSTRALASIA) PTY LTD,1,chemetall.com,Engineering & fabrication,2,751,,open
-16,E1260,CITY WEST WATER,1,,,0,174,,open
-17,E0461,CLAYTON'S TOWING SERVICE PTY LTD,1,claytonstowing.com.au,Transport & logistics,2,1346,,open
-18,E0474,COLLINS TRANSPORT GROUP PTY LTD,1,collinsadelaide.com,Transport & logistics,2,1542,,open
-19,E0481,COMPLEX POWER SERVICES PTY LTD,1,complexpower.com.au,Electrical & power,2,2687,,open
-20,E0134,CONTRACTOR ACCREDITATION LIMITED,1,accreditation.com.au,Construction & civil,2,1348,,open
-21,E0505,COTTER BUILDERS PTY LTD,1,cotterbuilders.com,Construction & civil,2,3036,,open
-22,E0514,CRANE WORLDWIDE LOGISTICS (AUSTRALIA,1,craneww.com,Transport & logistics,2,2277,,open
-23,E1275,CUMMINS SOUTH PACIFIC PTY LTD,1,,,0,691,,open
-24,E1276,CURTIN ENGINE RECONDITIONING PTY LTD,1,,,0,329,,open
-25,E0532,CUTTING EDGES EQUIPMENT PARTS,1,cuttingedges.com,"Parts, hydraulics & supplies",2,807,,open
-26,E0459,Clarence Valley Council,1,clarence.nsw.gov.au,"Government, health & community",2,1125,,open
-27,E1949,Cleantex Pty Ltd,1,swsgroup.com.au,"Property, facilities & services",2,2382,,open
-28,E0473,Coldy's Electrical,1,coldyselectrical.com.au,Electrical & power,2,1581,,open
-29,E0509,Complete Pneumatic Solutions Hire Pt,1,cpscompressors.com.au,"Property, facilities & services",2,1312,,open
-30,E1772,Covs Parts Pty Ltd T/A Covs,1,repco.com.au,"Parts, hydraulics & supplies",2,846,,open
-31,E0510,Crane Aid Pty Ltd,1,craneaid.com.au,Construction & civil,2,635,,open
-32,E0541,D & M ELECTRICAL PTY LTD,1,dandmelectricalc.om.au,Electrical & power,2,1376,,open
-33,E1277,D E MAINTENANCE PTY LTD,1,,,0,247,,open
-34,E0557,D&D Radiator Service Centre Pty Ltd,1,ddradiators.com.au,"Parts, hydraulics & supplies",2,619,,open
-35,E0535,DAIMLER TRUCKS SOMERTON,1,daimler.com,Transport & logistics,2,1677,,open
-36,E1278,DAL - TRANS PTY LIMITED,1,,,0,181,,open
-37,E0555,DCL SURFACE ENGINEERING,1,dcleng.com.au,Engineering & fabrication,2,1495,,open
-38,E0565,DENCO DIESEL (WAGGA) PTY LTD,1,dencodiesel.com,"Parts, hydraulics & supplies",2,1468,,open
-39,E1956,DOWANE PTY LTD T/A TAKLE ELECTRICAL,1,takleelectrical.com.au,Electrical & power,2,2510,,open
-40,E1298,DUNN'S RECOVERY SERVICE PTY LTD,1,,,0,101,,open
-41,E0572,Detroit Power Products P/L,1,detroitpower.net,Electrical & power,2,2341,,open
-42,E0582,Dicon Engineering Services Pty Ltd,1,diconengineering.com.au,Engineering & fabrication,2,1201,,open
-43,E0571,Diesel Engine Services & Spares,1,dess.com.au,"Parts, hydraulics & supplies",2,2052,,open
-44,E1294,Dmi packaging Pty Ltd,1,,,0,246,,open
-45,E0599,Doolans Heavy Haulage,1,doolanshh.com.au,Transport & logistics,2,955,,open
-46,E0618,EASTCOAST CRANES PTY LTD,1,eastcoastcranes.com.au,Construction & civil,2,1714,,open
-47,E0627,ECP ENGINEERING,1,ecpengineering.com.au,Engineering & fabrication,2,767,,open
-48,E1731,ELECTRICAL DATA & FIBER OPTIC SYSTEM,1,purviewservices.com,Electrical & power,2,3030,,open
-49,E0686,ELECTRICAL TESTING & COMPLIANCE SERV,1,etcs.com.au,Electrical & power,2,2823,,open
-50,E0679,ENERGY RESOURCES OF AUSTRALIA LTD,1,era.riotinto.com,Mining & resources,2,2067,,open
-51,E0659,ENERGYS AUSTRALIA PTY LTD,1,energys.com.au,Electrical & power,2,2507,,open
-52,E0615,ENGINEERING LAB NSW PTY LTD,1,e-lab.com.au,Engineering & fabrication,2,2976,,open
-53,E1743,ENIRGI POWER,1,ramcar.com.au,Electrical & power,2,1758,,open
-54,E2050,ESPERANCE TRUCK PRO PTY LTD,1,truckpro.com.au,Transport & logistics,2,2191,,open
-55,E0683,ESSENTIAL POWER SYSTEMS PTY LTD,1,essentialpowersystems.com.au,Electrical & power,2,1436,,open
-56,E0693,EVOLVED ENGINEERING BRISBANE PTY LTD,1,evolvedengineering.com.au,Engineering & fabrication,2,2845,,open
-57,E0691,Everwilling Cranes Pty Ltd,1,everwillling.com.au,Construction & civil,2,994,,open
-58,E0695,Exhaust Control Industries Pty Ltd,1,exhaustcontrol.com.au,"Parts, hydraulics & supplies",2,1203,,open
-59,E1311,FANTECH PTY LTD,1,,,0,527,,open
-60,E0708,FAST ENERGY PTY LTD,1,fastenergy.com.au,Electrical & power,2,3017,,open
-61,E0109,FIRST CHOICE CLEANING SERVICES,1,1stchoicecleaning.com.au,"Property, facilities & services",2,1472,,open
-62,E0726,FIRST PORT LOGISTICS PTY LTD,1,firstportlogistics.com.au,Transport & logistics,2,2542,,open
-63,E1314,FUTURE THERMAL PTY LTD,1,,,0,264,,open
-64,E0712,Fedex Express Australia P/L trading,1,fedex.com,Transport & logistics,2,2343,,open
-65,E0718,Fire8 Pty Ltd,1,fire8.com.au,"Government, health & community",2,1773,,open
-66,E0739,Force Hydraulics & Pneumatics,1,forcehp.com.au,"Parts, hydraulics & supplies",2,1174,,open
-67,E0815,GARY SCHMIDT ELECTRICAL,1,gselectrical.com.au,Electrical & power,2,2817,,open
-68,E1320,GILBARCO AUSTRALIA LIMITED,1,,,0,362,,open
-69,E0792,GLYDE METAL INDUSTRIES PTY LTD,1,glydemetal.com.au,Engineering & fabrication,2,3156,,open
-70,E0797,GOLDACRES TRADING PTY LTD,1,goldacres.com.au,Mining & resources,2,3410,,open
-71,E0818,GRAHAM THOMSON MOTORS,1,gtm.com.au,"Parts, hydraulics & supplies",2,1816,,open
-72,E0793,GREAT NORTHERN GENERATION PTY LTD,1,gngpower.com.au,Electrical & power,2,2885,,open
-73,E1892,GROOTE EYLANDT MINING COMPANY PTY LT,1,south32.net,Mining & resources,2,1872,,open
-74,E0814,GS & BD ELECTRICS PTY LTD,1,gsbd.com.au,Electrical & power,2,1282,,open
-75,E0817,Gippsland Truck Centre Pty Ltd,1,gtctruck.com.au,Transport & logistics,2,773,,open
-76,E0807,Grafton Hydraulics Pty Ltd,1,graftonhyd.com.au,"Parts, hydraulics & supplies",2,673,,open
-77,E0861,H.I.S HOSE,1,hishose.com.au,"Parts, hydraulics & supplies",2,2192,,open
-78,E0845,HEAL FIRST AID PTY LTD,1,healfirstaid.com.au,"Government, health & community",2,3415,,open
-79,E0074,HEAVY HAULAGE TOWING,2,,Transport & logistics,2,1531 1926,,open
-80,E0832,HOSETEK MACKAY PTY LTD / TS HARDY S,1,hardyspicer.com.au,"Parts, hydraulics & supplies",2,1834,,open
-81,E0862,HUNTER INDUSTRIAL SUPPLIES,1,hispackaging.com.au,"Parts, hydraulics & supplies",2,3259,,open
-82,E0883,HYDEN ENGINEERING,1,hydeneng.com.au,Engineering & fabrication,2,1770,,open
-83,E0885,HYDRAULINK AUSTRALIA PTY LTD,1,hydraulink.com.au,"Parts, hydraulics & supplies",2,2965,,open
-84,E0828,Hannafords Cleaning Trade Supply CO,1,hannafords.net.au,"Property, facilities & services",2,2213,,open
-85,E0830,Harder Transport (SA) Pty Ltd,1,hardertransport.com.au,Transport & logistics,2,2072,,open
-86,E0858,Hillroy Farms Pty Ltd,1,hillroy.com.au,Agriculture & rural,2,2783,,open
-87,E0871,Hosepower Pty Ltd,1,hosepower.com.au,Electrical & power,2,1228,,open
-88,E0928,IRIS ENGINEERING PTY LTD,1,irisengineer.org,Engineering & fabrication,2,2888,,open
-89,E0933,ITC Plumbing Solutions Pty Ltd,1,itc-plumbing.com,"Property, facilities & services",2,1639,,open
-90,E0936,J A MARTIN ELECTRICAL PTY LTD,1,jamartin.com.au,Electrical & power,2,1303,,open
-91,E0947,JET ENGINEERING AUSTRALIA PTY LTD,1,jetgroup.au,Engineering & fabrication,2,2947,,open
-92,E1123,JM Kelly Constructions P/L,1,melcostorage.com.au,Construction & civil,2,2085,,open
-93,E0957,JOHN CRANE AUSTRALIA PTY LTD,1,johncrane.com.au,Construction & civil,2,1356,,open
-94,E0970,JTS TRANSPORT AUSTRALIA PTY LTD,1,jtstransport.com.au,Transport & logistics,2,3009,,open
-95,E0969,Johnsons Towing & Mechanical Pty Ltd,1,jtmc.com.au,Transport & logistics,2,1226,,open
-96,E0984,K D POWER PTY LTD,1,kdpowercontrol.com,Electrical & power,2,2991,,open
-97,E0985,K E Brown Electrical Switchboards,1,keb.com.au,Electrical & power,2,1640,,open
-98,E1008,KOMCAT ELECTRO PTY LTD,1,komcat.com,Electrical & power,2,2936,,open
-99,E0436,Ken McGrath Electrical,1,ceinternet.com.au,Electrical & power,2,668,,open
-100,E0993,Kestrel Contracting Pty Ltd,1,kestrelcontracting.com.au,Construction & civil,2,607,,open
-101,E1019,Kynaston Engineering,1,kynastonengineering.com.au,Engineering & fabrication,2,1485,,open
-102,E1023,LAKEWOOD ELECTRICAL SERVICES PTY LTD,1,lakewoodelectrical.com.au,Electrical & power,2,1887,,open
-103,E1027,LATERAL LOGISTICS PTY LTD,1,laterallogistics.com.au,Transport & logistics,2,1116,,open
-104,E1379,LINDE MATERIALS HANDLING PTY LTD,1,,,0,238,,open
-105,E1045,LIVETOOLS PTY LIMITED,1,livetools.com.au,"Parts, hydraulics & supplies",2,3185,,open
-106,E1386,LUNA NAMEPLATE INDUSTRIES PTY LTD,1,,,0,10,,open
-107,E1375,Langdon Services Pty Ltd,1,,,0,366,,open
-108,E1083,M & H Plumbing & Refrigeration,1,mandhplum.net,"Property, facilities & services",2,1314,,open
-109,E1081,M.A.M.E ENGINEERING,1,mame.net.au,Engineering & fabrication,2,2138,,open
-110,E1071,MAERSK LOGISTICS & SERVICES AUSTRALI,1,maersk.com,Transport & logistics,2,2990,,open
-111,E1077,MAINFREIGHT DISTRIBUTION PTY LTD,1,mainfreight.com,Transport & logistics,2,3066,,open
-112,E1099,MATIC TRANSPORT PTY LTD,1,matictransport.com.au,Transport & logistics,2,2083,,open
-113,E1106,MCEVOY TRANSPORT,1,mcevoytransport.com.au,Transport & logistics,2,2329,,open
-114,E1110,MCLEOD STEEL FABRICATION,1,mcleodsteel.com.au,Engineering & fabrication,2,2239,,open
-115,E1164,MELBOURNE RIGGING AND LOGISTICS PTY,1,mrlogistics.au,Transport & logistics,2,3073,,open
-116,E1133,METRO PLUMBING GROUP PTY LTD,1,metroplumbinggroup.com.au,"Property, facilities & services",2,2802,,open
-117,E1143,MIL-TEK WASTE SOLUTIONS,1,miltek.com.au,"Property, facilities & services",2,1700,,open
-118,E1827,MINING INDUSTRIAL TRADE SUPPLIERS PT,1,safetymits.com,Mining & resources,2,2503,,open
-119,E1148,MNJ ENGINEERING PTY LTD,1,mnjeng.com.au,Engineering & fabrication,2,1801,,open
-120,E1102,MODERN BUILDING CONSULTANTS PTY LTD,1,mbc-group.com.au,Construction & civil,2,2867,,open
-121,E0133,MONK LEGAL PTY LTD T/A J T M FABRIC,1,accoladescreens.com.au,Engineering & fabrication,2,3279,,open
-122,E1996,MR GUTTER CLEANING,1,themrgroup.com.au,"Property, facilities & services",2,2551,,open
-123,E1172,MULTHANA PROPERTY SERVICES,1,multhana.com.au,"Property, facilities & services",2,1793,,open
-124,E1069,Mac - Fleet Pty Ltd TA Macs Engineer,1,macs.net.au,Engineering & fabrication,2,1751,,open
-125,E1178,Mackay & Whitsunday Locksmiths,1,mwlocks.com.au,"Property, facilities & services",2,574,,open
-126,E1390,Mail Post Haste (SA) Pty Ltd,1,,,0,535,,open
-127,E1116,Mechvac Engineering P/L,1,mechvac.com.au,Engineering & fabrication,2,2146,,open
-128,E1166,Mining Surplus Solutions Pty Ltd,1,mss-aus.com,Mining & resources,2,2652,,open
-129,E0788,NC COAL COMPANY PTY LIMITED,1,glencore.com.au,Mining & resources,2,3147,,open
-130,E1580,NEBULA CONTRACTORS PTY LTD,1,nebulaelectrical.com,Construction & civil,2,2822,,open
-131,E1603,NORTHERN CRANES P/L,1,northerncranes.com.au,Construction & civil,2,2241,,open
-132,E1613,NS AUTOMATION SERVICES PTY LTD,1,ns-automation.com.au,"Parts, hydraulics & supplies",2,2428,,open
-133,E1591,Newtek Cleaning Franchising Pty Ltd,1,newtekcleaning.com.au,"Property, facilities & services",2,2578,,open
-134,E1643,O'Reilly Truck Repairs Pty Ltd,1,oreillytrucks.com.au,Transport & logistics,2,1963,,open
-135,E1423,OEM DYNAMICS PTY LTD,1,,,0,371,,open
-136,E1621,OES Oil Engineering Services,1,oesoil.net.au,Engineering & fabrication,2,1149,,open
-137,E1634,ONSITE RENTAL GROUP OPERATIONS PTY L,1,onsite.com.au,"Property, facilities & services",2,3237,,open
-138,E1639,OPTEON PROPERTY GROUP PTY LTD,1,opteonsolutions.com,"Property, facilities & services",2,2788,,open
-139,E1641,OPTUM HEALTH SOLUTIONS (AUSTRALIA),1,optum.com,"Government, health & community",2,1763,,open
-140,E1637,Open Circuit Auto Electrical Pty Ltd,1,open-circuit.com.au,Electrical & power,2,2440,,open
-141,E1650,PACIFIC POWER SOLUTIONS PTY LTD ATF,1,pacificpowersolutions.com.au,Electrical & power,2,3261,,open
-142,E1664,PCT ENGINEERING PTY LTD,1,pctengineering.com.au,Engineering & fabrication,2,3041,,open
-143,E1682,PIRTEK FLUID SYSTEMS PTY LTD,1,pirtek.com,"Parts, hydraulics & supplies",2,2509,,open
-144,E1686,PLATINUM SUPPLY & AUTO ELECTRICAL PT,1,platinumsupply.com.au,Electrical & power,2,3235,,open
-145,E1696,POWER LEARNING PTY LTD,1,powerlearning.net.au,Electrical & power,2,2031,,open
-146,E1711,PRINT LOGISTICS (AUST) PTY. LTD,1,printlogistics.com.au,Transport & logistics,2,3085,,open
-147,E0633,PROACTIVE ELECTRICAL & COMMUNICATION,1,electrical-data.com,Electrical & power,2,1559,,open
-148,E1717,PROGATE AUTOMATION PTY LTD,1,progateautomation.com.au,"Parts, hydraulics & supplies",2,3239,,open
-149,E1450,PUMPTEC PTY LTD,1,,,0,239,,open
-150,E1730,PURE DIESEL SOLUTIONS PTY LTD,1,puredieselsolutions.com.au,"Parts, hydraulics & supplies",2,3248,,open
-151,E1659,Patti's Hire Service,1,pattishire.com.au,"Property, facilities & services",2,2500,,open
-152,E1690,Pilbara Motor Group,1,pmgwa.com.au,"Parts, hydraulics & supplies",2,862,,open
-153,E1681,Pilbara Tools and Fasteners Pty Ltd,1,pilbaratools.com.au,"Parts, hydraulics & supplies",2,1466,,open
-154,E1441,Poly Flex Group Pty Ltd,1,,,0,154,,open
-155,E1700,Preco Engineering Pty Ltd,1,preco.com.au,Engineering & fabrication,2,820,,open
-156,E1442,Premier Workplace Solutions,1,,,0,474,,open
-157,E1703,Premium Health Pty Ltd,1,premiumhealth.com.au,"Government, health & community",2,1144,,open
-158,E0646,Q Automotive Solutions PTY LTD T/A E,1,emeraldford.com.au,"Parts, hydraulics & supplies",2,2627,,open
-159,E1454,Quality Acoustics Pty Ltd,1,,,0,420,,open
-160,E1792,R&J Batteries Pty Ltd,1,rjbatt.com.au,Electrical & power,2,1187,,open
-161,E1460,RADCOFLEX AUSTRALIA PTY LTD,1,,,0,140,,open
-162,E1463,RAMFORD PTY LTD,1,,,0,339,,open
-163,E1745,RANGE MOTORS PTY LTD,1,rangeford.com.au,"Parts, hydraulics & supplies",2,3069,,open
-164,E1752,RBH REAL ESTATE PTY LTD,1,rbhrealestate.com.au,"Property, facilities & services",2,1791,,open
-165,E1468,REFLEX PTY LTD,1,,,0,476,,open
-166,E2043,RENEWABLE ENERGY ASIA PACIFIC PTY LT,1,tropicalenergysolutions.com.au,Electrical & power,2,3424,,open
-167,E1780,RGR Road Haulage PTY LTD,1,rgrroadhaulage.com.au,Transport & logistics,2,1487,,open
-168,E1783,RIC ELECTRICS PTY LIMITED,1,ric.com.au,Electrical & power,2,2065,,open
-169,E1479,ROB BLACK (AUST) PTY LTD,1,,,0,368,,open
-170,E1803,ROCK AND WIRE SECURITY PTY LTD,1,rockandwire.com.au,"Property, facilities & services",2,2412,,open
-171,E1481,ROCKET INDUSTRIES PTY LTD,1,,,0,436,,open
-172,E1778,ROTORUA FOREST HAULAGE LIMITED,1,rfh.co.nz,Transport & logistics,2,1459,,open
-173,E1761,Redline Electrical Pty Ltd,1,redlineelec.com.au,Electrical & power,2,2163,,open
-174,E1762,Reflex Automotive Engineering P/L,1,reflexeng.com.au,Engineering & fabrication,2,702,,open
-175,E1782,Robert Holmes Transport Pty Ltd,1,rhtrans.com.au,Transport & logistics,2,1009,,open
-176,E1489,SAM'S RIVERLAND REPAIRS,1,,,0,411,,open
-177,E1496,SEPHCO INDUSTRIES PTY LTD,1,,,0,194,,open
-178,E1862,SHEPELEC CONTRACTING SERVICES PTY LT,1,shepelec.net.au,Construction & civil,2,2915,,open
-179,E1842,SHIPPING CONTAINER RENTALS PTY LTD,1,scraustralia.com,"Property, facilities & services",2,2897,,open
-180,E0619,SHIRE OF EAST PILBARA,1,eastpilbara.wa.gov.au,"Government, health & community",2,1753,,open
-181,E1941,SOUTH WEST CLEANING,1,swclean.com.au,"Property, facilities & services",2,1821,,open
-182,E1503,SPARK SOUND SYSTEMS,1,,,0,266,,open
-183,E1898,SPENCER MARINE ENGINEERING PTY LTD,1,spencermarine.com.au,Engineering & fabrication,2,2603,,open
-184,E1900,SPILL STATION AUSTRALIA PTY LTD,1,spillstation.com.au,Agriculture & rural,2,772,,open
-185,E1917,ST JOHN AMBULANCE AUSTRALIA QUEENSLA,1,stjohnqld.com.au,"Government, health & community",2,2315,,open
-186,E1912,STATEWIDE LOCKSMITHS PTY LTD,1,statewidelocksmiths.com.au,"Property, facilities & services",2,3231,,open
-187,E1919,STM TRUCKS & MACHINERY PTY LTD,1,stm.com.au,Transport & logistics,2,2892,,open
-188,E1508,STOWE AUSTRALIA PTY LTD,1,,,0,498,,open
-189,E1511,STUG AUSTRALIA PTY LTD,1,,,0,489,,open
-190,E1928,SUNSET RIDGE FREIGHT,1,sunsetridgefreight.com.au,Transport & logistics,2,2147,,open
-191,E1931,SUPER EXPRESS PTY LTD,1,superexpress.au,Transport & logistics,2,2623,,open
-192,E1938,SUTTONS MOTORS ARNCLIFFE PTY LTD,1,suttonsarncliffe.com.au,"Parts, hydraulics & supplies",2,2657,,open
-193,E1902,SYDNEY CLEANING EQUIPMENT PTY LTD T/,1,spitwaternsw.com.au,"Property, facilities & services",2,1369,,open
-194,E1951,SYKES TRANSPORT WA,1,sykestransport.com.au,Transport & logistics,2,1375,,open
-195,E1953,SYNERGY POWER SYSTEMS PTY LTD,1,synergypowersystems.com.au,Electrical & power,2,2712,,open
-196,E0501,Servaco Pty Ltd T/A Corporate Cleani,1,corpclean.com.au,"Property, facilities & services",2,2225,,open
-197,E0266,Shire of Ashburton,1,ashburton.wa.gov.au,"Government, health & community",2,1337,,open
-198,E1885,Simon Marston Window Cleaning,1,smwindowcleaning.com.au,"Property, facilities & services",2,2217,,open
-199,E1500,South East Water limited,1,,,0,388,,open
-200,E1910,Statewide Cleaning Cloths Pty Ltd,1,statewideaustralia.com,"Property, facilities & services",2,1182,,open
+2,E0461,CLAYTON'S TOWING SERVICE PTY LTD,1,claytonstowing.com.au,Transport & logistics,2,1346,,open
+3,E0474,COLLINS TRANSPORT GROUP PTY LTD,1,collinsadelaide.com,Transport & logistics,2,1542,,open
+4,E0481,COMPLEX POWER SERVICES PTY LTD,1,complexpower.com.au,Electrical & power,2,2687,,open
+5,E0134,CONTRACTOR ACCREDITATION LIMITED,1,accreditation.com.au,Construction & civil,2,1348,,open
+6,E0505,COTTER BUILDERS PTY LTD,1,cotterbuilders.com,Construction & civil,2,3036,,open
+7,E0514,CRANE WORLDWIDE LOGISTICS (AUSTRALIA,1,craneww.com,Transport & logistics,2,2277,,open
+8,E1275,CUMMINS SOUTH PACIFIC PTY LTD,1,,,0,691,,open
+9,E1276,CURTIN ENGINE RECONDITIONING PTY LTD,1,,,0,329,,open
+10,E0532,CUTTING EDGES EQUIPMENT PARTS,1,cuttingedges.com,"Parts, hydraulics & supplies",2,807,,open
+11,E0459,Clarence Valley Council,1,clarence.nsw.gov.au,"Government, health & community",2,1125,,open
+12,E1949,Cleantex Pty Ltd,1,swsgroup.com.au,"Property, facilities & services",2,2382,,open
+13,E0473,Coldy's Electrical,1,coldyselectrical.com.au,Electrical & power,2,1581,,open
+14,E0509,Complete Pneumatic Solutions Hire Pt,1,cpscompressors.com.au,"Property, facilities & services",2,1312,,open
+15,E1772,Covs Parts Pty Ltd T/A Covs,1,repco.com.au,"Parts, hydraulics & supplies",2,846,,open
+16,E0510,Crane Aid Pty Ltd,1,craneaid.com.au,Construction & civil,2,635,,open
+17,E0541,D & M ELECTRICAL PTY LTD,1,dandmelectricalc.om.au,Electrical & power,2,1376,,open
+18,E1277,D E MAINTENANCE PTY LTD,1,,,0,247,,open
+19,E0557,D&D Radiator Service Centre Pty Ltd,1,ddradiators.com.au,"Parts, hydraulics & supplies",2,619,,open
+20,E0535,DAIMLER TRUCKS SOMERTON,1,daimler.com,Transport & logistics,2,1677,,open
+21,E1278,DAL - TRANS PTY LIMITED,1,,,0,181,,open
+22,E0555,DCL SURFACE ENGINEERING,1,dcleng.com.au,Engineering & fabrication,2,1495,,open
+23,E0565,DENCO DIESEL (WAGGA) PTY LTD,1,dencodiesel.com,"Parts, hydraulics & supplies",2,1468,,open
+24,E1956,DOWANE PTY LTD T/A TAKLE ELECTRICAL,1,takleelectrical.com.au,Electrical & power,2,2510,,open
+25,E1298,DUNN'S RECOVERY SERVICE PTY LTD,1,,,0,101,,open
+26,E0572,Detroit Power Products P/L,1,detroitpower.net,Electrical & power,2,2341,,open
+27,E0582,Dicon Engineering Services Pty Ltd,1,diconengineering.com.au,Engineering & fabrication,2,1201,,open
+28,E0571,Diesel Engine Services & Spares,1,dess.com.au,"Parts, hydraulics & supplies",2,2052,,open
+29,E1294,Dmi packaging Pty Ltd,1,,,0,246,,open
+30,E0599,Doolans Heavy Haulage,1,doolanshh.com.au,Transport & logistics,2,955,,open
+31,E0618,EASTCOAST CRANES PTY LTD,1,eastcoastcranes.com.au,Construction & civil,2,1714,,open
+32,E0627,ECP ENGINEERING,1,ecpengineering.com.au,Engineering & fabrication,2,767,,open
+33,E1731,ELECTRICAL DATA & FIBER OPTIC SYSTEM,1,purviewservices.com,Electrical & power,2,3030,,open
+34,E0686,ELECTRICAL TESTING & COMPLIANCE SERV,1,etcs.com.au,Electrical & power,2,2823,,open
+35,E0679,ENERGY RESOURCES OF AUSTRALIA LTD,1,era.riotinto.com,Mining & resources,2,2067,,open
+36,E0659,ENERGYS AUSTRALIA PTY LTD,1,energys.com.au,Electrical & power,2,2507,,open
+37,E0615,ENGINEERING LAB NSW PTY LTD,1,e-lab.com.au,Engineering & fabrication,2,2976,,open
+38,E1743,ENIRGI POWER,1,ramcar.com.au,Electrical & power,2,1758,,open
+39,E2050,ESPERANCE TRUCK PRO PTY LTD,1,truckpro.com.au,Transport & logistics,2,2191,,open
+40,E0683,ESSENTIAL POWER SYSTEMS PTY LTD,1,essentialpowersystems.com.au,Electrical & power,2,1436,,open
+41,E0693,EVOLVED ENGINEERING BRISBANE PTY LTD,1,evolvedengineering.com.au,Engineering & fabrication,2,2845,,open
+42,E0691,Everwilling Cranes Pty Ltd,1,everwillling.com.au,Construction & civil,2,994,,open
+43,E0695,Exhaust Control Industries Pty Ltd,1,exhaustcontrol.com.au,"Parts, hydraulics & supplies",2,1203,,open
+44,E1311,FANTECH PTY LTD,1,,,0,527,,open
+45,E0708,FAST ENERGY PTY LTD,1,fastenergy.com.au,Electrical & power,2,3017,,open
+46,E0109,FIRST CHOICE CLEANING SERVICES,1,1stchoicecleaning.com.au,"Property, facilities & services",2,1472,,open
+47,E0726,FIRST PORT LOGISTICS PTY LTD,1,firstportlogistics.com.au,Transport & logistics,2,2542,,open
+48,E1314,FUTURE THERMAL PTY LTD,1,,,0,264,,open
+49,E0712,Fedex Express Australia P/L trading,1,fedex.com,Transport & logistics,2,2343,,open
+50,E0718,Fire8 Pty Ltd,1,fire8.com.au,"Government, health & community",2,1773,,open
+51,E0739,Force Hydraulics & Pneumatics,1,forcehp.com.au,"Parts, hydraulics & supplies",2,1174,,open
+52,E0815,GARY SCHMIDT ELECTRICAL,1,gselectrical.com.au,Electrical & power,2,2817,,open
+53,E1320,GILBARCO AUSTRALIA LIMITED,1,,,0,362,,open
+54,E0792,GLYDE METAL INDUSTRIES PTY LTD,1,glydemetal.com.au,Engineering & fabrication,2,3156,,open
+55,E0797,GOLDACRES TRADING PTY LTD,1,goldacres.com.au,Mining & resources,2,3410,,open
+56,E0818,GRAHAM THOMSON MOTORS,1,gtm.com.au,"Parts, hydraulics & supplies",2,1816,,open
+57,E0793,GREAT NORTHERN GENERATION PTY LTD,1,gngpower.com.au,Electrical & power,2,2885,,open
+58,E1892,GROOTE EYLANDT MINING COMPANY PTY LT,1,south32.net,Mining & resources,2,1872,,open
+59,E0814,GS & BD ELECTRICS PTY LTD,1,gsbd.com.au,Electrical & power,2,1282,,open
+60,E0817,Gippsland Truck Centre Pty Ltd,1,gtctruck.com.au,Transport & logistics,2,773,,open
+61,E0807,Grafton Hydraulics Pty Ltd,1,graftonhyd.com.au,"Parts, hydraulics & supplies",2,673,,open
+62,E0861,H.I.S HOSE,1,hishose.com.au,"Parts, hydraulics & supplies",2,2192,,open
+63,E0845,HEAL FIRST AID PTY LTD,1,healfirstaid.com.au,"Government, health & community",2,3415,,open
+64,E0074,HEAVY HAULAGE TOWING,2,,Transport & logistics,2,1531 1926,,open
+65,E0832,HOSETEK MACKAY PTY LTD / TS HARDY S,1,hardyspicer.com.au,"Parts, hydraulics & supplies",2,1834,,open
+66,E0862,HUNTER INDUSTRIAL SUPPLIES,1,hispackaging.com.au,"Parts, hydraulics & supplies",2,3259,,open
+67,E0883,HYDEN ENGINEERING,1,hydeneng.com.au,Engineering & fabrication,2,1770,,open
+68,E0885,HYDRAULINK AUSTRALIA PTY LTD,1,hydraulink.com.au,"Parts, hydraulics & supplies",2,2965,,open
+69,E0828,Hannafords Cleaning Trade Supply CO,1,hannafords.net.au,"Property, facilities & services",2,2213,,open
+70,E0830,Harder Transport (SA) Pty Ltd,1,hardertransport.com.au,Transport & logistics,2,2072,,open
+71,E0858,Hillroy Farms Pty Ltd,1,hillroy.com.au,Agriculture & rural,2,2783,,open
+72,E0871,Hosepower Pty Ltd,1,hosepower.com.au,Electrical & power,2,1228,,open
+73,E0928,IRIS ENGINEERING PTY LTD,1,irisengineer.org,Engineering & fabrication,2,2888,,open
+74,E0933,ITC Plumbing Solutions Pty Ltd,1,itc-plumbing.com,"Property, facilities & services",2,1639,,open
+75,E0936,J A MARTIN ELECTRICAL PTY LTD,1,jamartin.com.au,Electrical & power,2,1303,,open
+76,E0947,JET ENGINEERING AUSTRALIA PTY LTD,1,jetgroup.au,Engineering & fabrication,2,2947,,open
+77,E1123,JM Kelly Constructions P/L,1,melcostorage.com.au,Construction & civil,2,2085,,open
+78,E0957,JOHN CRANE AUSTRALIA PTY LTD,1,johncrane.com.au,Construction & civil,2,1356,,open
+79,E0970,JTS TRANSPORT AUSTRALIA PTY LTD,1,jtstransport.com.au,Transport & logistics,2,3009,,open
+80,E0969,Johnsons Towing & Mechanical Pty Ltd,1,jtmc.com.au,Transport & logistics,2,1226,,open
+81,E0984,K D POWER PTY LTD,1,kdpowercontrol.com,Electrical & power,2,2991,,open
+82,E0985,K E Brown Electrical Switchboards,1,keb.com.au,Electrical & power,2,1640,,open
+83,E1008,KOMCAT ELECTRO PTY LTD,1,komcat.com,Electrical & power,2,2936,,open
+84,E0436,Ken McGrath Electrical,1,ceinternet.com.au,Electrical & power,2,668,,open
+85,E0993,Kestrel Contracting Pty Ltd,1,kestrelcontracting.com.au,Construction & civil,2,607,,open
+86,E1019,Kynaston Engineering,1,kynastonengineering.com.au,Engineering & fabrication,2,1485,,open
+87,E1023,LAKEWOOD ELECTRICAL SERVICES PTY LTD,1,lakewoodelectrical.com.au,Electrical & power,2,1887,,open
+88,E1027,LATERAL LOGISTICS PTY LTD,1,laterallogistics.com.au,Transport & logistics,2,1116,,open
+89,E1379,LINDE MATERIALS HANDLING PTY LTD,1,,,0,238,,open
+90,E1045,LIVETOOLS PTY LIMITED,1,livetools.com.au,"Parts, hydraulics & supplies",2,3185,,open
+91,E1386,LUNA NAMEPLATE INDUSTRIES PTY LTD,1,,,0,10,,open
+92,E1375,Langdon Services Pty Ltd,1,,,0,366,,open
+93,E1083,M & H Plumbing & Refrigeration,1,mandhplum.net,"Property, facilities & services",2,1314,,open
+94,E1081,M.A.M.E ENGINEERING,1,mame.net.au,Engineering & fabrication,2,2138,,open
+95,E1071,MAERSK LOGISTICS & SERVICES AUSTRALI,1,maersk.com,Transport & logistics,2,2990,,open
+96,E1077,MAINFREIGHT DISTRIBUTION PTY LTD,1,mainfreight.com,Transport & logistics,2,3066,,open
+97,E1099,MATIC TRANSPORT PTY LTD,1,matictransport.com.au,Transport & logistics,2,2083,,open
+98,E1106,MCEVOY TRANSPORT,1,mcevoytransport.com.au,Transport & logistics,2,2329,,open
+99,E1110,MCLEOD STEEL FABRICATION,1,mcleodsteel.com.au,Engineering & fabrication,2,2239,,open
+100,E1164,MELBOURNE RIGGING AND LOGISTICS PTY,1,mrlogistics.au,Transport & logistics,2,3073,,open
+101,E1133,METRO PLUMBING GROUP PTY LTD,1,metroplumbinggroup.com.au,"Property, facilities & services",2,2802,,open
+102,E1143,MIL-TEK WASTE SOLUTIONS,1,miltek.com.au,"Property, facilities & services",2,1700,,open
+103,E1827,MINING INDUSTRIAL TRADE SUPPLIERS PT,1,safetymits.com,Mining & resources,2,2503,,open
+104,E1148,MNJ ENGINEERING PTY LTD,1,mnjeng.com.au,Engineering & fabrication,2,1801,,open
+105,E1102,MODERN BUILDING CONSULTANTS PTY LTD,1,mbc-group.com.au,Construction & civil,2,2867,,open
+106,E0133,MONK LEGAL PTY LTD T/A J T M FABRIC,1,accoladescreens.com.au,Engineering & fabrication,2,3279,,open
+107,E1996,MR GUTTER CLEANING,1,themrgroup.com.au,"Property, facilities & services",2,2551,,open
+108,E1172,MULTHANA PROPERTY SERVICES,1,multhana.com.au,"Property, facilities & services",2,1793,,open
+109,E1069,Mac - Fleet Pty Ltd TA Macs Engineer,1,macs.net.au,Engineering & fabrication,2,1751,,open
+110,E1178,Mackay & Whitsunday Locksmiths,1,mwlocks.com.au,"Property, facilities & services",2,574,,open
+111,E1390,Mail Post Haste (SA) Pty Ltd,1,,,0,535,,open
+112,E1116,Mechvac Engineering P/L,1,mechvac.com.au,Engineering & fabrication,2,2146,,open
+113,E1166,Mining Surplus Solutions Pty Ltd,1,mss-aus.com,Mining & resources,2,2652,,open
+114,E0788,NC COAL COMPANY PTY LIMITED,1,glencore.com.au,Mining & resources,2,3147,,open
+115,E1580,NEBULA CONTRACTORS PTY LTD,1,nebulaelectrical.com,Construction & civil,2,2822,,open
+116,E1603,NORTHERN CRANES P/L,1,northerncranes.com.au,Construction & civil,2,2241,,open
+117,E1613,NS AUTOMATION SERVICES PTY LTD,1,ns-automation.com.au,"Parts, hydraulics & supplies",2,2428,,open
+118,E1591,Newtek Cleaning Franchising Pty Ltd,1,newtekcleaning.com.au,"Property, facilities & services",2,2578,,open
+119,E1643,O'Reilly Truck Repairs Pty Ltd,1,oreillytrucks.com.au,Transport & logistics,2,1963,,open
+120,E1423,OEM DYNAMICS PTY LTD,1,,,0,371,,open
+121,E1621,OES Oil Engineering Services,1,oesoil.net.au,Engineering & fabrication,2,1149,,open
+122,E1634,ONSITE RENTAL GROUP OPERATIONS PTY L,1,onsite.com.au,"Property, facilities & services",2,3237,,open
+123,E1639,OPTEON PROPERTY GROUP PTY LTD,1,opteonsolutions.com,"Property, facilities & services",2,2788,,open
+124,E1641,OPTUM HEALTH SOLUTIONS (AUSTRALIA),1,optum.com,"Government, health & community",2,1763,,open
+125,E1637,Open Circuit Auto Electrical Pty Ltd,1,open-circuit.com.au,Electrical & power,2,2440,,open
+126,E1650,PACIFIC POWER SOLUTIONS PTY LTD ATF,1,pacificpowersolutions.com.au,Electrical & power,2,3261,,open
+127,E1664,PCT ENGINEERING PTY LTD,1,pctengineering.com.au,Engineering & fabrication,2,3041,,open
+128,E1682,PIRTEK FLUID SYSTEMS PTY LTD,1,pirtek.com,"Parts, hydraulics & supplies",2,2509,,open
+129,E1686,PLATINUM SUPPLY & AUTO ELECTRICAL PT,1,platinumsupply.com.au,Electrical & power,2,3235,,open
+130,E1696,POWER LEARNING PTY LTD,1,powerlearning.net.au,Electrical & power,2,2031,,open
+131,E1711,PRINT LOGISTICS (AUST) PTY. LTD,1,printlogistics.com.au,Transport & logistics,2,3085,,open
+132,E0633,PROACTIVE ELECTRICAL & COMMUNICATION,1,electrical-data.com,Electrical & power,2,1559,,open
+133,E1717,PROGATE AUTOMATION PTY LTD,1,progateautomation.com.au,"Parts, hydraulics & supplies",2,3239,,open
+134,E1450,PUMPTEC PTY LTD,1,,,0,239,,open
+135,E1730,PURE DIESEL SOLUTIONS PTY LTD,1,puredieselsolutions.com.au,"Parts, hydraulics & supplies",2,3248,,open
+136,E1659,Patti's Hire Service,1,pattishire.com.au,"Property, facilities & services",2,2500,,open
+137,E1690,Pilbara Motor Group,1,pmgwa.com.au,"Parts, hydraulics & supplies",2,862,,open
+138,E1681,Pilbara Tools and Fasteners Pty Ltd,1,pilbaratools.com.au,"Parts, hydraulics & supplies",2,1466,,open
+139,E1441,Poly Flex Group Pty Ltd,1,,,0,154,,open
+140,E1700,Preco Engineering Pty Ltd,1,preco.com.au,Engineering & fabrication,2,820,,open
+141,E1442,Premier Workplace Solutions,1,,,0,474,,open
+142,E1703,Premium Health Pty Ltd,1,premiumhealth.com.au,"Government, health & community",2,1144,,open
+143,E0646,Q Automotive Solutions PTY LTD T/A E,1,emeraldford.com.au,"Parts, hydraulics & supplies",2,2627,,open
+144,E1454,Quality Acoustics Pty Ltd,1,,,0,420,,open
+145,E1792,R&J Batteries Pty Ltd,1,rjbatt.com.au,Electrical & power,2,1187,,open
+146,E1460,RADCOFLEX AUSTRALIA PTY LTD,1,,,0,140,,open
+147,E1463,RAMFORD PTY LTD,1,,,0,339,,open
+148,E1745,RANGE MOTORS PTY LTD,1,rangeford.com.au,"Parts, hydraulics & supplies",2,3069,,open
+149,E1752,RBH REAL ESTATE PTY LTD,1,rbhrealestate.com.au,"Property, facilities & services",2,1791,,open
+150,E1468,REFLEX PTY LTD,1,,,0,476,,open
+151,E2043,RENEWABLE ENERGY ASIA PACIFIC PTY LT,1,tropicalenergysolutions.com.au,Electrical & power,2,3424,,open
+152,E1780,RGR Road Haulage PTY LTD,1,rgrroadhaulage.com.au,Transport & logistics,2,1487,,open
+153,E1783,RIC ELECTRICS PTY LIMITED,1,ric.com.au,Electrical & power,2,2065,,open
+154,E1479,ROB BLACK (AUST) PTY LTD,1,,,0,368,,open
+155,E1803,ROCK AND WIRE SECURITY PTY LTD,1,rockandwire.com.au,"Property, facilities & services",2,2412,,open
+156,E1481,ROCKET INDUSTRIES PTY LTD,1,,,0,436,,open
+157,E1778,ROTORUA FOREST HAULAGE LIMITED,1,rfh.co.nz,Transport & logistics,2,1459,,open
+158,E1761,Redline Electrical Pty Ltd,1,redlineelec.com.au,Electrical & power,2,2163,,open
+159,E1762,Reflex Automotive Engineering P/L,1,reflexeng.com.au,Engineering & fabrication,2,702,,open
+160,E1782,Robert Holmes Transport Pty Ltd,1,rhtrans.com.au,Transport & logistics,2,1009,,open
+161,E1489,SAM'S RIVERLAND REPAIRS,1,,,0,411,,open
+162,E1496,SEPHCO INDUSTRIES PTY LTD,1,,,0,194,,open
+163,E1862,SHEPELEC CONTRACTING SERVICES PTY LT,1,shepelec.net.au,Construction & civil,2,2915,,open
+164,E1842,SHIPPING CONTAINER RENTALS PTY LTD,1,scraustralia.com,"Property, facilities & services",2,2897,,open
+165,E0619,SHIRE OF EAST PILBARA,1,eastpilbara.wa.gov.au,"Government, health & community",2,1753,,open
+166,E1941,SOUTH WEST CLEANING,1,swclean.com.au,"Property, facilities & services",2,1821,,open
+167,E1503,SPARK SOUND SYSTEMS,1,,,0,266,,open
+168,E1898,SPENCER MARINE ENGINEERING PTY LTD,1,spencermarine.com.au,Engineering & fabrication,2,2603,,open
+169,E1900,SPILL STATION AUSTRALIA PTY LTD,1,spillstation.com.au,Agriculture & rural,2,772,,open
+170,E1917,ST JOHN AMBULANCE AUSTRALIA QUEENSLA,1,stjohnqld.com.au,"Government, health & community",2,2315,,open
+171,E1912,STATEWIDE LOCKSMITHS PTY LTD,1,statewidelocksmiths.com.au,"Property, facilities & services",2,3231,,open
+172,E1919,STM TRUCKS & MACHINERY PTY LTD,1,stm.com.au,Transport & logistics,2,2892,,open
+173,E1508,STOWE AUSTRALIA PTY LTD,1,,,0,498,,open
+174,E1511,STUG AUSTRALIA PTY LTD,1,,,0,489,,open
+175,E1928,SUNSET RIDGE FREIGHT,1,sunsetridgefreight.com.au,Transport & logistics,2,2147,,open
+176,E1931,SUPER EXPRESS PTY LTD,1,superexpress.au,Transport & logistics,2,2623,,open
+177,E1938,SUTTONS MOTORS ARNCLIFFE PTY LTD,1,suttonsarncliffe.com.au,"Parts, hydraulics & supplies",2,2657,,open
+178,E1902,SYDNEY CLEANING EQUIPMENT PTY LTD T/,1,spitwaternsw.com.au,"Property, facilities & services",2,1369,,open
+179,E1951,SYKES TRANSPORT WA,1,sykestransport.com.au,Transport & logistics,2,1375,,open
+180,E1953,SYNERGY POWER SYSTEMS PTY LTD,1,synergypowersystems.com.au,Electrical & power,2,2712,,open
+181,E0501,Servaco Pty Ltd T/A Corporate Cleani,1,corpclean.com.au,"Property, facilities & services",2,2225,,open
+182,E0266,Shire of Ashburton,1,ashburton.wa.gov.au,"Government, health & community",2,1337,,open
+183,E1885,Simon Marston Window Cleaning,1,smwindowcleaning.com.au,"Property, facilities & services",2,2217,,open
+184,E1500,South East Water limited,1,,,0,388,,open
+185,E1910,Statewide Cleaning Cloths Pty Ltd,1,statewideaustralia.com,"Property, facilities & services",2,1182,,open
+186,E1926,Summit Automation Pty Ltd,1,summitautomation.com.au,"Parts, hydraulics & supplies",2,860,,open
+187,E1957,TALI ENGINEERING PTY LTD,1,talieng.com.au,Engineering & fabrication,2,2112,,open
+188,E1943,TAMWORTH TAXI TRUCK,1,sweenstaxitruck.com,Transport & logistics,2,1826,,open
+189,E1967,TBA Property Services Pty Ltd,1,tbapropertyservices.net.au,"Property, facilities & services",2,2521,,open
+190,E1158,TELUS HEALTH (AUSTRALIA) PTY LTD,1,morneaushepell.com,"Government, health & community",2,2173,,open
+191,E1980,TERRITORY ENGINEERING PYT LTD,1,territoryengineering.com,Engineering & fabrication,2,2843,,open
+192,E1078,THE TRUSTEE FOR MAJOR MOTORS UNIT TR,1,majormotors.com.au,"Parts, hydraulics & supplies",2,2942,,open
+193,E1556,THE WEST AUSTRALIAN,1,,,0,237,,open
+194,E2011,TOM'S HYDRAULICS PTY LTD,1,tomshydraulics.com.au,"Parts, hydraulics & supplies",2,3226,,open
+195,E1982,TOTAL ENGINEERING SOLUTIONS (AUST) P,1,tesauseng.com,Engineering & fabrication,2,1547,,open
+196,E2026,TRANSALL MOTORS PL,1,transallmotors.com.au,"Parts, hydraulics & supplies",2,2804,,open
+197,E2063,TYRE DOCTOR HOLDINGS PTY LTD,1,tyredoctor.com.au,"Parts, hydraulics & supplies",2,1387,,open
+198,E0075,The Trustee for BSP Diesel,2,,"Parts, hydraulics & supplies",2,2307 3167,,open
+199,E1523,Time and People Pty Ltd,1,,,0,3187,,open
+200,E2012,Top coat Asphalt Contractors Pty Ltd,1,topcoat.com.au,Construction & civil,2,2489,,open

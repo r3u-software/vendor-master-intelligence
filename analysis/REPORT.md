@@ -1,6 +1,6 @@
 # Supplier master: fundamental analysis and statistics
 
-Generated from `analysis/stats.json`, `data/entities.csv` and 575 files in `research/`. Rebuild with `python scripts/build_report.py`.
+Generated from `analysis/stats.json`, `data/entities.csv` and 603 files in `research/`. Rebuild with `python scripts/build_report.py`.
 
 ## 1. What the file is
 
@@ -81,12 +81,12 @@ Guessed from words in company names. 1,328 of 2,362 company rows gave no clue, s
 
 ## 5. Research coverage
 
-- Profiled companies: **575**, covering **687** source rows (29.1% of company rows).
-- Entities profiled: 587 of 2,194 (26.8%).
-- By tier: 153 large or national names, 422 small and mid-size companies (the tier that matters most for new clients).
+- Profiled companies: **603**, covering **715** source rows (30.3% of company rows).
+- Entities profiled: 615 of 2,194 (28.0%).
+- By tier: 159 large or national names, 444 small and mid-size companies (the tier that matters most for new clients).
 - Every other entity is listed with a fit score in `data/entities_ranked.csv` (2,194 rows). Statuses: researched, searched with nothing found (kept in the list), or not yet searched.
 - The remaining entities are mostly small local trades with little public information. `data/research_backlog.csv` ranks the next 200 by group size, type code and mailbox quality.
-- Confidence of the profiles: Medium 248, Low 234, Good 93.
+- Confidence of the profiles: Medium 259, Low 247, Good 97.
 
 ## 6. Fundamentals of the profiled set
 
@@ -94,15 +94,15 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 
 | Ownership | Companies | Share |
 |---|---:|---:|
-| Private (family or Australian) | 312 | 54.3% |
-| Unclear or regional group | 156 | 27.1% |
-| Foreign-owned subsidiary or affiliate | 80 | 13.9% |
-| Listed company | 11 | 1.9% |
+| Private (family or Australian) | 324 | 53.7% |
+| Unclear or regional group | 168 | 27.9% |
+| Foreign-owned subsidiary or affiliate | 84 | 13.9% |
+| Listed company | 11 | 1.8% |
 | Government-owned | 7 | 1.2% |
-| Subsidiary of a listed Australian group | 5 | 0.9% |
+| Subsidiary of a listed Australian group | 5 | 0.8% |
 | Franchise network | 4 | 0.7% |
 
-- Listed on a stock exchange: 6 of 575.
+- Listed on a stock exchange: 6 of 603.
 - Employees known for 25 companies: median 2,000, mean 5,500, largest 34,683, smallest 600.
 - Revenue (A$ million) known for 11 companies: median 978, largest 23,125, smallest 117.6.
 
@@ -247,6 +247,7 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Materials handling, safety and storage equipment | 1 |
 | Industrial water treatment equipment | 1 |
 | Truck and auto parts | 1 |
+| Workplace and pedestrian safety products | 1 |
 | Custom trailers and camper trailers | 1 |
 | Battery sales and solar installation | 1 |
 | Battery supply and custom battery packs | 1 |
@@ -257,14 +258,20 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Bearings and power transmission distribution | 1 |
 | Courier | 1 |
 | Generators and welding equipment supply | 1 |
+| Hydraulics, pneumatics and fuel equipment services | 1 |
+| Thermal coal mining | 1 |
 | Engineering support and steel fabrication | 1 |
+| Large industrial and residential ceiling fans | 1 |
 | Process control and tank level instruments | 1 |
 | Not confirmed | 1 |
 | Custom metal fabrication | 1 |
+| Modular buildings and workforce accommodation | 1 |
 | Truck and machinery dealer | 1 |
 | Heavy vehicle service | 1 |
+| Freight and refrigerated transport | 1 |
 | Truck, vehicle sales and paint and panel | 1 |
 | Air conditioning and commercial refrigeration | 1 |
+| Payments and financial software | 1 |
 | Electric motor supply and repair | 1 |
 | Heavy vehicle towing and repair | 1 |
 | Residential and commercial painting | 1 |
@@ -275,26 +282,47 @@ Descriptive only. Public figures are third-party estimates in many cases and wer
 | Building, fasteners and industrial supplies | 1 |
 | Building and industrial supplies / fasteners | 1 |
 | Industrial and building supplies | 1 |
+| Bulk fuel supply and fuel cards | 1 |
 | Distribution of consumables and packaging | 1 |
 | Truck sales and service | 1 |
 | Surface preparation and air blast equipment | 1 |
+| Industry association for bus operators | 1 |
 | Mechanical repair and hydraulics installation | 1 |
 | Air conditioning, plumbing and electrical services | 1 |
+| Steel fabrication and engineering | 1 |
 | Freight forwarding & 3PL | 1 |
+| Concreting | 1 |
 | Mine maintenance services | 1 |
+| Electrical and communications cabling | 1 |
 | Electrical cable supply | 1 |
 | Janitorial and facility supplies | 1 |
 | Truck repairs and servicing | 1 |
 | Energy management and power electronics manufacturing | 1 |
+| Truck and tractor dealer group | 1 |
+| Overhead cranes and hoists | 1 |
 | Courier and freight | 1 |
 | Compressed air, blowers and power equipment | 1 |
 | Heavy transport and freight | 1 |
+| Wholesale batteries | 1 |
+| Chemical manufacturing | 1 |
+| Hydraulics, engineering and scaffold services for mining | 1 |
+| Crane hire (per one profile) | 1 |
 | Commercial real estate services | 1 |
+| Construction and industrial trade supplies | 1 |
+| Precision machining and fabrication | 1 |
 | Tool supplier | 1 |
 | Diesel repair & parts | 1 |
+| Lifting, rigging and inspection services | 1 |
+| Disability, foster care and allied health services | 1 |
+| Spray, powder coating and fluid handling equipment | 1 |
+| Surface treatment chemicals and aerospace products | 1 |
+| Pallet and container pooling | 1 |
 | Fabrication and engineering | 1 |
 | Fire protection and security services | 1 |
 | Resource recovery and recycling | 1 |
+| Retail water and sewerage utility | 1 |
+| Septic systems, tanks and pumps | 1 |
+| Workforce accommodation and catering | 1 |
 | Electric motor repair and rewinding | 1 |
 | Oil analysis, filtration and lubrication | 1 |
 | Pallets and crates, plus pine sawmill and treated timber | 1 |
@@ -664,53 +692,75 @@ These are the companies most likely to become clients of a small software team. 
 | [BAC Systems](../research/bac-systems.md) | Small to mid-size | Industrial & engineering | Glendenning NSW | Medium |
 | [BKM Custom Fabrication](../research/bkm-custom-fabrication-sa-pty-ltd-e0349.md) | Small | Custom metal fabrication | South Australia | Low |
 | [BPP Electrics Pty Ltd (trades as Alpha Electrics)](../research/bpp-electrics-pty-ltd-t-a-alpha-elec-e0213.md) | Mid | Electric motor supply and repair | Camdale (Burnie) TAS | Medium |
+| [BWS Industries (B.W.S Industries)](../research/bws-industries-pty-ltd-e0394.md) | Small to mid | Steel fabrication and engineering | Melbourne VIC (Bayswater area) | Low to medium |
 | [Backsafe Australia (the sheet's domain points to it; the exact entity was not confirmed)](../research/backsafe-global-pty-ltd-e0312.md) | Mid | Materials handling, safety and storage equipment | Perth WA head office with a Sydney sales office | Medium |
 | [Baldwin Industrial Systems](../research/baldwin-industrial-systems-pty-ltd-e0316.md) | Small to mid | Industrial water treatment equipment | Cardiff NSW | Low |
 | [Barnes Auto Co](../research/barnes-auto-co-australia-pty-ltd-e0320.md) | Small | Truck and auto parts | Burpengary QLD | Low |
+| [Barrier Group Pty Ltd (formerly Barrier Security Products)](../research/barrier-group-e0322.md) | Mid | Workplace and pedestrian safety products | Geelong VIC; Australia and New Zealand | Medium |
 | [Barry Allen Electrical Services](../research/barry-allen-electrical-services-pty-e0313.md) | Small | Electrical contracting | Bunbury WA | Low |
 | [Bartel Trailers (match from the sheet's domain)](../research/bartel-kampers-pty-ltd-e0325.md) | Small | Custom trailers and camper trailers | Mount Louisa QLD | Low |
 | [Battery Specialties Australia (BSA group), probable match](../research/battery-specialties-nsw-p-l-e0379.md) | Mid | Battery supply and custom battery packs | Sydney NSW (Moorebank or Condell Park per listings), with other states | Low |
 | [Baystar Express Pty Ltd (trades as Star Hygiene)](../research/baystar-express-pty-ltd-e1908.md) | Small | Washroom hygiene supplies | Australia | Medium |
 | [Beaut Vans Courier Services](../research/beaut-vans-courier-services-e0334.md) | Small | Courier | Ulverstone TAS | Low |
 | [Bell & Orders Pty Ltd](../research/bell-orders-pty-ltd-e0335.md) | Small | Generators and welding equipment supply | Heidelberg West, Victoria | Low |
+| [Benbri Air and Fluid Systems](../research/benbri-air-fluid-systems-e0337.md) | Small | Hydraulics, pneumatics and fuel equipment services | Slade Point (Mackay) QLD | Low |
 | [Bez Engineering Pty Ltd](../research/bez-engineering-pty-ltd-e0341.md) | Small | Engineering support and steel fabrication | Karratha WA | Medium |
 | [Bicknells Transport](../research/bicknells-transport.md) | Small | Transport & trucks | Goulburn Valley VIC | Low |
+| [Big Ass Fans Australia](../research/big-ass-fans-australia-pty-ltd-e0344.md) | Mid | Large industrial and residential ceiling fans | Eagle Farm, Brisbane QLD | Medium |
 | [Bintech Systems](../research/bintech-systems-pty-ltd-e0345.md) | Small | Process control and tank level instruments | Thomastown or Bundoora VIC (listings differ) | Low to medium |
 | [Bishops Transport](../research/g-bishops-transport-services-e0033.md) | Small to mid-size | Road freight | Forrestfield, WA | Medium |
 | [Bizmatrix Pty Ltd](../research/bizmatrix-pty-ltd-e0347.md) | Unknown | Not confirmed | Albany Creek QLD (contact record) | Low |
+| [Black Diamond Group (Australia, relation to the Canadian listed group unconfirmed)](../research/black-diamond-group-limited-e0350.md) | Mid | Modular buildings and workforce accommodation | Stapylton QLD, with offices in VIC and WA | Low to medium |
 | [Black Truck Sales](../research/black-truck-sales-qld-e0353.md) | Mid-size | Truck and machinery dealer | Toowoomba QLD | Medium |
 | [Blacklocks Truck Centre](../research/blacklocks-truck-centre-e0351.md) | Small | Heavy vehicle service | Wodonga VIC | Low |
 | [Blackrock Electrical (name match only)](../research/blackrock-electrical-contractors-pty-e0352.md) | Small | Electrical contracting | Alexandria NSW (directory) | Low |
+| [Blenners Transport](../research/blenners-transport-qld-p-l-e0354.md) | Mid | Freight and refrigerated transport | Tully and Townsville, north Queensland | Medium |
 | [Blue Lake Vehicles (trust), trading under Mount Gambier vehicle names](../research/blue-lake-vehicles-pty-ltd-t-a-mount-e1136.md) | Small to mid | Truck, vehicle sales and paint and panel | Mount Gambier SA | Low |
 | [Border Lifting and Safety](../research/border-lifting-safety-pty-ltd-e0362.md) | Small | Lifting, rigging and height safety | Wodonga VIC | Low |
+| [Bottomline Technologies (Aust) Pty Ltd, Australian arm of Bottomline Technologies](../research/bottomline-technologies-aust-pty-l-e1234.md) | Large (group) | Payments and financial software | Sydney (Pyrmont) | Medium |
 | [Brianna Tilt Trays & Towing Pty Ltd](../research/brianna-tilt-trays-towing-pty-ltd-e0369.md) | Mid | Heavy vehicle towing and repair | Burnie TAS | Medium |
 | [Briteways Painting (Briteways Painting and Decorating)](../research/briteways-pty-ltd-e0373.md) | Small | Residential and commercial painting | Camira, Brisbane QLD | Low |
 | [Broome Diesel & Hydraulic Service (BDHS)](../research/broome-diesel-hydraulic-service-e1242.md) | Small | Diesel and hydraulic workshop | Broome WA | Medium |
 | [Building & Industrial Supplies Group Pty Limited](../research/building-industrial-supplies-group-e0359.md) | Small to mid-size | Building and industrial supplies / fasteners | Australia (state not confirmed) | Low |
 | [Building & Industrial Supplies Group Pty Limited (BISG)](../research/building-industrial-supplies-group-e0647.md) | Mid | Industrial and building supplies | Queensland (Emerald branch) | Medium |
 | [Building and Industrial Supplies Group Pty Limited (BISG)](../research/building-industrial-supplies-group-e0346.md) | Mid | Building, fasteners and industrial supplies | NSW (registered location 2151) | Low |
+| [Bulk Fuel Australia Pty Ltd](../research/bulk-fuel-australia-pty-ltd-e0383.md) | Mid | Bulk fuel supply and fuel cards | Queensland (Salisbury or Rocklea per sources) | Medium |
 | [Bunbury Water Corporation, trading as Aqwest](../research/aqwest-bunbury-water-corporation-e0246.md) | Government owned | Water utility (potable supply) | Bunbury WA | Good |
 | [Buronga Truck Sales and Service](../research/buronga-truck-sales-service-p-l-e2055.md) | Small | Truck sales and service | Buronga NSW (registry) | Low |
 | [Burwell Technologies (listed as Burwell Group at burwell.com.au)](../research/burwell-technologies-pty-ltd-e0387.md) | Small to mid | Surface preparation and air blast equipment | Revesby NSW | Low to medium |
+| [Bus and Coach Industrial Association (NSW), part of BusNSW](../research/bus-and-coach-industrial-association-e0389.md) | Mid | Industry association for bus operators | North Parramatta NSW | Good |
 | [Butler's Mechanical](../research/butlers-mechanical-pty-ltd-e0390.md) | Small | Mechanical repair and hydraulics installation | Port Augusta region SA | Low |
 | [Butterfields Services (Aust), probable match](../research/butterfields-services-pty-ltd-e0391.md) | Small to mid | Air conditioning, plumbing and electrical services | Underdale SA | Low |
+| [C and K MacNab Concreting (name match only)](../research/c-k-macnab-concreting-pty-ltd-e1067.md) | Small | Concreting | Mackay region QLD | Low |
 | [C2C Mine Maintenance](../research/c2c-mine-maintenance-pty-ltd-e0395.md) | Small | Mine maintenance services | Paget (Mackay) QLD | Low |
 | [CBC Australia (Consolidated Bearing Co)](../research/cbc-australia-consolidated-bearing-co.md) | Mid-size | Industrial supply | Australia-wide | Medium |
+| [CBCH (domain linked to CBCH Crane Hire; owner unclear)](../research/cbch-pty-ltd-e0425.md) | Small to mid (11 to 50 per one profile) | Crane hire (per one profile) | Not confirmed | Low |
+| [CDA Eastland Trade Supplies (CDAETS)](../research/cda-eastland-trade-supplies-pty-ltd-e0430.md) | Mid | Construction and industrial trade supplies | Newcastle NSW head office, with branches across NSW and QLD | Good |
 | [CMTP (packaging and timber; entity unclear)](../research/cmtp-pty-ltd-e0041.md) | Mid | Pallets and crates, plus pine sawmill and treated timber | Victoria and Tasmania (Branxholm sawmill) | Low |
 | [CMV Truck & Bus](../research/cmv-truck-bus.md) | Mid-size | Transport & trucks | Victoria (Derrimut and seven other sites) | Medium |
 | [COR Cooling](../research/cor-engineered-cooling-pty-ltd-e0498.md) | Small to mid-size | Industrial cooling and heat exchange | Rutherford, NSW (Hunter region) | Medium |
+| [Cablewise Electrical and Communications Pty Ltd](../research/cablewise-electrical-communication-e0397.md) | Small | Electrical and communications cabling | Western Australia (postcode 6090) | Low |
 | [Cairns Cleaning Contractors Pty Ltd (trustee for a trust; related to Abelia Cleaning)](../research/cairns-cleaning-contractors-e0399.md) | Small | Commercial cleaning | Aeroglen (Cairns) QLD | Medium |
 | [Camerons Electrical Cables & Accessories (CECA) Pty Ltd](../research/camerons-electrical-cables-accesso-e0434.md) | Small | Electrical cable supply | Geebung (Brisbane) QLD | Low |
 | [Campbell's Janitor Supplies Pty Ltd (trades as The Goods)](../research/campbells-janitor-supplies-pty-ltd-e1992.md) | Mid | Janitorial and facility supplies | Rivervale WA | Medium |
 | [Canberra Truck Repairs Pty Limited (CTR)](../research/canberra-truck-repairs-pty-ltd-e0407.md) | Small to mid-size | Truck repairs and servicing | Canberra region (listing shows Queanbeyan NSW) | Low |
+| [Capem Pty Limited, trading as North East Isuzu and related dealerships](../research/capem-pty-limited-t-a-north-east-isu-e0409.md) | Mid | Truck and tractor dealer group | Burton and Hampstead Gardens SA, with Port Augusta | Medium |
+| [Capital Cranes and Hoists (Aust) Pty Ltd](../research/capital-cranes-hoists-aust-pty-l-e0411.md) | Small to mid | Overhead cranes and hoists | Maddington, Perth WA | Low to medium |
 | [Capital Doorworks (match from the sheet's domain; legal entity unconfirmed)](../research/alice-lawrence-pty-ltd-atf-didier-fa-e0412.md) | Small to mid | Garage doors, roller shutters and gates | Hume and Mitchell, Canberra ACT | Low to medium |
 | [Caps Australia Pty Ltd](../research/caps-australia-pty-ltd-e0414.md) | Small to mid-size | Compressed air, blowers and power equipment | Welshpool, WA | Low |
 | [Captech Pty Ltd (Ampcontrol Captech)](../research/capacitor-technologies-pty-ltd-e0415.md) | Small to mid-size | Energy management and power electronics manufacturing | Ferntree Gully, Vic | Low |
 | [Carey's Freight Lines](../research/careys-freight-lines-e1252.md) | Mid | Heavy transport and freight | Taminda (Tamworth) NSW | Low |
+| [Casey's Battery Centre (Cairns), link to CTI Batteries unconfirmed](../research/casey-s-battery-centres-pty-ltd-e0525.md) | Small | Wholesale batteries | Cairns and Far North Queensland | Low |
+| [Castle Chemical Pty Ltd](../research/castle-chemicals-pty-ltd-e0423.md) | Small to mid | Chemical manufacturing | Sandgate and Newcastle West, NSW | Low to medium |
+| [Cava Hydraulics and Engineering](../research/cava-hydraulics-engineering-e0424.md) | Mid | Hydraulics, engineering and scaffold services for mining | Mount Isa QLD, with Brisbane and Townsville | Low to medium |
+| [Ceejay Engineering (Ceejay Precision Engineering)](../research/ceejay-precision-engineering-e0435.md) | Small to mid | Precision machining and fabrication | Welshpool WA | Low |
 | [Central Highlands Tools](../research/central-highlands-tools-e0452.md) | Small | Tool supplier | Emerald QLD | Low |
 | [Central West Diesel](../research/central-west-diesel-pty-ltd-e0438.md) | Small | Diesel repair & parts | Forbes, NSW | Low |
+| [Charmans (Charmans Australia)](../research/charmans-spray-powder-equipment-e1257.md) | Small to mid | Spray, powder coating and fluid handling equipment | Adelaide SA | Low |
+| [Chemetall (Australasia) Pty Ltd](../research/chemetall-australasia-pty-ltd-e0449.md) | Mid | Surface treatment chemicals and aerospace products | Bayswater North VIC | Medium |
 | [Chess Engineering Pty Ltd (Chess Industries group)](../research/chess-engineering-pty-ltd-nsw-e0451.md) | Mid | Fabrication and engineering | Sydney NSW | Medium |
 | [Circular Solutions (listed on Close the Loop's contacts page)](../research/circular-solutions-pty-ltd-e0039.md) | Mid | Resource recovery and recycling | Reservoir VIC | Low |
+| [Civcon Water Services](../research/civcon-water-services-pty-ltd-e0455.md) | Small | Septic systems, tanks and pumps | Heatherbrae NSW | Low |
 | [Clamp Electrical Industries Pty Ltd](../research/clamp-electrical-industries-pty-ltd-e0457.md) | Small | Electric motor repair and rewinding | Port Melbourne VIC | Low |
 | [Clean Oil Services Pty Ltd (formerly Oil Solutions N.Q.)](../research/clean-oil-services-pty-ltd-t-a-oil-s-e1262.md) | Small | Oil analysis, filtration and lubrication | Garbutt (Townsville) QLD | Medium |
 | [Coal Mines Insurance Pty Ltd (CMI), subsidiary of Coal Services Pty Limited](../research/coal-mines-insurance-pty-ltd-e0469.md) | Mid-size | Workers compensation insurance (NSW coal industry) | New South Wales | Good |
@@ -997,10 +1047,10 @@ Recurring themes in the opportunity notes (count of mentions):
 
 | Theme | Mentions |
 |---|---:|
-| Tracking (parts, jobs, deliveries) | 215 |
-| Scheduling and job status | 117 |
-| Quoting and ordering | 49 |
-| Compliance and maintenance records | 42 |
+| Tracking (parts, jobs, deliveries) | 225 |
+| Scheduling and job status | 124 |
+| Quoting and ordering | 54 |
+| Compliance and maintenance records | 44 |
 | Duplicate or merged vendor records | 8 |
 | Remittance contact per group | 2 |
 - Contact kinds come from rules on the email text. No address was tested or contacted.
